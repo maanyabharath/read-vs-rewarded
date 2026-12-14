@@ -2,7 +2,10 @@
 
 ## Women Authors on the *New York Times* Fiction Bestseller List and in Major US Literary Prizes, 1980–2020
 
-**Maanya Cola Bharath** · DATA 512: Human-Centered Data Science · University of Washington · December 2026
+- Author: Maanya Cola Bharath 
+- DATA 512: Human-Centered Data Science 
+- Affiliation: University of Washington 
+- Submission Date: December 13th 2026
 
 ---
 
