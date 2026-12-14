@@ -1,0 +1,844 @@
+person_id,author_name,gender,gender_source
+Q311671,James Patterson,man,wikidata_id
+Q39829,Stephen King,man,wikidata_id
+Q72653,Danielle Steel,woman,wikidata_id
+Q106465,John Grisham,man,wikidata_id
+Q105167,Tom Clancy,man,wikidata_id
+Q231736,Mary Higgins Clark,woman,wikidata_id
+Q219377,Nicholas Sparks,man,wikidata_id
+Q495420,David Baldacci,man,wikidata_id
+Q366266,Clive Cussler,man,wikidata_id
+Q7345,Dan Brown,man,wikidata_id
+Q105118,Sidney Sheldon,man,wikidata_id
+Q231356,Nora Roberts,woman,wikidata_id
+Q272076,Dean Koontz,man,wikidata_id
+Q210669,Ken Follett,man,wikidata_id
+Q224113,Robert Ludlum,man,wikidata_id
+Q34660,J. K. Rowling,woman,wikidata_id
+Q361653,James A. Michener,man,wikidata_id
+Q1394609,Robert James Waller,man,wikidata_id
+Q231467,Patricia Cornwell,woman,wikidata_id
+Q240547,Janet Evanovich,woman,wikidata_id
+Q1701679,John Sandford,man,wikidata_id
+Q707469,James Redfield,man,wikidata_id
+Q314929,Dick Francis,man,wikidata_id
+Q184785,Anne Rice,woman,wikidata_id
+Q378878,Mitch Albom,man,wikidata_id
+Q298685,Dr. Seuss,man,wikidata_id
+Q209641,John le Carré,man,wikidata_id
+Q172140,Michael Crichton,man,wikidata_id
+name:maxine paetro,Maxine Paetro,woman,wikidata_name_search
+Q313193,Michael Connelly,man,wikidata_id
+Q258096,Sandra Brown,woman,wikidata_id
+Q313489,Jeffrey Archer,man,wikidata_id
+Q451136,Scott Turow,man,wikidata_id
+Q234865,Sue Grafton,woman,wikidata_id
+Q229996,Jean M. Auel,woman,wikidata_id
+Q452206,Judith Krantz,woman,wikidata_id
+Q1349245,Jonathan Kellerman,man,wikidata_id
+name:web griffin,W. E. B. Griffin,man,wikidata_name_search
+Q235615,Anne Tyler,woman,prize_dataset
+Q1397305,Lawrence Sanders,man,wikidata_id
+Q2754186,Anthony Doerr,man,prize_dataset
+Q437224,Barbara Taylor Bradford,woman,wikidata_id
+name:tim lahaye,Tim LaHaye,man,wikidata_name_search
+Q62112277,Delia Owens,woman,wikidata_id
+Q310379,John Irving,man,prize_dataset
+name:jerry jenkins,Jerry B. Jenkins,man,wikidata_name_search
+Q550819,Robert B. Parker,man,wikidata_id
+Q1837775,Jackie Collins,woman,wikidata_id
+Q712596,Daniel Silva,man,wikidata_id
+Q234443,Jodi Picoult,woman,wikidata_id
+Q794213,Nelson DeMille,man,wikidata_id
+Q333719,Lee Child,man,wikidata_id
+Q3500849,Stuart Woods,man,wikidata_id
+Q270648,P. D. James,woman,wikidata_id
+Q352059,Robin Cook,man,wikidata_id
+Q183031,Garrison Keillor,man,wikidata_id
+Q379895,Louis L'Amour,man,wikidata_id
+Q20732317,Paula Hawkins,woman,wikidata_id
+Q249197,Frederick Forsyth,man,wikidata_id
+Q240515,Kathryn Stockett,woman,wikidata_id
+Q318099,Harlan Coben,man,wikidata_id
+Q186317,Stieg Larsson,man,wikidata_id
+Q152690,Maeve Binchy,woman,wikidata_id
+Q533400,Kristin Hannah,woman,wikidata_id
+Q216195,Tom Wolfe,man,wikidata_id
+Q6149232,Jan Karon,woman,wikidata_id
+Q5200063,Cynthia Freeman,woman,wikidata_id
+Q254240,Rosamunde Pilcher,woman,wikidata_id
+Q15499484,James Finn Garner,man,wikidata_id
+Q1258959,John Jakes,man,wikidata_id
+Q433708,Jack Higgins,man,wikidata_id
+Q318845,Terry Brooks,man,wikidata_id
+Q316802,James Clavell,man,wikidata_id
+name:michael ledwidge,Michael Ledwidge,man,wikidata_name_search
+Q311755,Gillian Flynn,woman,wikidata_id
+Q2941863,Catherine Coulter,woman,wikidata_id
+Q234989,Amy Tan,woman,wikidata_id
+Q181920,Tony Hillerman,man,wikidata_id
+Q639041,Belva Plain,woman,wikidata_id
+Q535856,Terry McMillan,woman,wikidata_id
+Q611672,Larry McMurtry,man,prize_dataset
+Q166351,Robert Jordan,man,wikidata_id
+Q72334,Toni Morrison,woman,prize_dataset
+Q193116,Khaled Hosseini,man,wikidata_id
+Q5361082,Elin Hilderbrand,woman,wikidata_id
+Q239934,Alice Sebold,woman,wikidata_id
+Q1264643,Barbara Kingsolver,woman,wikidata_id
+Q285876,Richard Paul Evans,man,wikidata_id
+Q181677,George R. R. Martin,man,wikidata_id
+Q726177,Carl Hiaasen,man,wikidata_id
+Q3704362,Debbie Macomber,woman,wikidata_id
+Q3206288,LaVyrle Spencer,woman,wikidata_id
+Q12807,Umberto Eco,man,wikidata_id
+Q255339,Donna Tartt,woman,prize_dataset
+Q4954313,Brad Thor,man,wikidata_id
+Q160219,Stephenie Meyer,woman,wikidata_id
+Q230586,Laura Esquivel,woman,wikidata_id
+Q2451348,Pat Conroy,man,wikidata_id
+Q504923,Andrew M. Greeley,man,wikidata_id
+Q896846,Brad Meltzer,man,wikidata_id
+Q1064454,Charles Frazier,man,prize_dataset
+Q1395538,Martin Cruz Smith,man,wikidata_id
+Q1356200,Vince Flynn,man,wikidata_id
+Q336519,Elmore Leonard,man,wikidata_id
+Q1352236,Joseph Wambaugh,man,wikidata_id
+Q42,Douglas Adams,man,wikidata_id
+Q290686,Julie Garwood,woman,wikidata_id
+Q3242442,Lisa Scottoline,woman,wikidata_id
+Q726194,Nicholas Evans,man,wikidata_id
+Q34981,Isaac Asimov,man,wikidata_id
+Q793895,Lincoln Child,man,wikidata_id
+Q448767,Dominick Dunne,man,wikidata_id
+Q742632,Douglas Preston,man,wikidata_id
+Q434029,Timothy Zahn,man,wikidata_id
+Q167821,Gore Vidal,man,wikidata_id
+Q228801,Colleen McCullough,woman,wikidata_id
+Q298229,Laurell K. Hamilton,woman,wikidata_id
+Q49074,Kurt Vonnegut,man,wikidata_id
+Q335232,E.L. Doctorow,man,prize_dataset
+Q328338,Jennifer Weiner,woman,wikidata_id
+Q47087,Arthur C. Clarke,man,wikidata_id
+Q1678883,Richard North Patterson,man,wikidata_id
+Q183492,Margaret Atwood,woman,wikidata_id
+Q4768750,Anne Rivers Siddons,woman,wikidata_id
+Q105756,John Updike,man,prize_dataset
+Q715692,Stephen Coonts,man,wikidata_id
+name:howard roughan,Howard Roughan,man,wikidata_name_search
+Q4767426,Anna Quindlen,woman,wikidata_id
+Q316607,Jonathan Franzen,man,prize_dataset
+Q730116,Eric Van Lustbader,man,wikidata_id
+Q236727,Elizabeth George,woman,wikidata_id
+Q233566,Charlaine Harris,woman,wikidata_id
+Q291774,Sue Monk Kidd,woman,wikidata_id
+Q176049,Lauren Weisberger,woman,wikidata_id
+Q182870,Mario Puzo,man,wikidata_id
+Q364189,Peter Straub,man,wikidata_id
+Q433485,Ann Patchett,woman,prize_dataset
+Q298651,Iris Johansen,woman,wikidata_id
+Q262561,Lilian Jackson Braun,woman,wikidata_id
+Q531563,Harold Robbins,man,wikidata_id
+Q526927,Edward Rutherfurd,man,wikidata_id
+Q441214,Judy Blume,woman,wikidata_id
+Q505274,Len Deighton,man,wikidata_id
+Q432728,Arthur Golden,man,wikidata_id
+Q1683201,Tami Hoag,woman,wikidata_id
+Q7026741,Nick Bantock,man,wikidata_id
+Q7934,Frank Herbert,man,wikidata_id
+Q3334185,Susan Isaacs,woman,wikidata_id
+Q457185,Stephen R. Donaldson,man,wikidata_id
+Q982095,James Lee Burke,man,wikidata_id
+Q19880094,Mark Greaney,man,wikidata_id
+Q438345,Jayne Ann Krentz,woman,wikidata_id
+Q364901,Alexander McCall Smith,man,wikidata_id
+Q1273517,E. Lynn Harris,man,wikidata_id
+name:andrew gross,Andrew Gross,man,wikidata_name_search
+Q378098,William F. Buckley Jr,man,wikidata_id
+Q558425,John D. MacDonald,man,wikidata_id
+Q5241319,David Wroblewski,man,wikidata_id
+Q5372180,Emily Giffin,woman,wikidata_id
+Q6303574,Judith Michael,mixed,manual
+Q366150,Terry Goodkind,man,wikidata_id
+Q6417490,Kit Williams,man,wikidata_id
+Q225089,Steve Berry,man,wikidata_id
+Q5702481,Helen Hooven Santmyer,woman,wikidata_id
+name:thomas chastain,Thomas Chastain,man,wikidata_name_search
+name:david ellis,David Ellis,man,manual
+name:bill adler,Bill Adler,man,wikidata_name_search
+Q42972544,Ruth Ware,woman,wikidata_id
+Q726071,Jimmy Buffett,man,wikidata_id
+name:chris van allsburg,Chris Van Allsburg,man,wikidata_name_search
+Q509662,Colson Whitehead,man,prize_dataset
+Q354888,David Eddings,man,wikidata_id
+Q62071397,Alex Michaelides,man,wikidata_id
+Q5878,Gabriel Garcia Marquez,man,wikidata_id
+Q235014,Sophie Kinsella,woman,wikidata_id
+Q6539949,Liane Moriarty,woman,wikidata_id
+name:dirk cussler,Dirk Cussler,man,wikidata_name_search
+Q922053,Robert Crais,man,wikidata_id
+Q61137205,Lisa Wingate,woman,wikidata_id
+Q2179933,Steve Martini,man,wikidata_id
+Q453231,Janet Dailey,woman,wikidata_id
+Q18763622,Celeste Ng,woman,wikidata_id
+Q1028373,Lisa Gardner,woman,wikidata_id
+Q298221,Kathy Reichs,woman,wikidata_id
+Q2664596,Judith McNaught,woman,wikidata_id
+Q2543147,Wally Lamb,man,wikidata_id
+Q259653,Alexandra Ripley,woman,wikidata_id
+Q856006,C. J. Box,man,wikidata_id
+Q54823953,Dorothea Benton Frank,woman,wikidata_id
+Q1026532,Caleb Carr,man,wikidata_id
+name:paul kemprecos,Paul Kemprecos,man,wikidata_name_search
+Q215868,Alice Walker,woman,prize_dataset
+Q180962,Norman Mailer,man,prize_dataset
+name:justin scott,Justin Scott,man,wikidata_name_search
+Q210059,Neil Gaiman,man,wikidata_id
+Q313377,Thomas Harris,man,wikidata_id
+name:emma mclaughlin,Emma McLaughlin,woman,wikidata_name_search
+Q272492,Diana Gabaldon,woman,wikidata_id
+Q5995099,Robert Moss,man,wikidata_id
+Q190379,Ian McEwan,man,wikidata_id
+Q433207,Fannie Flagg,woman,wikidata_id
+Q4299894,Jojo Moyes,woman,wikidata_id
+Q1349027,Greg Iles,man,wikidata_id
+Q269129,Leon Uris,man,wikidata_id
+Q457608,Brandon Sanderson,man,wikidata_id
+name:peter de jonge,Peter de Jonge,man,wikidata_name_search
+name:nicola kraus,Nicola Kraus,woman,wikidata_name_search
+Q1367995,Jim Butcher,man,wikidata_id
+Q358188,Jeffery Deaver,man,wikidata_id
+Q467404,James Rollins,man,wikidata_id
+Q268181,Chuck Palahniuk,man,wikidata_id
+name:bette bao lord,Bette Bao Lord,woman,wikidata_name_search
+Q310618,Glenn Beck,man,wikidata_id
+Q639538,William Kotzwinkle,man,wikidata_id
+name:joan vinge,Joan D. Vinge,woman,wikidata_name_search
+name:marshall karp,Marshall Karp,man,manual
+Q5596109,Grant Blackwood,man,wikidata_id
+Q3502960,Sue Miller,woman,wikidata_id
+Q983434,Larry Collins,man,wikidata_id
+Q892,J.R.R. Tolkien,man,wikidata_id
+Q272610,Cormac McCarthy,man,prize_dataset
+Q83380765,Jeanine Cummins,woman,wikidata_id
+Q435326,Jude Deveraux,woman,wikidata_id
+Q1397159,Kyle Mills,man,wikidata_id
+Q315343,Erich Segal,man,wikidata_id
+Q6120271,Jacquelyn Mitchard,woman,wikidata_id
+Q2939843,Carol Higgins Clark,woman,wikidata_id
+name:mark sullivan,Mark Sullivan,man,manual
+Q240212,Philippa Gregory,woman,wikidata_id
+name:dominique lapierre,Dominique Lapierre,man,wikidata_name_search
+Q316431,R. A. Salvatore,man,wikidata_id
+Q410,Carl Sagan,man,wikidata_id
+Q1383799,John Gardner,man,wikidata_id
+Q27449519,Brit Bennett,woman,wikidata_id
+Q11685653,Amor Towles,man,wikidata_id
+Q468550,J. R. Ward,woman,wikidata_id
+Q460425,Anita Shreve,woman,wikidata_id
+Q380202,Howard Fast,man,wikidata_id
+name:arnaud de borchgrave,Arnaud de Borchgrave,man,wikidata_name_search
+Q446121,Linda Howard,woman,wikidata_id
+name:mary ann shaffer,Mary Ann Shaffer,woman,wikidata_name_search
+name:mattie stepanek,Mattie J. T. Stepanek,man,manual
+Q182658,Harper Lee,woman,wikidata_id
+Q49072,Herman Wouk,man,wikidata_id
+name:annie barrows,Annie Barrows,woman,wikidata_name_search
+Q239923,Elizabeth Kostova,woman,wikidata_id
+Q232359,Helen Fielding,woman,wikidata_id
+Q537141,Christine Feehan,woman,wikidata_id
+Q44306,Salman Rushdie,man,wikidata_id
+Q83059,Saul Bellow,man,wikidata_id
+Q212801,Arundhati Roy,woman,wikidata_id
+Q460414,Louise Penny,woman,wikidata_id
+Q361257,Shel Silverstein,man,wikidata_id
+name:dustin thomason,Dustin Thomason,man,wikidata_name_search
+Q852306,Fred Mustard Stewart,man,wikidata_id
+name:ian caldwell,Ian Caldwell,man,wikidata_name_search
+Q2035970,Paul Erdman,man,wikidata_id
+Q2908695,Gail Godwin,woman,wikidata_id
+Q262712,Elizabeth Strout,woman,prize_dataset
+name:william butterworth iv,William E. Butterworth IV,man,wikidata_name_search
+name:jack du brul,Jack Du Brul,man,wikidata_name_search
+Q35155,Thomas Pynchon,man,wikidata_id
+Q188286,Martha Grimes,woman,wikidata_id
+name:graham brown,Graham Brown,man,wikidata_name_search
+Q4276189,David Lagercrantz,man,wikidata_id
+Q372737,Patricia Briggs,woman,wikidata_id
+Q2755947,Larry Bond,man,wikidata_id
+Q249544,Arthur Hailey,man,wikidata_id
+Q233046,Anne McCaffrey,woman,wikidata_id
+name:candice fox,Candice Fox,woman,wikidata_name_search
+Q6104507,J. A. Jance,woman,wikidata_id
+Q958469,Susan Howatch,woman,wikidata_id
+Q52157361,Helen Van Slyke,woman,wikidata_id
+Q214677,Nora Ephron,woman,wikidata_id
+Q240933,Joan Rivers,woman,wikidata_id
+Q6779987,Mary Kay Andrews,woman,wikidata_id
+Q271111,Mary Stewart,woman,wikidata_id
+Q2541295,Deborah Harkness,woman,wikidata_id
+Q83566,Isabel Allende,woman,wikidata_id
+Q445429,Taylor Caldwell,woman,wikidata_id
+name:richard dilallo,Richard DiLallo,man,wikidata_name_search
+Q6950,Tess Gerritsen,woman,wikidata_id
+Q311744,Dennis Lehane,man,wikidata_id
+name:jimmy stewart,Jimmy Stewart,man,manual
+Q337103,Irving Stone,man,wikidata_id
+name:bill clinton,Bill Clinton,man,manual
+Q448776,Lisa See,woman,wikidata_id
+Q1372850,Trevanian,man,wikidata_id
+Q446209,Sherrilyn Kenyon,woman,wikidata_id
+Q56084685,A.J. Finn,man,wikidata_id
+Q3161920,Janet Fitch,woman,wikidata_id
+Q2748902,Jeff Shaara,man,wikidata_id
+Q245257,William Styron,man,prize_dataset
+Q861482,Christopher Moore,man,wikidata_id
+Q454937,Kim Harrison,woman,wikidata_id
+Q558430,Richard Russo,man,prize_dataset
+Q254820,Candace Bushnell,woman,wikidata_id
+Q7608720,Stephen Birmingham,man,wikidata_id
+Q245407,Richard Bach,man,wikidata_id
+name:kevin anderson,Kevin J. Anderson,man,wikidata_name_search
+name:james born,James O. Born,man,wikidata_name_search
+name:brian herbert,Brian Herbert,man,wikidata_name_search
+Q271423,Tana French,woman,wikidata_id
+Q452404,Tom Robbins,man,wikidata_id
+Q97738200,Lucy Foley,woman,wikidata_id
+Q268466,Faye Kellerman,woman,wikidata_id
+Q21099859,Lalita Tademy,woman,wikidata_id
+Q1251926,George Saunders,man,wikidata_id
+Q10312711,Judith Rossner,woman,wikidata_id
+Q315380,Irwin Shaw,man,wikidata_id
+Q1969995,D.M. Thomas,man,wikidata_id
+name:greer hendricks,Greer Hendricks,woman,wikidata_name_search
+Q456855,Curtis Sittenfeld,woman,wikidata_id
+Q6162462,Jason Wright,man,wikidata_id
+Q2909151,Barbara Delinsky,woman,wikidata_id
+Q23434,Ernest Hemingway,man,wikidata_id
+name:sarah pekkanen,Sarah Pekkanen,woman,wikidata_name_search
+Q465208,Jhumpa Lahiri,woman,prize_dataset
+Q123078,Robert A. Heinlein,man,wikidata_id
+Q448425,Karin Slaughter,woman,wikidata_id
+Q187019,Philip Roth,man,prize_dataset
+Q6551554,Linda Fairstein,woman,wikidata_id
+Q134798,Haruki Murakami,man,wikidata_id
+Q312853,Neal Stephenson,man,wikidata_id
+Q7794437,Thomas Thompson,man,wikidata_id
+Q7650783,Suzanne Brockmann,woman,wikidata_id
+Q271931,Marilyn French,woman,wikidata_id
+Q446605,Bernard Cornwell,man,wikidata_id
+Q272767,Susan Elizabeth Phillips,woman,wikidata_id
+Q3564828,Anton Myrer,man,wikidata_id
+Q6372486,Karleen Koen,woman,wikidata_id
+Q3945643,Sally Beauman,woman,wikidata_id
+Q1208990,Diane Mott Davidson,woman,wikidata_id
+Q6213288,Joel C. Rosenberg,man,wikidata_id
+name:kevin balfe,Kevin Balfe,man,manual
+Q6152562,Jane Mendelsohn,woman,wikidata_id
+Q375217,Adriana Trigiani,woman,wikidata_id
+Q323353,Dale Brown,man,wikidata_id
+Q6812469,Melinda Haynes,woman,wikidata_id
+Q710422,Raymond Khoury,man,wikidata_id
+Q7292502,Randy Wayne White,man,wikidata_id
+Q208101,Joseph Heller,man,wikidata_id
+Q2635762,Sara Gruen,woman,wikidata_id
+Q231424,Elizabeth Gilbert,woman,wikidata_id
+Q1928275,Michael Korda,man,wikidata_id
+Q313981,Robert Harris,man,wikidata_id
+name:boyd morrison,Boyd Morrison,man,wikidata_name_search
+Q27804504,Cynthia D'Aprix Sweeney,woman,wikidata_id
+Q7347798,Robert Morgan,man,wikidata_id
+Q2664403,Alan Lightman,man,wikidata_id
+Q18609288,Christina Schwarz,woman,wikidata_id
+Q260011,Geraldine Brooks,woman,prize_dataset
+Q26023376,Emma Cline,woman,wikidata_id
+name:robin burcell,Robin Burcell,woman,wikidata_name_search
+Q441067,Jane Smiley,woman,prize_dataset
+Q1909623,Matthew Stover,man,wikidata_id
+Q357970,Wilbur Smith,man,wikidata_id
+Q1929421,Nicholson Baker,man,wikidata_id
+name:caroline kennedy,Caroline Kennedy,woman,wikidata_name_search
+Q190631,Bette Midler,woman,wikidata_id
+Q13564244,Paula McLain,woman,wikidata_id
+Q5105924,Chris Bohjalian,man,wikidata_id
+Q3157819,Jacqueline Winspear,woman,wikidata_id
+Q447404,Nevada Barr,woman,wikidata_id
+Q4567381,Karen Kingsbury,woman,wikidata_id
+Q4973520,Eugenia Price,woman,wikidata_id
+Q370377,Joe Hill,man,wikidata_id
+Q442679,Louise Erdrich,woman,prize_dataset
+Q5386815,Eric Jerome Dickey,man,wikidata_id
+Q54917980,Mike Maden,man,wikidata_id
+Q1176577,David Sedaris,man,wikidata_id
+Q454920,Karen Marie Moning,woman,wikidata_id
+Q176909,Walker Percy,man,wikidata_id
+Q465700,Hilary Mantel,woman,wikidata_id
+name:ridley pearson,Ridley Pearson,man,wikidata_name_search
+Q272622,Kate Atkinson,woman,wikidata_id
+Q531759,Peter Mayle,man,wikidata_id
+name:brendan dubois,Brendan DuBois,man,wikidata_name_search
+Q736137,Gregory Maguire,man,wikidata_id
+Q13563137,Elizabeth Berg,woman,wikidata_id
+Q799543,Shirley Conran,woman,wikidata_id
+Q80133770,Kiley Reid,woman,wikidata_id
+Q8014284,William Landay,man,wikidata_id
+name:william bennett,William J. Bennett,man,manual
+Q232417,A. S. Byatt,woman,wikidata_id
+Q7422106,Sarah Blake,woman,wikidata_id
+Q274500,Sarah Dunant,woman,wikidata_id
+Q1805285,Allan Gurganus,man,wikidata_id
+Q273677,Johanna Lindsey,woman,wikidata_id
+Q452722,Alice Hoffman,woman,wikidata_id
+Q327278,John Lescroart,man,wikidata_id
+Q333251,Peter Benchley,man,wikidata_id
+name:don ferguson,Don Ferguson,man,manual
+Q313466,Michael Chabon,man,prize_dataset
+Q4538,Jonathan Winters,man,wikidata_id
+name:andrew bourelle,Andrew Bourelle,man,manual
+name:maureen strange foster,Maureen Strange Foster,woman,manual
+name:patti davis,Patti Davis,woman,wikidata_name_search
+Q236950,Erica Jong,woman,wikidata_id
+Q454595,Helen MacInnes,woman,wikidata_id
+Q16207229,Jonathan Cahn,man,wikidata_id
+Q1622795,Alex Berenson,man,wikidata_id
+name:owen king,Owen King,man,wikidata_name_search
+name:emily raymond,Emily Raymond,woman,manual
+Q6206118,Joanne Fluke,woman,wikidata_id
+Q6714,Wilhelm Grimm,man,wikidata_id
+Q451009,Elizabeth Peters,woman,wikidata_id
+Q1400307,Mark Helprin,man,wikidata_id
+Q1985394,Allan Folsom,man,wikidata_id
+Q202693,Jo Nesbo,man,wikidata_id
+Q268254,Marlo Morgan,woman,wikidata_id
+Q14155798,Fredrik Backman,man,wikidata_id
+Q1522742,Stephen L. Carter,man,wikidata_id
+Q188987,William Gibson,man,wikidata_id
+name:lee goldberg,Lee Goldberg,man,wikidata_name_search
+Q18421535,Ayana Mathis,woman,wikidata_id
+Q3002021,Craig Johnson,man,wikidata_id
+Q310048,Don DeLillo,man,prize_dataset
+Q545375,Robertson Davies,man,wikidata_id
+Q471021,Morris West,man,wikidata_id
+name:ve schwab,V.E. Schwab,woman,wikidata_name_search
+Q504317,Alan Bradley,man,wikidata_id
+Q445930,Diane Duane,woman,wikidata_id
+Q232772,Susanna Clarke,woman,wikidata_id
+Q7045396,Noah Hawley,man,wikidata_id
+Q588653,David Weber,man,wikidata_id
+Q764950,Richard Castle,man,wikidata_id
+Q7405266,Sally Quinn,woman,wikidata_id
+Q2830508,Alan Furst,man,wikidata_id
+Q18590295,Andy Weir,man,wikidata_id
+Q6812633,Melissa Bank,woman,wikidata_id
+name:gabrielle charbonnet,Gabrielle Charbonnet,woman,wikidata_name_search
+name:jewel kilcher,Jewel Kilcher,woman,wikidata_name_search
+name:jt ellison,J. T. Ellison,woman,wikidata_name_search
+Q3516315,Tawni O'Dell,woman,wikidata_id
+Q153701,Justin Cronin,man,wikidata_id
+Q152824,Susan Sontag,woman,prize_dataset
+Q7689755,Tayari Jones,woman,wikidata_id
+Q1354608,Erin Morgenstern,woman,wikidata_id
+Q1374243,Richard Price,man,wikidata_id
+Q54917984,Marc Cameron,man,wikidata_id
+Q518084,Jeannette Walls,woman,wikidata_id
+Q52255,Emma Donoghue,woman,wikidata_id
+Q19526,Maya Angelou,woman,wikidata_id
+Q5213748,Dan Jenkins,man,wikidata_id
+Q19810457,M. L. Stedman,woman,wikidata_id
+Q437810,Josephine Hart,woman,wikidata_id
+Q469349,Madeline Miller,woman,wikidata_id
+Q2550958,Diane Setterfield,woman,wikidata_id
+Q3661499,Joseph F. Girzone,man,wikidata_id
+Q7172000,Pete Hamill,man,wikidata_id
+Q514546,Patrick Rothfuss,man,wikidata_id
+name:barbara raskin,Barbara Raskin,woman,wikidata_name_search
+Q2416071,Thomas Flanagan,man,wikidata_id
+Q106714830,Alice Alfonsi,woman,wikidata_id
+Q2386817,Michael Palmer,man,wikidata_id
+Q4766560,Elizabeth Lowell,woman,wikidata_id
+Q23763114,Jessica Knoll,woman,wikidata_id
+Q4940683,Jacqueline Briskin,woman,wikidata_id
+name:richard marcinko,Richard Marcinko,man,wikidata_name_search
+name:max dilallo,Max DiLallo,man,manual
+Q188440,Irving Wallace,man,wikidata_id
+Q313007,Nick Hornby,man,wikidata_id
+Q40479,David Mitchell,man,wikidata_id
+Q15808036,Emma Straub,woman,wikidata_id
+name:peter telep,Peter Telep,man,wikidata_name_search
+name:james elward,James Elward,man,wikidata_name_search
+Q1351554,Peter David,man,wikidata_id
+name:felix francis,Felix Francis,man,wikidata_name_search
+name:john weisman,John Weisman,man,manual
+Q433994,Mary Gordon,woman,wikidata_id
+Q438024,Sara Paretsky,woman,wikidata_id
+Q444534,M.M. Kaye,woman,wikidata_id
+Q1174627,David Guterson,man,prize_dataset
+Q12881,Paulo Coelho,man,wikidata_id
+name:chris tebbetts,Chris Tebbetts,man,wikidata_name_search
+Q5126164,Clare Francis,woman,wikidata_id
+name:janet ahlberg,Janet Ahlberg,woman,manual
+name:jp delaney,J. P. Delaney,man,wikidata_name_search
+name:seamus heaney,Seamus Heaney,man,wikidata_name_search
+Q7315,E. T. A. Hoffmann,man,wikidata_id
+name:allan ahlberg,Allan Ahlberg,man,wikidata_name_search
+Q575345,Alan Dean Foster,man,wikidata_id
+Q7693001,Ted Bell,man,wikidata_id
+name:liza marklund,Liza Marklund,woman,wikidata_name_search
+name:alafair burke,Alafair Burke,woman,wikidata_name_search
+Q940902,Scott Smith,man,wikidata_id
+Q908571,Don Winslow,man,wikidata_id
+name:maria shriver,Maria Shriver,woman,manual
+Q5592199,Graeme Base,man,wikidata_id
+name:wm paul young,Wm. Paul Young,man,wikidata_name_search
+Q217110,Orson Scott Card,man,wikidata_id
+Q16961273,Sarah Addison Allen,woman,wikidata_id
+Q46248,Terry Pratchett,man,wikidata_id
+Q18355929,Ocean Vuong,man,wikidata_id
+Q2038095,Karl Marlantes,man,wikidata_id
+Q214660,John Fowles,man,wikidata_id
+Q216896,L. Ron Hubbard,man,wikidata_id
+Q2263,Tom Hanks,man,wikidata_id
+Q232212,Tracy Chevalier,woman,wikidata_id
+Q23685,Jimmy Carter,man,wikidata_id
+Q237420,Donna Leon,woman,wikidata_id
+Q242351,Ivana Trump,woman,wikidata_id
+Q2426488,Thomas Perry,man,wikidata_id
+Q253926,Marilynne Robinson,woman,prize_dataset
+Q4383379,Karen Joy Fowler,woman,prize_dataset
+Q272855,Kazuo Ishiguro,man,wikidata_id
+Q3052385,Emily St. John Mandel,woman,wikidata_id
+Q311591,Seth Grahame-Smith,man,wikidata_id
+Q402664,Junot Díaz,man,prize_dataset
+Q173540,Margaret Mitchell,woman,wikidata_id
+Q356429,Troy Denning,man,wikidata_id
+Q16473,Steve Martin,man,wikidata_id
+Q15452495,Ta-Nehisi Coates,man,wikidata_id
+Q4765521,Anita Diamant,woman,wikidata_id
+Q4766601,Ann Packer,woman,wikidata_id
+Q476660,Lisa Jackson,woman,wikidata_id
+Q1633025,Robert Stone,man,wikidata_id
+Q1619374,Rebecca Wells,woman,wikidata_id
+Q106476945,Martha Hall Kelly,woman,wikidata_id
+Q6152306,Jane Green,woman,wikidata_id
+name:taylor jenkins reid,Taylor Jenkins Reid,woman,wikidata_name_search
+Q275328,Christie Golden,woman,wikidata_id
+Q7345493,Robert Hicks,man,wikidata_id
+Q721386,Don Imus,man,wikidata_id
+Q296752,Carlos Ruiz Zafón,man,wikidata_id
+Q301632,Aaron Allston,man,wikidata_id
+Q3243146,Mohsin Hamid,man,wikidata_id
+Q63341394,Tommy Orange,man,wikidata_id
+Q6761576,Maria Semple,woman,wikidata_id
+Q6759997,Margaret Wander Bonanno,woman,wikidata_id
+Q272794,Laurie R. King,woman,wikidata_id
+Q6500240,Lauren Groff,woman,wikidata_id
+Q6178198,Jennifer Chiaverini,woman,wikidata_id
+Q6376412,Katherine Howe,woman,wikidata_id
+Q6369994,Karen Robards,woman,wikidata_id
+Q6808023,Meg Wolitzer,woman,wikidata_id
+Q2558063,Lev Grossman,man,wikidata_id
+Q264283,Jennifer Egan,woman,prize_dataset
+Q254983,William Safire,man,wikidata_id
+Q17386413,Silvia Moreno-Garcia,woman,wikidata_id
+name:doug dorst,Doug Dorst,man,wikidata_name_search
+Q1614481,Javier Sierra,man,wikidata_id
+Q19665989,Pierce Brown,man,wikidata_id
+Q21086870,Brunonia Barry,woman,wikidata_id
+name:ann napolitano,Ann Napolitano,woman,wikidata_name_search
+name:andrew child,Andrew Child,man,wikidata_name_search
+Q140052,Zadie Smith,woman,wikidata_id
+Q1368134,Steve Perry,man,wikidata_id
+Q357108,Jeffrey Eugenides,man,prize_dataset
+Q13563049,Julie Salamon,woman,wikidata_id
+Q957931,James Luceno,man,wikidata_id
+name:nancy allen,Nancy Allen,woman,wikidata_name_search
+Q9153566,Nancy Horan,woman,wikidata_id
+name:neil mcmahon,Neil McMahon,man,wikidata_name_search
+name:parnell hall,Parnell Hall,man,wikidata_name_search
+Q1243147,Plum Sykes,woman,wikidata_id
+name:rebecca serle,Rebecca Serle,woman,wikidata_name_search
+Q113233,Audrey Niffenegger,woman,wikidata_id
+Q48791680,Carmen Carter,woman,wikidata_id
+Q903331,Dee Brown,man,wikidata_id
+Q440793,Kay Hooper,woman,wikidata_id
+Q454836,Mary Oliver,woman,wikidata_id
+Q5548861,Gerald A. Browne,man,wikidata_id
+Q466167,Herman Koch,man,wikidata_id
+Q5110744,Christina Baker Kline,woman,wikidata_id
+Q459925,B. J. Novak,man,wikidata_id
+Q42211812,Jessica Shattuck,woman,wikidata_id
+Q547794,Richard Ford,man,prize_dataset
+Q5444469,Fern Michaels,woman,wikidata_id
+Q54861296,Sally Rooney,woman,wikidata_id
+Q4732812,Allison Pearson,woman,wikidata_id
+Q589497,Dave Eggers,man,wikidata_id
+Q465890,Kate Morton,woman,wikidata_id
+Q550996,Hank Green,man,wikidata_id
+name:guillermo del toro,Guillermo del Toro,man,wikidata_name_search
+Q1699753,John Darnton,man,wikidata_id
+name:harriet parke,Harriet Parke,woman,manual
+Q4720619,Alexandra Day,woman,wikidata_id
+Q2822929,Ace Atkins,man,wikidata_id
+Q288198,Barbara Hambly,woman,wikidata_id
+Q288627,Anne Perry,woman,wikidata_id
+Q28943640,Helen Simonson,woman,wikidata_id
+Q451839,Nancy Grace,woman,wikidata_id
+Q291779,Kathleen E. Woodiwiss,woman,wikidata_id
+name:jm dillard,J.M. Dillard,woman,wikidata_name_search
+name:garfield reeves stevens,Garfield Reeves-Stevens,man,wikidata_name_search
+Q465179,Marion Zimmer Bradley,woman,wikidata_id
+Q272194,Ted Hughes,man,wikidata_id
+name:elizabeth wetmore,Elizabeth Wetmore,woman,wikidata_name_search
+Q983243,Stephen Hunter,man,wikidata_id
+Q93166,Milan Kundera,man,wikidata_id
+Q5362785,Elizabeth Forsythe Hailey,woman,wikidata_id
+Q533373,Kathy Tyers,woman,wikidata_id
+Q21512147,Chuck Wendig,man,wikidata_id
+Q457177,Danielle Trussoni,woman,wikidata_id
+Q20948755,Kevin Kwan,man,wikidata_id
+Q2055564,Tom Perrotta,man,wikidata_id
+Q529082,Claire Messud,woman,wikidata_id
+Q24663186,Leila Meacham,woman,wikidata_id
+Q8006640,William J. Caunitz,man,wikidata_id
+Q193346,Henning Mankell,man,wikidata_id
+name:chloe benjamin,Chloe Benjamin,woman,wikidata_name_search
+name:chuck hogan,Chuck Hogan,man,wikidata_name_search
+Q181917,David Niven,man,wikidata_id
+Q439226,Tea Obreht,woman,wikidata_id
+Q266959,Margaret Truman,woman,wikidata_id
+name:judith reeves stevens,Judith Reeves-Stevens,woman,wikidata_name_search
+Q16211564,Marlon James,man,wikidata_id
+name:lara prescott,Lara Prescott,woman,wikidata_name_search
+Q313593,Michael Ondaatje,man,wikidata_id
+Q317491,Greg Bear,man,wikidata_id
+Q3177574,Jesmyn Ward,woman,prize_dataset
+Q56073649,Linda Holmes,woman,wikidata_id
+Q47490001,Anne Hillerman,woman,wikidata_id
+Q1242948,Alice McDermott,woman,prize_dataset
+Q5694142,Marie Benedict,woman,wikidata_id
+Q3732112,Ernest Cline,man,wikidata_id
+name:raymond chandler,Raymond Chandler,man,wikidata_name_search
+Q1173398,Dave Wolverton,man,wikidata_id
+name:rumaan alam,Rumaan Alam,man,wikidata_name_search
+name:therese anne fowler,Therese Anne Fowler,woman,wikidata_name_search
+Q355438,Patrick O'Brian,man,wikidata_id
+Q108941,Carrie Fisher,woman,wikidata_id
+name:vincent lardo,Vincent Lardo,man,wikidata_name_search
+Q6125032,Jake Tapper,man,wikidata_id
+Q356357,Mark Haddon,man,wikidata_id
+Q1058570,Chad Harbach,man,wikidata_id
+Q105412896,Marisa de los Santos,woman,wikidata_id
+Q6105174,J. Courtney Sullivan,woman,wikidata_id
+Q3168992,Sister Souljah,woman,wikidata_id
+name:phoef sutton,Phoef Sutton,man,wikidata_name_search
+name:michael dorris,Michael Dorris,man,wikidata_name_search
+Q673567,Dave Barry,man,wikidata_id
+Q1532656,John Hart,man,wikidata_id
+name:marguerite duras,Marguerite Duras,woman,wikidata_name_search
+name:marisha pessi,Marisha Pessi,woman,manual
+Q534738,William Kent Krueger,man,wikidata_id
+name:michael brandman,Michael Brandman,man,manual
+Q510320,Paul Theroux,man,wikidata_id
+name:james kunetka,James W. Kunetka,man,wikidata_name_search
+name:anders roslund,Anders Roslund,man,wikidata_name_search
+name:borge hellstrom,Borge Hellstrom,man,wikidata_name_search
+name:jill dembowski,Jill Dembowski,woman,manual
+Q20640708,Sarah J. Maas,woman,wikidata_id
+name:oliver north,Oliver North,man,manual
+Q5296490,Donna VanLiere,woman,wikidata_id
+Q513262,Judith Guest,woman,wikidata_id
+name:greg dinallo,Greg Dinallo,man,manual
+Q16202760,Mary Beth Keane,woman,wikidata_id
+name:whitley strieber,Whitley Strieber,man,wikidata_name_search
+name:joe musser,Joe Musser,man,manual
+Q99395425,Riley Sager,man,wikidata_id
+Q5129181,Claudia Gray,woman,wikidata_id
+name:joseph fink,Joseph Fink,man,wikidata_name_search
+Q983249,Michel Faber,man,wikidata_id
+name:william shatner,William Shatner,man,manual
+Q204168,Lorrie Moore,woman,wikidata_id
+name:brian sitts,Brian Sitts,man,manual
+Q152843,Joan Collins,woman,wikidata_id
+name:mary carey,Mary Carey,woman,manual
+name:frank costantini,Frank Costantini,man,manual
+Q1191315,Michael Reaves,man,wikidata_id
+Q118383953,Tara Conklin,woman,wikidata_id
+Q1612773,Christopher Reich,man,wikidata_id
+name:donald mccaig,Donald McCaig,man,wikidata_name_search
+Q18026907,Phil Klay,man,prize_dataset
+name:jd barker,J.D. Barker,man,manual
+name:jeffrey cranor,Jeffrey Cranor,man,wikidata_name_search
+Q4749108,Amy Bloom,woman,wikidata_id
+name:jennifer crusie,Jennifer Crusie,woman,wikidata_name_search
+Q5045438,Carolyn Parkhurst,woman,wikidata_id
+name:rita mae brown,Rita Mae Brown,woman,wikidata_name_search
+Q167289,Michael Jan Friedman,man,wikidata_id
+name:russell blake,Russell Blake,man,wikidata_name_search
+name:shan serafin,Shan Serafin,man,manual
+Q1942017,Ted Dekker,man,wikidata_id
+Q440569,A.C. Crispin,woman,wikidata_id
+Q95389379,Kate Elizabeth Russell,woman,wikidata_id
+Q27757818,Yaa Gyasi,woman,wikidata_id
+Q2468256,Lisa Kleypas,woman,wikidata_id
+Q3296143,Mary Balogh,woman,wikidata_id
+Q6228586,John Darnielle,man,wikidata_id
+Q39987,Ann Brashares,woman,wikidata_id
+Q778585,Mark Frost,man,wikidata_id
+Q6370083,Karen Thompson Walker,woman,wikidata_id
+Q6375855,Kate White,woman,wikidata_id
+Q7408727,Samantha Shannon,woman,wikidata_id
+Q43325488,Liz Moore,woman,wikidata_id
+Q28170,Max Brooks,man,wikidata_id
+Q237555,Sarah Waters,woman,wikidata_id
+Q42307278,Shari Lapena,woman,wikidata_id
+Q6778812,Mary Alice Monroe,woman,wikidata_id
+Q552911,Sean Williams,man,wikidata_id
+Q55646450,Matthew Thomas,man,wikidata_id
+Q289812,Marisha Pessl,woman,wikidata_id
+Q714485,Walter Jon Williams,man,wikidata_id
+Q713778,Jasper Fforde,man,wikidata_id
+Q5538431,George Dawes Green,man,wikidata_id
+Q301372,Gary Jennings,man,wikidata_id
+Q337384,Peter Hoeg,man,wikidata_id
+Q76498,Michael Ende,man,wikidata_id
+Q368127,Elena Ferrante,woman,wikidata_id
+Q359548,Jonathan Safran Foer,man,wikidata_id
+Q909874,Brent Weeks,man,wikidata_id
+Q2349371,Marek Halter,man,wikidata_id
+Q3499028,Alex North,man,wikidata_id
+Q4766241,Ann B. Ross,woman,wikidata_id
+Q556815,Philip Kerr,man,wikidata_id
+Q423597,Armistead Maupin,man,wikidata_id
+Q13914,Yann Martel,man,wikidata_id
+Q4726063,Alice Randall,woman,wikidata_id
+name:toni kelner,Toni L. P. Kelner,woman,wikidata_name_search
+name:tracy hickman,Tracy Hickman,man,wikidata_name_search
+Q6695027,Luanne Rice,woman,wikidata_id
+Q1351191,Richard Flanagan,man,wikidata_id
+Q1349297,James Frey,man,wikidata_id
+name:tod goldberg,Tod Goldberg,man,wikidata_name_search
+Q310257,Michael Cunningham,man,prize_dataset
+name:lolly winston,Lolly Winston,woman,wikidata_name_search
+name:margaret weis,Margaret Weis,woman,wikidata_name_search
+Q66741972,Heather Morris,woman,wikidata_id
+Q6142591,James S.A. Corey,man,manual
+Q105994,Patrick Suskind,man,wikidata_id
+Q6120237,Jacqueline Woodson,woman,wikidata_id
+name:lily king,Lily King,woman,wikidata_name_search
+Q369632,Ed McBain,man,wikidata_id
+name:leigh eddings,Leigh Eddings,woman,wikidata_name_search
+Q1544996,Greg Weisman,man,wikidata_id
+Q6811252,Melanie Benjamin,woman,wikidata_id
+name:lara adrian,Lara Adrian,woman,wikidata_name_search
+name:william forstchen,William R. Forstchen,man,wikidata_name_search
+Q472457,Tom Rachman,man,wikidata_id
+Q15522372,Jenny Offill,woman,wikidata_id
+Q1334536,Tom Rob Smith,man,wikidata_id
+Q65969383,Tamsyn Muir,woman,wikidata_id
+Q112507011,John Kenney,man,wikidata_id
+Q1065901,Charles Johnson,man,prize_dataset
+Q37150,Lana Del Rey,woman,wikidata_id
+name:roy johansen,Roy Johansen,man,wikidata_name_search
+name:rosie walsh,Rosie Walsh,woman,wikidata_name_search
+Q112555342,Julie Clark,woman,wikidata_id
+Q340016,Denis Johnson,man,prize_dataset
+Q112081755,Karen Cleveland,woman,wikidata_id
+name:richard preston,Richard Preston,man,wikidata_name_search
+Q353893,Lawrence Wright,man,wikidata_id
+Q11326950,Harold Coyle,man,wikidata_id
+name:spencer quinn,Spencer Quinn,man,wikidata_name_search
+name:richard chizmar,Richard Chizmar,man,manual
+Q3292072,Stephen White,man,wikidata_id
+name:rebecca cantrell,Rebecca Cantrell,woman,wikidata_name_search
+name:stephen chbosky,Stephen Chbosky,man,wikidata_name_search
+Q50377334,Gabriel Tallent,man,wikidata_id
+Q57915865,Lindsay Ellis,woman,wikidata_id
+name:peter evanovich,Peter Evanovich,man,manual
+Q6370122,Karen White,woman,wikidata_id
+name:julia london,Julia London,woman,wikidata_name_search
+Q318431,Ian Rankin,man,wikidata_id
+Q6145336,James Wesley Rawles,man,wikidata_id
+Q50825770,Jason Fry,man,wikidata_id
+Q1258747,Drew Karpyshyn,man,wikidata_id
+Q6391763,Kent Haruf,man,wikidata_id
+Q1292044,Michael Savage,man,wikidata_id
+name:newt gingrich,Newt Gingrich,man,manual
+Q5090050,Chelsea Cain,woman,wikidata_id
+Q313246,David Foster Wallace,man,wikidata_id
+Q13102113,Chris Pavone,man,wikidata_id
+Q15703238,Rainbow Rowell,woman,wikidata_id
+Q7087130,Olive Ann Burns,woman,wikidata_id
+Q55389841,B. A. Paris,woman,wikidata_id
+Q892108,Peter Matthiessen,man,prize_dataset
+Q443055,Sebastian Faulks,man,wikidata_id
+Q366575,Robert M. Pirsig,man,wikidata_id
+Q20630583,Blake Crouch,man,wikidata_id
+Q237687,Anita Brookner,woman,wikidata_id
+Q242162,Vonda N. McIntyre,woman,wikidata_id
+Q441935,Carolyn Hennesy,woman,wikidata_id
+Q242643,Naomi Novik,woman,wikidata_id
+Q52696436,Katherine Arden,woman,wikidata_id
+Q2427544,N.K. Jemisin,woman,wikidata_id
+Q7945367,W. Bruce Cameron,man,wikidata_id
+Q547926,Cathleen Schine,woman,wikidata_id
+Q18687886,Anthony Hyde,man,wikidata_id
+Q18534249,Halsey,woman,wikidata_id
+Q7802897,Tilly Bagshawe,woman,wikidata_id
+Q256671,Miranda July,woman,wikidata_id
+Q529566,Nalini Singh,woman,wikidata_id
+Q2125259,Joseph Finder,man,wikidata_id
+Q15991434,Allison Pataki,woman,wikidata_id
+Q446483,Laura Lippman,woman,wikidata_id
+Q97704232,Abi Daré,woman,wikidata_id
+Q21980382,Garth Risk Hallberg,man,wikidata_id
+Q98101102,Stephanie Danler,woman,wikidata_id
+Q219483,Judith Viorst,woman,wikidata_id
+Q943273,Mark Winegardner,man,wikidata_id
+Q229840,E. Annie Proulx,woman,prize_dataset
+Q93620,Christopher Paolini,man,wikidata_id
+Q983568,Iain Pears,man,wikidata_id
+Q984352,S. J. Watson,man,wikidata_id
+Q44727192,Beatriz Williams,woman,wikidata_id
+name:aimee molloy,Aimee Molloy,woman,manual
+name:alex demille,Alex DeMille,man,manual
+name:alina adams,Alina Adams,woman,manual
+Q4878309,Bebe Moore Campbell,woman,wikidata_id
+Q456473,Kresley Cole,woman,wikidata_id
+Q18209683,Leigh Bardugo,woman,wikidata_id
+Q262116,Kate Mosse,woman,wikidata_id
+Q2646833,Alice Adams,woman,wikidata_id
+name:dorien kelly,Dorien Kelly,woman,manual
+Q47241142,Taffy Brodesser-Akner,woman,wikidata_id
+Q2880806,Phillip Margolin,man,wikidata_id
+name:jamie lee curtis,Jamie Lee Curtis,woman,wikidata_name_search
+name:jan brett,Jan Brett,woman,wikidata_name_search
+Q16216524,Ian Doescher,man,wikidata_id
+Q2892695,James McBride,man,prize_dataset
+name:jeff lindsay,Jeff Lindsay,man,wikidata_name_search
+Q721268,Roger Stern,man,wikidata_id
+name:jesse kellerman,Jesse Kellerman,man,wikidata_name_search
+Q295431,Julian Barnes,man,wikidata_id
+Q966228,Colum McCann,man,prize_dataset
+name:joan hess,Joan Hess,woman,wikidata_name_search
+Q16150531,Andy Andrews,man,wikidata_id
+Q298417,Karen Traviss,woman,wikidata_id
+Q298761,Clive Barker,man,wikidata_id
+Q7279300,Rachel Kushner,woman,wikidata_id
+name:jack henderson,Jack Henderson,man,wikidata_name_search
+Q4685212,Adrian McKinty,man,wikidata_id
+name:fiona barton,Fiona Barton,woman,manual
+Q180223,Matthew Pearl,man,wikidata_id
+Q27063193,Delilah S. Dawson,woman,wikidata_id
+Q17986282,Rae Carson,woman,wikidata_id
+Q1779816,Ernest K. Gann,man,wikidata_id
+name:etaf rum,Etaf Rum,woman,wikidata_name_search
+Q176558,Annie Dillard,woman,wikidata_id
+Q7608321,Stephanie Laurens,woman,wikidata_id
+Q28113644,Nathan Hill,man,wikidata_id
+Q17411248,Edan Lepucki,woman,wikidata_id
+name:gardner dozois,Gardner Dozois,man,manual
+name:general sir john hackett,General Sir John Hackett,man,manual
+Q4354877,Lisa Jewell,woman,wikidata_id
+Q272861,Deborah Crombie,woman,wikidata_id
+Q279305,Anthony Horowitz,man,wikidata_id
+Q2087069,Philipp Meyer,man,wikidata_id

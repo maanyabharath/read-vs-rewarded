@@ -1,0 +1,130 @@
+prize_year,prize,full_name,gender,title_of_winning_book,qid,name_key,person_id,author_person_id
+1980,National Book Award,John Irving,male,The World According To Garp,Q310379,john irving,Q310379,Q310379
+1980,National Book Award,William Styron,male,Sophie's Choice,Q245257,william styron,Q245257,Q245257
+1980,Pulitzer,Norman Mailer,male,The Executioner's Song,Q180962,norman mailer,Q180962,Q180962
+1981,National Book Award,John Cheever,male,The Stories Of John Cheever,Q336151,john cheever,Q336151,
+1981,National Book Award,Wright Morris,male,Plains Song: For Female Voices,Q920901,wright morris,Q920901,
+1981,National Book Award,Ann Arsensberg,female,Sister Wolf,,ann arsensberg,name:ann arsensberg,
+1981,PEN/Faulkner,Walter Abish,male,How German Is It?,Q213806,walter abish,Q213806,
+1981,Pulitzer,John Kennedy Toole,male,A Confederacy Of Dunces,Q313739,john kennedy toole,Q313739,
+1982,National Book Award,William Maxwell,male,"So Long, See You Tomorrow",Q1541271,william maxwell,Q1541271,
+1982,National Book Award,John Updike,male,Rabbit Is Rich,Q105756,john updike,Q105756,Q105756
+1982,PEN/Faulkner,David Bradley,male,Seaview,Q5231656,david bradley,Q5231656,
+1982,Pulitzer,John Updike,male,Rabbit Is Rich,Q105756,john updike,Q105756,Q105756
+1983,National Book Award,Gloria Naylor,female,The Women Of Brewster Place,Q3510225,gloria naylor,Q3510225,
+1983,National Book Award,Alice Walker,female,The Color Purple,Q215868,alice walker,Q215868,Q215868
+1983,National Book Award,Eudora Welty,female,The Collected Stories Of Eudora Welty,Q259364,eudora welty,Q259364,
+1983,PEN/Faulkner,Toby Olson,male,The Barracks Thief,Q3530181,toby olson,Q3530181,
+1983,Pulitzer,Alice Walker,female,The Color Purple,Q215868,alice walker,Q215868,Q215868
+1984,National Book Award,Ellen Gilchrist,female,Victory Over Japan: A Book Of Stories[,Q546275,ellen gilchrist,Q546275,
+1984,National Book Award,Harriet Doerr,female,Stones For Ibarra,Q5664087,harriet doerr,Q5664087,
+1984,PEN/Faulkner,John Edgar Wideman,male,The Old Forest And Other Stories,Q688739,john edgar wideman,Q688739,
+1984,Pulitzer,William Kennedy,male,Ironweed,Q31984,william kennedy,Q31984,
+1985,National Book Award,Don DeLillo,male,White Noise,Q310048,don delillo,Q310048,Q310048
+1985,National Book Award,Bob Shacochis,male,Easy In The Islands,Q4933931,bob shacochis,Q4933931,
+1985,PEN/Faulkner,Tobias Wolff,male,The Barracks Thief,Q495754,tobias wolff,Q495754,
+1985,Pulitzer,Alison Lurie,female,Foreign Affairs,Q272638,alison lurie,Q272638,
+1986,National Book Award,E. L. Doctorow,male,World's Fair,Q335232,el doctorow,Q335232,Q335232
+1986,PEN/Faulkner,Peter Taylor,male,The Old Forest And Other Stories,Q979076,peter taylor,Q979076,
+1986,Pulitzer,Larry McMurtry,male,Lonesome Dove,Q611672,larry mcmurtry,Q611672,Q611672
+1987,National Book Award,Larry Heinemann,male,Paco's Story,Q6490488,larry heinemann,Q6490488,
+1987,PEN/Faulkner,Richard Wiley,male,Soldiers In Hiding,Q7329972,richard wiley,Q7329972,
+1987,Pulitzer,Peter Taylor,male,A Summons To Memphis,Q979076,peter taylor,Q979076,
+1988,National Book Award,Pete Dexter,male,Paris Trout,Q458445,pete dexter,Q458445,
+1988,PEN/Faulkner,T. Coraghessan Boyle,male,World's End,Q786526,t coraghessan boyle,Q786526,
+1988,Pulitzer,Toni Morrison,female,Beloved,Q72334,toni morrison,Q72334,Q72334
+1989,National Book Award,John Casey,male,Spartina,Q6225438,john casey,Q6225438,
+1989,PEN/Faulkner,James Salter,male,Dusk,Q1395915,james salter,Q1395915,
+1989,Pulitzer,Anne Tyler,female,Breathing Lessons,Q235615,anne tyler,Q235615,Q235615
+1990,National Book Award,Charles Johnson,male,Middle Passage,Q1065092,charles johnson,Q1065092,Q1065901
+1990,PEN/Faulkner,E. L. Doctorow,male,Billy Bathgate,Q335232,el doctorow,Q335232,Q335232
+1990,Pulitzer,Oscar Hijuelos,male,The Mambo Kings Play Songs Of Love,Q579475,oscar hijuelos,Q579475,
+1991,National Book Award,Norman Rush,male,Mating,Q1215607,norman rush,Q1215607,
+1991,PEN/Faulkner,John Edgar Wideman,male,Philadelphia Fire,Q688739,john edgar wideman,Q688739,
+1991,Pulitzer,John Updike,male,Rabbit At Rest,Q105756,john updike,Q105756,Q105756
+1992,National Book Award,Cormac McCarthy,male,All The Pretty Horses,Q272610,cormac mccarthy,Q272610,Q272610
+1992,PEN/Faulkner,Don DeLillo,male,Mao Ii,Q310048,don delillo,Q310048,Q310048
+1992,Pulitzer,Jane Smiley,female,A Thousand Acres,Q441067,jane smiley,Q441067,Q441067
+1993,National Book Award,Annie Proulx,female,The Shipping News,Q229840,annie proulx,Q229840,Q229840
+1993,PEN/Faulkner,Annie Proulx,female,Postcards,Q229840,annie proulx,Q229840,Q229840
+1993,Pulitzer,Robert Olen Butler,male,A Good Scent From A Strange Mountain,Q503497,robert olen butler,Q503497,
+1994,National Book Award,William Gaddis,male,A Frolic Of His Own,Q456958,william gaddis,Q456958,
+1994,PEN/Faulkner,Philip Roth,male,Operation Shylock,Q187019,philip roth,Q187019,Q187019
+1994,Pulitzer,Annie Proulx,female,The Shipping News,Q229840,annie proulx,Q229840,Q229840
+1995,National Book Award,Philip Roth,male,Sabbath's Theater,Q187019,philip roth,Q187019,Q187019
+1995,PEN/Faulkner,David Guterson,male,Snow Falling On Cedars,Q1174627,david guterson,Q1174627,Q1174627
+1995,Pulitzer,Carol Shields,female,The Stone Diaries,Q259956,carol shields,Q259956,
+1996,National Book Award,Andrea Barrett,female,Ship Fever And Other Stories,Q49065,andrea barrett,Q49065,
+1996,PEN/Faulkner,Richard Ford,male,Independence Day,Q547794,richard ford,Q547794,Q547794
+1996,Pulitzer,Richard Ford,male,Independence Day,Q547794,richard ford,Q547794,Q547794
+1997,National Book Award,Charles Frazier,male,Cold Mountain,Q1064454,charles frazier,Q1064454,Q1064454
+1997,PEN/Faulkner,Gina Berriault,female,Women In Their Beds,Q5562841,gina berriault,Q5562841,
+1997,Pulitzer,Steven Millhauser,male,Martin Dressler: The Tale Of An American Dreamer,Q640807,steven millhauser,Q640807,
+1998,National Book Award,Alice McDermott,female,Charming Billy,Q1242948,alice mcdermott,Q1242948,Q1242948
+1998,PEN/Faulkner,Rafi Zabor,male,The Bear Comes Home,Q7282644,rafi zabor,Q7282644,
+1998,Pulitzer,Philip Roth,male,American Pastoral,Q187019,philip roth,Q187019,Q187019
+1999,National Book Award,Ha Jin,male,Waiting,Q121778,ha jin,Q121778,
+1999,PEN/Faulkner,Michael Cunningham,male,The Hours,Q310257,michael cunningham,Q310257,Q310257
+1999,Pulitzer,Michael Cunningham,male,The Hours,Q310257,michael cunningham,Q310257,Q310257
+2000,National Book Award,Susan Sontag,female,In America,Q152824,susan sontag,Q152824,Q152824
+2000,PEN/Faulkner,Ha Jin,male,Waiting,Q121778,ha jin,Q121778,
+2000,Pulitzer,Jhumpa Lahiri,female,Interpreter Of Maladies,Q465208,jhumpa lahiri,Q465208,Q465208
+2001,National Book Award,Jonathan Franzen,male,The Corrections,Q316607,jonathan franzen,Q316607,Q316607
+2001,PEN/Faulkner,Philip Roth,male,The Human Stain,Q187019,philip roth,Q187019,Q187019
+2001,Pulitzer,Michael Chabon,male,The Amazing Adventures Of Kavalier & Clay,Q313466,michael chabon,Q313466,Q313466
+2002,National Book Award,Julia Glass,female,Three Junes,Q6306433,julia glass,Q6306433,
+2002,PEN/Faulkner,Ann Patchett,female,Bel Canto,Q433485,ann patchett,Q433485,Q433485
+2002,Pulitzer,Richard Russo,male,Empire Falls,Q558430,richard russo,Q558430,Q558430
+2003,National Book Award,Shirley Hazzard,female,The Great Fire,Q1230809,shirley hazzard,Q1230809,
+2003,PEN/Faulkner,Sabina Murray,female,The Caprices,Q7396119,sabina murray,Q7396119,
+2003,Pulitzer,Jeffrey Eugenides,male,Middlesex,Q357108,jeffrey eugenides,Q357108,Q357108
+2004,National Book Award,Lily Tuck,female,The News From Paraguay,Q1245105,lily tuck,Q1245105,
+2004,PEN/Faulkner,John Updike,male,The Early Stories 1953-1975,Q105756,john updike,Q105756,Q105756
+2004,Pulitzer,Edward P. Jones,male,The Known World,Q942627,edward jones,Q942627,
+2005,National Book Award,William T. Vollman,male,Europe Central,Q29344,william vollman,Q29344,
+2005,PEN/Faulkner,Ha Jin,male,War Trash,Q121778,ha jin,Q121778,
+2005,Pulitzer,Marilynne Robinson,female,Gilead,Q253926,marilynne robinson,Q253926,Q253926
+2006,National Book Award,Richard Powers,male,The Echo Maker,Q638179,richard powers,Q638179,
+2006,PEN/Faulkner,E. L. Doctorow,male,The March,Q335232,el doctorow,Q335232,Q335232
+2006,Pulitzer,Geraldine Brooks,female,March,Q260011,geraldine brooks,Q260011,Q260011
+2007,National Book Award,Denis Johnson,male,Tree Of Smoke,Q340016,denis johnson,Q340016,Q340016
+2007,PEN/Faulkner,Philip Roth,male,Everyman,Q187019,philip roth,Q187019,Q187019
+2007,Pulitzer,Cormac McCarthy,male,The Road,Q272610,cormac mccarthy,Q272610,Q272610
+2008,National Book Award,Peter Matthiessen,male,Shadow Country,Q892108,peter matthiessen,Q892108,Q892108
+2008,PEN/Faulkner,Kate Christensen,female,The Great Man,Q6375429,kate christensen,Q6375429,
+2008,Pulitzer,Junot Diaz,male,The Brief Wondrous Life Of Oscar Wao,Q402664,junot diaz,Q402664,Q402664
+2009,National Book Award,Colum McCann,male,Let The Great World Spin,Q966228,colum mccann,Q966228,Q966228
+2009,PEN/Faulkner,Joseph O'Neill,male,Netherland,Q151708,joseph oneill,Q151708,
+2009,Pulitzer,Elizabeth Strout,female,Olive Kitteridge,Q262712,elizabeth strout,Q262712,Q262712
+2010,National Book Award,Jaimy Gordon,female,Lord Of Misrule,Q1678769,jaimy gordon,Q1678769,
+2010,PEN/Faulkner,Sherman Alexie,male,War Dances,Q727331,sherman alexie,Q727331,
+2010,Pulitzer,Paul Harding,male,Tinkers,Q692219,paul harding,Q692219,
+2011,National Book Award,Jesmyn Ward,female,Salvage The Bones,Q3177574,jesmyn ward,Q3177574,Q3177574
+2011,PEN/Faulkner,Deborah Eisenberg,female,The Collected Stories Of Deborah Eisenberg,Q528096,deborah eisenberg,Q528096,
+2011,Pulitzer,Jennifer Egan,female,A Visit From The Goon Squad,Q264283,jennifer egan,Q264283,Q264283
+2012,National Book Award,Louise Erdrich,female,The Round House,Q442679,louise erdrich,Q442679,Q442679
+2012,PEN/Faulkner,Julie Otsuka,female,The Buddha In The Attic,Q275602,julie otsuka,Q275602,
+2013,National Book Award,James McBride,male,The Good Lord Bird,Q2892695,james mcbride,Q2892695,Q2892695
+2013,PEN/Faulkner,Benjamine Alire Saenz,male,Everything Begins & Ends At The Kentucky Club,,benjamine alire saenz,name:benjamine alire saenz,
+2013,Pulitzer,Adam Johnson,male,The Orphan Master's Son,Q4679309,adam johnson,Q4679309,
+2014,National Book Award,Phil Klay,male,Redeployment,Q18026907,phil klay,Q18026907,Q18026907
+2014,PEN/Faulkner,Karen Joy Fowler,female,We Are All Completely Beside Ourselves,Q4383379,karen joy fowler,Q4383379,Q4383379
+2014,Pulitzer,Donna Tartt,female,The Goldfinch,Q255339,donna tartt,Q255339,Q255339
+2015,National Book Award,Adam Johnson,male,Fortune Smiles,Q4679309,adam johnson,Q4679309,
+2015,PEN/Faulkner,Atticus Lish,male,Preparation For The Next Life,Q20657191,atticus lish,Q20657191,
+2015,Pulitzer,Anthony Doerr,male,All The Light We Cannot See,Q2754186,anthony doerr,Q2754186,Q2754186
+2016,National Book Award,Colson Whitehead,male,The Underground Railroad,Q509662,colson whitehead,Q509662,Q509662
+2016,PEN/Faulkner,James Hannaham,male,Delicious Foods,Q53567407,james hannaham,Q53567407,
+2016,Pulitzer,Viet Thanh Nguyen,male,The Sympathizer,Q23887092,viet thanh nguyen,Q23887092,
+2017,National Book Award,Jesmyn Ward,female,"Sing, Unburied, Sing",Q3177574,jesmyn ward,Q3177574,Q3177574
+2017,PEN/Faulkner,Imbolo Mbue,female,Behold The Dreamers,Q23816363,imbolo mbue,Q23816363,
+2017,Pulitzer,Colson Whitehead,male,The Underground Railroad,Q509662,colson whitehead,Q509662,Q509662
+2018,National Book Award,Sigrid Nunez,female,The Friend,Q7513133,sigrid nunez,Q7513133,
+2018,PEN/Faulkner,Joan Silber,female,Improvement,Q6205451,joan silber,Q6205451,
+2018,Pulitzer,Andrew Sean Greer,male,Less,Q457601,andrew sean greer,Q457601,
+2019,National Book Award,Susan Choi,female,Trust Excercise,Q7647669,susan choi,Q7647669,
+2019,PEN/Faulkner,Azareen Van Der Vliet Oloomi,female,Call Me Zebra,Q65196385,azareen van der vliet oloomi,Q65196385,
+2019,Pulitzer,Richard Powers,male,The Overstory,Q638179,richard powers,Q638179,
+2020,National Book Award,Charles Yu,male,Interior China Town,Q5083786,charles yu,Q5083786,
+2020,PEN/Faulkner,Chloe Aridjis,female,Sea Monsters,Q5102851,chloe aridjis,Q5102851,
+2020,Pulitzer,Colson Whitehead,male,The Nickel Boys,Q509662,colson whitehead,Q509662,Q509662

@@ -1,0 +1,844 @@
+person_id,author_name,qid,name_key,weeks_top10,n_titles,weeks_at_1,first_year,last_year,any_coauthored,spellings,prize_wins,prizes_won,first_prize_year,prize_gender,prize_full_name,won_prize,gender,gender_source
+Q311671,James Patterson,Q311671,james patterson,808,131,132,1993,2020,True,James Patterson,0,,,,,0,man,wikidata_id
+Q39829,Stephen King,Q39829,stephen king,760,61,160,1980,2020,True,Richard Bachman | Step hen King | Stephen King | Stephen King.,0,,,,,0,man,wikidata_id
+Q72653,Danielle Steel,Q72653,danielle steel,736,113,102,1981,2020,False,Danielle Steel,0,,,,,0,woman,wikidata_id
+Q106465,John Grisham,Q106465,john grisham,691,35,170,1991,2020,False,John Grisham,0,,,,,0,man,wikidata_id
+Q105167,Tom Clancy,Q105167,tom clancy,375,18,76,1985,2014,True,Tom Clancy,0,,,,,0,man,wikidata_id
+Q231736,Mary Higgins Clark,Q231736,mary higgins clark,329,46,49,1980,2020,True,Mary Higgins Clark,0,,,,,0,woman,wikidata_id
+Q219377,Nicholas Sparks,Q219377,nicholas sparks,303,21,21,1996,2020,False,Nicholas Sparks,0,,,,,0,man,wikidata_id
+Q495420,David Baldacci,Q495420,david baldacci,303,42,24,1996,2020,False,David Baldacci,0,,,,,0,man,wikidata_id
+Q366266,Clive Cussler,Q366266,clive cussler,283,66,16,1981,2020,True,Clive Cussler,0,,,,,0,man,wikidata_id
+Q7345,Dan Brown,Q7345,dan brown,265,5,82,2003,2018,False,Dan Brown,0,,,,,0,man,wikidata_id
+Q105118,Sidney Sheldon,Q105118,sidney sheldon,255,16,45,1980,2004,False,Sidney Sheldon | Sidney Sheldon.,0,,,,,0,man,wikidata_id
+Q231356,Nora Roberts,Q231356,nora roberts,238,70,31,1996,2020,True,J. D. Robb | J.D. Robb | Nora Roberts,0,,,,,0,woman,wikidata_id
+Q272076,Dean Koontz,Q272076,dean koontz,224,44,30,1988,2019,False,Dean Koontz | Dean R. Koontz,0,,,,,0,man,wikidata_id
+Q210669,Ken Follett,Q210669,ken follett,223,21,12,1980,2020,False,Ken Follett,0,,,,,0,man,wikidata_id
+Q224113,Robert Ludlum,Q224113,robert ludlum,219,16,66,1980,2006,False,Robert Ludlum,0,,,,,0,man,wikidata_id
+Q34660,J. K. Rowling,Q34660,jk rowling,213,9,33,1999,2020,False,J. K. Rowling | Robert Galbraith,0,,,,,0,woman,wikidata_id
+Q361653,James A. Michener,Q361653,james michener,204,10,70,1980,1993,False,James A. Michener | James Michener.,0,,,,,0,man,wikidata_id
+Q1394609,Robert James Waller,Q1394609,robert james waller,193,4,47,1992,2002,False,Robert James Waller,0,,,,,0,man,wikidata_id
+Q231467,Patricia Cornwell,Q231467,patricia cornwell,181,27,40,1992,2016,False,Patricia Cornwell | Patricia D. Cornwell,0,,,,,0,woman,wikidata_id
+Q240547,Janet Evanovich,Q240547,janet evanovich,179,42,37,2000,2020,True,Janet Evanovich,0,,,,,0,woman,wikidata_id
+Q1701679,John Sandford,Q1701679,john sandford,166,42,16,1993,2020,False,John Sandford,0,,,,,0,man,wikidata_id
+Q707469,James Redfield,Q707469,james redfield,163,2,27,1994,1997,False,James Redfield,0,,,,,0,man,wikidata_id
+Q314929,Dick Francis,Q314929,dick francis,163,25,0,1981,2009,True,Dick Francis,0,,,,,0,man,wikidata_id
+Q184785,Anne Rice,Q184785,anne rice,162,23,12,1985,2018,False,Anne Rice,0,,,,,0,woman,wikidata_id
+Q378878,Mitch Albom,Q378878,mitch albom,152,7,19,2003,2019,False,Mitch Albom,0,,,,,0,man,wikidata_id
+Q298685,Dr. Seuss,Q298685,dr seuss,149,4,5,1984,2000,False,Dr. Seuss,0,,,,,0,man,wikidata_id
+Q209641,John le Carré,Q209641,john le carre,145,18,34,1980,2019,False,John le Carre | John le Carré,0,,,,,0,man,wikidata_id
+Q172140,Michael Crichton,Q172140,michael crichton,143,16,24,1981,2017,True,Michael Crichton,0,,,,,0,man,wikidata_id
+name:maxine paetro,Maxine Paetro,,maxine paetro,133,22,27,2005,2020,True,Maxine Paetro,0,,,,,0,woman,wikidata_name_search
+Q313193,Michael Connelly,Q313193,michael connelly,125,28,12,1998,2020,False,Michael Connelly,0,,,,,0,man,wikidata_id
+Q258096,Sandra Brown,Q258096,sandra brown,124,33,5,1992,2020,False,Sandra Brown,0,,,,,0,woman,wikidata_id
+Q313489,Jeffrey Archer,Q313489,jeffrey archer,122,19,9,1980,2016,False,Jeffery Archer | Jeffrey Archer,0,,,,,0,man,wikidata_id
+Q451136,Scott Turow,Q451136,scott turow,120,12,19,1987,2020,False,Scott Turow | Scott Turow.,0,,,,,0,man,wikidata_id
+Q234865,Sue Grafton,Q234865,sue grafton,118,21,16,1990,2017,False,Sue Grafton,0,,,,,0,woman,wikidata_id
+Q229996,Jean M. Auel,Q229996,jean auel,117,7,29,1980,2011,False,Jean M. Auel | Jean M.Auel,0,,,,,0,woman,wikidata_id
+Q452206,Judith Krantz,Q452206,judith krantz,116,9,8,1980,1996,False,Judith Krantz | Judith Krantz.,0,,,,,0,woman,wikidata_id
+Q1349245,Jonathan Kellerman,Q1349245,jonathan kellerman,110,37,3,1989,2020,True,Jonathan Kellerman,0,,,,,0,man,wikidata_id
+name:web griffin,W. E. B. Griffin,,web griffin,110,39,2,1987,2015,True,W. E. B. Griffin | W. E.B. Griffin | W.E.B. Griffin,0,,,,,0,man,wikidata_name_search
+Q235615,Anne Tyler,Q235615,anne tyler,109,14,0,1982,2020,False,Anne Tyler,1,Pulitzer,1989.0,female,Anne Tyler,1,woman,prize_dataset
+Q1397305,Lawrence Sanders,Q1397305,lawrence sanders,109,15,0,1980,1998,False,Lawrence Sanders,0,,,,,0,man,wikidata_id
+Q2754186,Anthony Doerr,Q2754186,anthony doerr,107,1,4,2014,2017,False,Anthony Doerr,1,Pulitzer,2015.0,male,Anthony Doerr,1,man,prize_dataset
+Q437224,Barbara Taylor Bradford,Q437224,barbara taylor bradford,104,18,1,1983,2006,False,Barbara Taylor Bradford | Barbara Taylor Bradford.,0,,,,,0,woman,wikidata_id
+name:tim lahaye,Tim LaHaye,,tim lahaye,103,13,24,1999,2007,True,Tim LaHaye,0,,,,,0,man,wikidata_name_search
+Q62112277,Delia Owens,Q62112277,delia owens,102,1,54,2018,2020,False,Delia Owens,0,,,,,0,woman,wikidata_id
+Q310379,John Irving,Q310379,john irving,101,10,13,1981,2015,False,John Irving,1,National Book Award,1980.0,male,John Irving,1,man,prize_dataset
+name:jerry jenkins,Jerry B. Jenkins,,jerry jenkins,101,12,24,1999,2007,True,Jerry B. Jenkins,0,,,,,0,man,wikidata_name_search
+Q550819,Robert B. Parker,Q550819,robert parker,101,38,0,1985,2011,True,Robert B. Parker,0,,,,,0,man,wikidata_id
+Q1837775,Jackie Collins,Q1837775,jackie collins,98,17,2,1983,2011,False,Jackie Collins,0,,,,,0,woman,wikidata_id
+Q712596,Daniel Silva,Q712596,daniel silva,97,20,14,1997,2020,False,Daniel Silva,0,,,,,0,man,wikidata_id
+Q234443,Jodi Picoult,Q234443,jodi picoult,96,13,19,2005,2020,False,Jodi Picoult,0,,,,,0,woman,wikidata_id
+Q794213,Nelson DeMille,Q794213,nelson demille,96,15,10,1990,2019,True,Nelson DeMille,0,,,,,0,man,wikidata_id
+Q333719,Lee Child,Q333719,lee child,95,18,16,2005,2020,True,Lee Child,0,,,,,0,man,wikidata_id
+Q3500849,Stuart Woods,Q3500849,stuart woods,93,56,0,2001,2020,True,Stuart Woods,0,,,,,0,man,wikidata_id
+Q270648,P. D. James,Q270648,pd james,92,11,3,1980,2012,False,P. D. James | P.D. James,0,,,,,0,woman,wikidata_id
+Q352059,Robin Cook,Q352059,robin cook,91,22,0,1981,2008,False,Robin Cook,0,,,,,0,man,wikidata_id
+Q183031,Garrison Keillor,Q183031,garrison keillor,90,8,6,1985,2007,False,Garrison Keillor,0,,,,,0,man,wikidata_id
+Q379895,Louis L'Amour,Q379895,louis lamour,89,10,6,1983,1999,False,Louis L'Amour | Louis L'Amour.,0,,,,,0,man,wikidata_id
+Q20732317,Paula Hawkins,Q20732317,paula hawkins,84,2,22,2015,2017,False,Paula Hawkins,0,,,,,0,woman,wikidata_id
+Q249197,Frederick Forsyth,Q249197,frederick forsyth,84,8,6,1980,2013,False,Frederick Forsyth,0,,,,,0,man,wikidata_id
+Q240515,Kathryn Stockett,Q240515,kathryn stockett,82,1,6,2009,2011,False,Kathryn Stockett,0,,,,,0,woman,wikidata_id
+Q318099,Harlan Coben,Q318099,harlan coben,78,18,10,2003,2020,False,Harlan Coben,0,,,,,0,man,wikidata_id
+Q186317,Stieg Larsson,Q186317,stieg larsson,78,3,10,2008,2012,False,Stieg Larsson,0,,,,,0,man,wikidata_id
+Q152690,Maeve Binchy,Q152690,maeve binchy,78,12,1,1991,2014,False,Maeve Binchy,0,,,,,0,woman,wikidata_id
+Q533400,Kristin Hannah,Q533400,kristin hannah,77,7,5,2009,2018,False,Kristin Hannah,0,,,,,0,woman,wikidata_id
+Q216195,Tom Wolfe,Q216195,tom wolfe,77,4,18,1987,2012,False,Tom Wolfe,0,,,,,0,man,wikidata_id
+Q6149232,Jan Karon,Q6149232,jan karon,74,13,4,1997,2017,False,Jan Karon,0,,,,,0,woman,wikidata_id
+Q5200063,Cynthia Freeman,Q5200063,cynthia freeman,73,6,0,1980,1988,False,Cynthia Freeman,0,,,,,0,woman,wikidata_id
+Q254240,Rosamunde Pilcher,Q254240,rosamunde pilcher,73,5,7,1988,2000,False,Rosamunde Pilcher,0,,,,,0,woman,wikidata_id
+Q15499484,James Finn Garner,Q15499484,james finn garner,72,3,6,1994,1996,False,James Finn Garner,0,,,,,0,man,wikidata_id
+Q1258959,John Jakes,Q1258959,john jakes,72,4,3,1982,1989,False,John Jakes,0,,,,,0,man,wikidata_id
+Q433708,Jack Higgins,Q433708,jack higgins,71,21,0,1980,2015,False,Jack Higgins,0,,,,,0,man,wikidata_id
+Q318845,Terry Brooks,Q318845,terry brooks,71,19,4,1990,2013,False,Terry Brooks,0,,,,,0,man,wikidata_id
+Q316802,James Clavell,Q316802,james clavell,71,3,19,1981,1993,False,James Clavell,0,,,,,0,man,wikidata_id
+name:michael ledwidge,Michael Ledwidge,,michael ledwidge,71,12,14,2007,2016,True,Michael Ledwidge,0,,,,,0,man,wikidata_name_search
+Q311755,Gillian Flynn,Q311755,gillian flynn,70,1,11,2012,2014,False,Gillian Flynn,0,,,,,0,woman,wikidata_id
+Q2941863,Catherine Coulter,Q2941863,catherine coulter,69,26,2,1999,2020,True,Catherine Coulter,0,,,,,0,woman,wikidata_id
+Q234989,Amy Tan,Q234989,amy tan,68,6,7,1989,2013,False,Amy Tan,0,,,,,0,woman,wikidata_id
+Q181920,Tony Hillerman,Q181920,tony hillerman,67,12,0,1988,2006,False,Tony Hillerman,0,,,,,0,man,wikidata_id
+Q639041,Belva Plain,Q639041,belva plain,66,7,0,1980,1992,False,Belva Plain,0,,,,,0,woman,wikidata_id
+Q535856,Terry McMillan,Q535856,terry mcmillan,66,5,5,1992,2010,False,Terry McMillan,0,,,,,0,woman,wikidata_id
+Q611672,Larry McMurtry,Q611672,larry mcmurtry,66,8,0,1985,1998,False,Larry McMurtry,1,Pulitzer,1986.0,male,Larry McMurtry,1,man,prize_dataset
+Q166351,Robert Jordan,Q166351,robert jordan,65,12,10,1992,2013,True,Robert Jordan,0,,,,,0,man,wikidata_id
+Q72334,Toni Morrison,Q72334,toni morrison,64,8,3,1981,2015,False,Toni Morrison,1,Pulitzer,1988.0,female,Toni Morrison,1,woman,prize_dataset
+Q193116,Khaled Hosseini,Q193116,khaled hosseini,64,3,15,2007,2018,False,Khaled Hosseini,0,,,,,0,man,wikidata_id
+Q5361082,Elin Hilderbrand,Q5361082,elin hilderbrand,63,16,2,2009,2020,False,Elin Hilderbrand,0,,,,,0,woman,wikidata_id
+Q239934,Alice Sebold,Q239934,alice sebold,63,2,10,2002,2007,False,Alice Sebold,0,,,,,0,woman,wikidata_id
+Q1264643,Barbara Kingsolver,Q1264643,barbara kingsolver,62,6,0,1993,2018,False,Barbara Kingsolver,0,,,,,0,woman,wikidata_id
+Q285876,Richard Paul Evans,Q285876,richard paul evans,61,26,5,1995,2020,False,Richard Paul Evans,0,,,,,0,man,wikidata_id
+Q181677,George R. R. Martin,Q181677,george martin,61,5,5,2005,2019,True,George R. R. Martin | George R.R. Martin,0,,,,,0,man,wikidata_id
+Q726177,Carl Hiaasen,Q726177,carl hiaasen,59,11,0,1993,2020,False,Carl Hiaasen,0,,,,,0,man,wikidata_id
+Q3704362,Debbie Macomber,Q3704362,debbie macomber,57,29,2,2006,2020,False,Debbie Macomber,0,,,,,0,woman,wikidata_id
+Q3206288,LaVyrle Spencer,Q3206288,lavyrle spencer,56,9,0,1990,1998,False,LaVyrle Spencer,0,,,,,0,woman,wikidata_id
+Q12807,Umberto Eco,Q12807,umberto eco,56,4,5,1983,2011,False,Umberto Eco | Umberto Eco.,0,,,,,0,man,wikidata_id
+Q255339,Donna Tartt,Q255339,donna tartt,56,3,3,1992,2014,False,Donna Tartt,1,Pulitzer,2014.0,female,Donna Tartt,1,woman,prize_dataset
+Q4954313,Brad Thor,Q4954313,brad thor,56,15,2,2007,2020,False,Brad Thor,0,,,,,0,man,wikidata_id
+Q160219,Stephenie Meyer,Q160219,stephenie meyer,56,3,2,2008,2017,False,Stephanie Meyer | Stephenie Meyer,0,,,,,0,woman,wikidata_id
+Q230586,Laura Esquivel,Q230586,laura esquivel,56,2,0,1993,1996,False,Laura Esquivel,0,,,,,0,woman,wikidata_id
+Q2451348,Pat Conroy,Q2451348,pat conroy,56,4,5,1986,2009,False,Pat Conroy | Pat Conroy.,0,,,,,0,man,wikidata_id
+Q504923,Andrew M. Greeley,Q504923,andrew greeley,55,6,0,1981,1986,False,Andrew M. Greeley | Andrew M. Greeley.,0,,,,,0,man,wikidata_id
+Q896846,Brad Meltzer,Q896846,brad meltzer,54,11,3,1997,2018,True,Brad Meltzer,0,,,,,0,man,wikidata_id
+Q1064454,Charles Frazier,Q1064454,charles frazier,54,3,18,1997,2018,False,Charles Frazier,1,National Book Award,1997.0,male,Charles Frazier,1,man,prize_dataset
+Q1395538,Martin Cruz Smith,Q1395538,martin cruz smith,53,3,4,1981,2010,False,Martin Cruz Smith,0,,,,,0,man,wikidata_id
+Q1356200,Vince Flynn,Q1356200,vince flynn,52,12,6,2001,2015,True,Vince Flynn,0,,,,,0,man,wikidata_id
+Q336519,Elmore Leonard,Q336519,elmore leonard,52,12,0,1985,2012,False,Elmore Leonard,0,,,,,0,man,wikidata_id
+Q1352236,Joseph Wambaugh,Q1352236,joseph wambaugh,51,6,0,1981,2008,False,Joseph Wambaugh,0,,,,,0,man,wikidata_id
+Q42,Douglas Adams,Q42,douglas adams,51,5,0,1982,1993,False,Douglas Adams,0,,,,,0,man,wikidata_id
+Q290686,Julie Garwood,Q290686,julie garwood,50,20,0,1993,2017,False,Julie Garwood,0,,,,,0,woman,wikidata_id
+Q3242442,Lisa Scottoline,Q3242442,lisa scottoline,50,23,0,2000,2019,False,Lisa Scottoline,0,,,,,0,woman,wikidata_id
+Q726194,Nicholas Evans,Q726194,nicholas evans,50,4,2,1995,2005,False,Nicholas Evans,0,,,,,0,man,wikidata_id
+Q34981,Isaac Asimov,Q34981,isaac asimov,50,6,0,1982,1993,False,Isaac Asimov,0,,,,,0,man,wikidata_id
+Q793895,Lincoln Child,Q793895,lincoln child,50,24,1,2005,2020,True,Lincoln Child,0,,,,,0,man,wikidata_id
+Q448767,Dominick Dunne,Q448767,dominick dunne,49,5,0,1985,1997,False,Dominick Dunne,0,,,,,0,man,wikidata_id
+Q742632,Douglas Preston,Q742632,douglas preston,49,23,1,2005,2020,True,Douglas Preston,0,,,,,0,man,wikidata_id
+Q434029,Timothy Zahn,Q434029,timothy zahn,49,10,2,1991,2020,False,Timothy Zahn,0,,,,,0,man,wikidata_id
+Q167821,Gore Vidal,Q167821,gore vidal,48,4,0,1981,1990,False,Gore Vidal,0,,,,,0,man,wikidata_id
+Q228801,Colleen McCullough,Q228801,colleen mccullough,47,5,14,1981,2000,False,Colleen McCullough,0,,,,,0,woman,wikidata_id
+Q298229,Laurell K. Hamilton,Q298229,laurell hamilton,45,26,4,2001,2020,False,Laurell K. Hamilton,0,,,,,0,woman,wikidata_id
+Q49074,Kurt Vonnegut,Q49074,kurt vonnegut,45,6,2,1980,1997,False,Kurt Vonnegut,0,,,,,0,man,wikidata_id
+Q335232,E.L. Doctorow,Q335232,el doctorow,45,6,0,1980,2009,False,E. L. Doctorow | E.L. Doctorow,3,National Book Award; PEN/Faulkner,1986.0,male,E. L. Doctorow,1,man,prize_dataset
+Q328338,Jennifer Weiner,Q328338,jennifer weiner,45,12,1,2004,2020,False,Jennifer Weiner,0,,,,,0,woman,wikidata_id
+Q47087,Arthur C. Clarke,Q47087,arthur clarke,45,3,0,1982,1997,False,Arthur C. Clarke,0,,,,,0,man,wikidata_id
+Q1678883,Richard North Patterson,Q1678883,richard north patterson,45,11,0,1993,2009,False,Richard North Patterson,0,,,,,0,man,wikidata_id
+Q183492,Margaret Atwood,Q183492,margaret atwood,44,8,1,1986,2020,False,Margaret Atwood | Margaret Atwood.,0,,,,,0,woman,wikidata_id
+Q4768750,Anne Rivers Siddons,Q4768750,anne rivers siddons,44,10,0,1991,2008,False,Anne Rivers Siddons,0,,,,,0,woman,wikidata_id
+Q105756,John Updike,Q105756,john updike,44,7,0,1981,2006,False,John Updike,4,National Book Award; PEN/Faulkner; Pulitzer,1982.0,male,John Updike,1,man,prize_dataset
+Q715692,Stephen Coonts,Q715692,stephen coonts,44,7,0,1986,2003,False,Stephen Coonts | Stephen Coonts.,0,,,,,0,man,wikidata_id
+name:howard roughan,Howard Roughan,,howard roughan,43,8,7,2005,2019,True,Howard Roughan,0,,,,,0,man,wikidata_name_search
+Q4767426,Anna Quindlen,Q4767426,anna quindlen,43,6,1,1998,2016,False,Anna Quindlen,0,,,,,0,woman,wikidata_id
+Q316607,Jonathan Franzen,Q316607,jonathan franzen,43,3,5,2001,2015,False,Jonathan Franzen,1,National Book Award,2001.0,male,Jonathan Franzen,1,man,prize_dataset
+Q730116,Eric Van Lustbader,Q730116,eric van lustbader,42,8,0,1980,2011,False,Eric Van Lustbader,0,,,,,0,man,wikidata_id
+Q236727,Elizabeth George,Q236727,elizabeth george,42,13,1,1996,2018,False,Elizabeth George,0,,,,,0,woman,wikidata_id
+Q233566,Charlaine Harris,Q233566,charlaine harris,42,13,9,2006,2013,True,Charlaine Harris,0,,,,,0,woman,wikidata_id
+Q291774,Sue Monk Kidd,Q291774,sue monk kidd,42,3,4,2005,2020,False,Sue Monk Kidd,0,,,,,0,woman,wikidata_id
+Q176049,Lauren Weisberger,Q176049,lauren weisberger,41,6,0,2003,2018,False,Lauren Weisberger,0,,,,,0,woman,wikidata_id
+Q182870,Mario Puzo,Q182870,mario puzo,41,4,2,1984,2000,False,Mario Puzo,0,,,,,0,man,wikidata_id
+Q364189,Peter Straub,Q364189,peter straub,40,5,14,1983,2002,True,Peter Straub,0,,,,,0,man,wikidata_id
+Q433485,Ann Patchett,Q433485,ann patchett,40,4,1,2007,2020,False,Ann Patchett,1,PEN/Faulkner,2002.0,female,Ann Patchett,1,woman,prize_dataset
+Q298651,Iris Johansen,Q298651,iris johansen,40,24,0,1999,2013,True,Iris Johansen,0,,,,,0,woman,wikidata_id
+Q262561,Lilian Jackson Braun,Q262561,lilian jackson braun,40,14,0,1992,2007,False,Lilian Jackson Braun,0,,,,,0,woman,wikidata_id
+Q531563,Harold Robbins,Q531563,harold robbins,39,6,0,1980,1991,False,Harold Robbins,0,,,,,0,man,wikidata_id
+Q526927,Edward Rutherfurd,Q526927,edward rutherfurd,39,6,0,1987,2013,False,Edward Rutherfurd,0,,,,,0,man,wikidata_id
+Q441214,Judy Blume,Q441214,judy blume,39,4,0,1984,2015,False,Judy Blume,0,,,,,0,woman,wikidata_id
+Q505274,Len Deighton,Q505274,len deighton,39,8,0,1981,1990,False,Len Deighton,0,,,,,0,man,wikidata_id
+Q432728,Arthur Golden,Q432728,arthur golden,39,1,0,1998,1999,False,Arthur Golden,0,,,,,0,man,wikidata_id
+Q1683201,Tami Hoag,Q1683201,tami hoag,39,13,0,1996,2016,False,Tami Hoag,0,,,,,0,woman,wikidata_id
+Q7026741,Nick Bantock,Q7026741,nick bantock,39,3,0,1992,1993,False,Nick Bantock,0,,,,,0,man,wikidata_id
+Q7934,Frank Herbert,Q7934,frank herbert,38,3,0,1981,1985,False,Frank Herbert,0,,,,,0,man,wikidata_id
+Q3334185,Susan Isaacs,Q3334185,susan isaacs,37,6,0,1984,2001,False,Susan Isaacs,0,,,,,0,woman,wikidata_id
+Q457185,Stephen R. Donaldson,Q457185,stephen donaldson,37,2,0,1982,1983,False,Stephen R. Donaldson,0,,,,,0,man,wikidata_id
+Q982095,James Lee Burke,Q982095,james lee burke,37,18,0,1998,2020,False,James Lee Burke,0,,,,,0,man,wikidata_id
+Q19880094,Mark Greaney,Q19880094,mark greaney,37,10,2,2012,2020,True,Mark Greaney,0,,,,,0,man,wikidata_id
+Q438345,Jayne Ann Krentz,Q438345,amanda quick,37,30,0,1994,2014,False,Amanda Quick | Jayne Ann Krentz,0,,,,,0,woman,wikidata_id
+Q364901,Alexander McCall Smith,Q364901,alexander mccall smith,36,14,0,2004,2017,False,Alexander McCall Smith,0,,,,,0,man,wikidata_id
+Q1273517,E. Lynn Harris,Q1273517,e lynn harris,36,8,0,1996,2008,False,E. Lynn Harris,0,,,,,0,man,wikidata_id
+name:andrew gross,Andrew Gross,,andrew gross,36,5,12,2002,2006,True,Andrew Gross,0,,,,,0,man,wikidata_name_search
+Q378098,William F. Buckley Jr,Q378098,william buckley jr,36,6,0,1980,1988,False,William F. Buckley Jr,0,,,,,0,man,wikidata_id
+Q558425,John D. MacDonald,Q558425,john macdonald,36,4,0,1981,1985,False,John D. MacDonald,0,,,,,0,man,wikidata_id
+Q5241319,David Wroblewski,Q5241319,david wroblewski,35,1,2,2008,2009,False,David Wroblewski,0,,,,,0,man,wikidata_id
+Q5372180,Emily Giffin,Q5372180,emily giffin,35,8,2,2006,2020,False,Emily Giffin,0,,,,,0,woman,wikidata_id
+Q6303574,Judith Michael,Q6303574,judith michael,35,6,0,1986,1997,False,Judith Michael,0,,,,,0,mixed,manual
+Q366150,Terry Goodkind,Q366150,terry goodkind,34,13,2,1997,2017,False,Terry Goodkind,0,,,,,0,man,wikidata_id
+Q6417490,Kit Williams,Q6417490,kit williams,34,2,0,1981,1984,False,Kit Williams,0,,,,,0,man,wikidata_id
+Q225089,Steve Berry,Q225089,steve berry,34,15,0,2006,2020,False,Steve Berry,0,,,,,0,man,wikidata_id
+Q5702481,Helen Hooven Santmyer,Q5702481,helen hooven santmyer,33,1,7,1984,1985,False,Helen Hooven Santmyer,0,,,,,0,woman,wikidata_id
+name:thomas chastain,Thomas Chastain,,thomas chastain,33,1,1,1983,1984,True,Thomas Chastain,0,,,,,0,man,wikidata_name_search
+name:david ellis,David Ellis,,david ellis,33,6,6,2012,2019,True,David Ellis,0,,,,,0,man,manual
+name:bill adler,Bill Adler,,bill adler,33,1,1,1983,1984,True,Bill Adler,0,,,,,0,man,wikidata_name_search
+Q42972544,Ruth Ware,Q42972544,ruth ware,33,5,0,2016,2020,False,Ruth Ware,0,,,,,0,woman,wikidata_id
+Q726071,Jimmy Buffett,Q726071,jimmy buffett,33,4,3,1989,2008,False,Jimmy Buffett,0,,,,,0,man,wikidata_id
+name:chris van allsburg,Chris Van Allsburg,,chris van allsburg,32,1,0,1985,1992,False,Chris Van Allsburg,0,,,,,0,man,wikidata_name_search
+Q509662,Colson Whitehead,Q509662,colson whitehead,32,2,3,2016,2019,False,Colson Whitehead,3,National Book Award; Pulitzer,2016.0,male,Colson Whitehead,1,man,prize_dataset
+Q354888,David Eddings,Q354888,david eddings,32,10,3,1988,1995,True,David Eddings,0,,,,,0,man,wikidata_id
+Q62071397,Alex Michaelides,Q62071397,alex michaelides,32,1,1,2019,2020,False,Alex Michaelides,0,,,,,0,man,wikidata_id
+Q5878,Gabriel Garcia Marquez,Q5878,gabriel garcia marquez,32,2,0,1988,1990,False,Gabriel Garcia Marquez,0,,,,,0,man,wikidata_id
+Q235014,Sophie Kinsella,Q235014,sophie kinsella,31,10,1,2004,2017,False,Sophie Kinsella,0,,,,,0,woman,wikidata_id
+Q6539949,Liane Moriarty,Q6539949,liane moriarty,31,4,2,2013,2019,False,Liane Moriarty,0,,,,,0,woman,wikidata_id
+name:dirk cussler,Dirk Cussler,,dirk cussler,31,8,0,2004,2019,True,Dirk Cussler,0,,,,,0,man,wikidata_name_search
+Q922053,Robert Crais,Q922053,robert crais,31,13,1,2001,2019,False,Robert Crais,0,,,,,0,man,wikidata_id
+Q61137205,Lisa Wingate,Q61137205,lisa wingate,31,2,0,2018,2020,False,Lisa Wingate,0,,,,,0,woman,wikidata_id
+Q2179933,Steve Martini,Q2179933,steve martini,30,9,0,1994,2011,False,Steve Martini,0,,,,,0,man,wikidata_id
+Q453231,Janet Dailey,Q453231,janet dailey,30,6,0,1984,1992,False,Janet Dailey,0,,,,,0,woman,wikidata_id
+Q18763622,Celeste Ng,Q18763622,celeste ng,30,1,0,2017,2018,False,Celeste Ng,0,,,,,0,woman,wikidata_id
+Q1028373,Lisa Gardner,Q1028373,lisa gardner,30,15,1,2005,2020,False,Lisa Gardner,0,,,,,0,woman,wikidata_id
+Q298221,Kathy Reichs,Q298221,kathy reichs,30,16,2,1997,2017,False,Kathy Reichs,0,,,,,0,woman,wikidata_id
+Q2664596,Judith McNaught,Q2664596,judith mcnaught,30,6,0,1991,2006,False,Judith McNaught,0,,,,,0,woman,wikidata_id
+Q2543147,Wally Lamb,Q2543147,wally lamb,30,3,3,1998,2013,False,Wally Lamb,0,,,,,0,man,wikidata_id
+Q259653,Alexandra Ripley,Q259653,alexandra ripley,29,1,16,1991,1992,False,Alexandra Ripley,0,,,,,0,woman,wikidata_id
+Q856006,C. J. Box,Q856006,cj box,29,15,2,2011,2020,False,C J. Box | C. J. Box | C.J. Box,0,,,,,0,man,wikidata_id
+Q54823953,Dorothea Benton Frank,Q54823953,dorothea benton frank,29,15,0,2004,2019,False,Dorothea Benton Frank,0,,,,,0,woman,wikidata_id
+Q1026532,Caleb Carr,Q1026532,caleb carr,29,2,0,1994,1997,False,Caleb Carr,0,,,,,0,man,wikidata_id
+name:paul kemprecos,Paul Kemprecos,,paul kemprecos,29,6,2,2002,2009,True,Paul Kemprecos,0,,,,,0,man,wikidata_name_search
+Q215868,Alice Walker,Q215868,alice walker,29,4,0,1983,1998,False,Alice Walker,2,National Book Award; Pulitzer,1983.0,female,Alice Walker,1,woman,prize_dataset
+Q180962,Norman Mailer,Q180962,norman mailer,28,5,0,1980,2007,False,Norman Mailer | Norman Mailler,1,Pulitzer,1980.0,male,Norman Mailer,1,man,prize_dataset
+name:justin scott,Justin Scott,,justin scott,28,9,3,2009,2017,True,Justin Scott,0,,,,,0,man,wikidata_name_search
+Q210059,Neil Gaiman,Q210059,neil gaiman,28,5,4,2001,2017,False,Neil Gaiman,0,,,,,0,man,wikidata_id
+Q313377,Thomas Harris,Q313377,thomas harris,28,4,7,1988,2019,False,Thomas Harris,0,,,,,0,man,wikidata_id
+name:emma mclaughlin,Emma McLaughlin,,emma mclaughlin,27,1,1,2002,2002,True,Emma McLaughlin,0,,,,,0,woman,wikidata_name_search
+Q272492,Diana Gabaldon,Q272492,diana gabaldon,27,9,2,1997,2017,False,Diana Gabaldon,0,,,,,0,woman,wikidata_id
+Q5995099,Robert Moss,Q5995099,robert moss,27,3,0,1980,1985,True,Robert Moss,0,,,,,0,man,wikidata_id
+Q190379,Ian McEwan,Q190379,ian mcewan,27,9,0,1999,2019,False,Ian McEwan,0,,,,,0,man,wikidata_id
+Q433207,Fannie Flagg,Q433207,fannie flagg,27,8,0,1998,2020,False,Fannie Flagg,0,,,,,0,woman,wikidata_id
+Q4299894,Jojo Moyes,Q4299894,jojo moyes,27,3,0,2015,2020,False,Jojo Moyes,0,,,,,0,woman,wikidata_id
+Q1349027,Greg Iles,Q1349027,greg iles,27,7,1,2005,2019,False,Greg Iles,0,,,,,0,man,wikidata_id
+Q269129,Leon Uris,Q269129,leon uris,27,2,0,1984,1989,False,Leon Uris,0,,,,,0,man,wikidata_id
+Q457608,Brandon Sanderson,Q457608,brandon sanderson,27,10,7,2009,2020,True,Brandon Sanderson,0,,,,,0,man,wikidata_id
+name:peter de jonge,Peter de Jonge,,peter de jonge,27,4,5,2002,2015,True,Peter De Jonge | Peter de Jonge,0,,,,,0,man,wikidata_name_search
+name:nicola kraus,Nicola Kraus,,nicola kraus,27,1,1,2002,2002,True,Nicola Kraus,0,,,,,0,woman,wikidata_name_search
+Q1367995,Jim Butcher,Q1367995,jim butcher,27,13,5,2007,2020,False,Jim Butcher,0,,,,,0,man,wikidata_id
+Q358188,Jeffery Deaver,Q358188,jeffery deaver,26,14,0,2000,2017,False,Jeffery Deaver,0,,,,,0,man,wikidata_id
+Q467404,James Rollins,Q467404,james rollins,26,13,0,2006,2020,True,James Rollins,0,,,,,0,man,wikidata_id
+Q268181,Chuck Palahniuk,Q268181,chuck palahniuk,26,12,0,2001,2018,False,Chuck Palahniuk,0,,,,,0,man,wikidata_id
+name:bette bao lord,Bette Bao Lord,,bette bao lord,26,1,0,1981,1982,False,Bette Bao Lord,0,,,,,0,woman,wikidata_name_search
+Q310618,Glenn Beck,Q310618,glenn beck,26,6,3,2008,2013,True,Glenn Beck,0,,,,,0,man,wikidata_id
+Q639538,William Kotzwinkle,Q639538,william kotzwinkle,26,1,0,1982,1983,False,William Kotzwinkle,0,,,,,0,man,wikidata_id
+name:joan vinge,Joan D. Vinge,,joan vinge,25,2,8,1983,1984,False,Joan D. Vinge,0,,,,,0,woman,wikidata_name_search
+name:marshall karp,Marshall Karp,,marshall karp,25,6,4,2011,2018,True,Marshall Karp,0,,,,,0,man,manual
+Q5596109,Grant Blackwood,Q5596109,grant blackwood,25,7,3,2009,2016,True,Grant Blackwood,0,,,,,0,man,wikidata_id
+Q3502960,Sue Miller,Q3502960,sue miller,25,6,0,1986,2008,False,Sue Miller,0,,,,,0,woman,wikidata_id
+Q983434,Larry Collins,Q983434,larry collins,25,2,0,1980,1985,True,Larry Collins,0,,,,,0,man,wikidata_id
+Q892,J.R.R. Tolkien,Q892,jrr tolkien,25,6,2,1980,2018,False,J. R. R. Tolkien | J.R.R. Tolkien,0,,,,,0,man,wikidata_id
+Q272610,Cormac McCarthy,Q272610,cormac mccarthy,25,5,0,1993,2006,False,Cormac McCarthy,2,National Book Award; Pulitzer,1992.0,male,Cormac McCarthy,1,man,prize_dataset
+Q83380765,Jeanine Cummins,Q83380765,jeanine cummins,25,1,3,2020,2020,False,Jeanine Cummins,0,,,,,0,woman,wikidata_id
+Q435326,Jude Deveraux,Q435326,jude deveraux,24,10,0,1989,2009,False,Jude Deveraux,0,,,,,0,woman,wikidata_id
+Q1397159,Kyle Mills,Q1397159,kyle mills,24,6,1,2015,2020,True,Kyle Mills,0,,,,,0,man,wikidata_id
+Q315343,Erich Segal,Q315343,erich segal,24,4,0,1980,1992,False,Erich Segal,0,,,,,0,man,wikidata_id
+Q6120271,Jacquelyn Mitchard,Q6120271,jacquelyn mitchard,24,1,6,1996,1997,False,Jacquelyn Mitchard,0,,,,,0,woman,wikidata_id
+Q2939843,Carol Higgins Clark,Q2939843,carol higgins clark,24,7,0,2000,2010,True,Carol Higgins Clark,0,,,,,0,woman,wikidata_id
+name:mark sullivan,Mark Sullivan,,mark sullivan,24,6,4,2012,2016,True,Mark Sullivan,0,,,,,0,man,manual
+Q240212,Philippa Gregory,Q240212,philippa gregory,23,11,0,2007,2017,False,Philippa Gregory,0,,,,,0,woman,wikidata_id
+name:dominique lapierre,Dominique Lapierre,,dominique lapierre,23,1,0,1980,1981,True,Dominique Lapierre,0,,,,,0,man,wikidata_name_search
+Q316431,R. A. Salvatore,Q316431,ra salvatore,23,12,0,1992,2013,False,R. A. Salvatore | R.A. Salvatore,0,,,,,0,man,wikidata_id
+Q410,Carl Sagan,Q410,carl sagan,23,1,0,1985,1986,False,Carl Sagan,0,,,,,0,man,wikidata_id
+Q1383799,John Gardner,Q1383799,john gardner,22,6,0,1981,1987,False,John Gardner,0,,,,,0,man,wikidata_id
+Q27449519,Brit Bennett,Q27449519,brit bennett,22,1,2,2020,2020,False,Brit Bennett,0,,,,,0,woman,wikidata_id
+Q11685653,Amor Towles,Q11685653,amor towles,22,1,0,2016,2018,False,Amor Towles,0,,,,,0,man,wikidata_id
+Q468550,J. R. Ward,Q468550,jr ward,22,15,3,2009,2020,False,J. R. Ward | J.R. Ward,0,,,,,0,woman,wikidata_id
+Q460425,Anita Shreve,Q460425,anita shreve,22,7,0,2001,2008,False,Anita Shreve,0,,,,,0,woman,wikidata_id
+Q380202,Howard Fast,Q380202,howard fast,22,3,0,1980,1982,False,Howard Fast,0,,,,,0,man,wikidata_id
+name:arnaud de borchgrave,Arnaud de Borchgrave,,arnaud de borchgrave,22,2,0,1980,1983,True,Arnaud de Borchgrave,0,,,,,0,man,wikidata_name_search
+Q446121,Linda Howard,Q446121,linda howard,21,14,0,2000,2013,False,Linda Howard,0,,,,,0,woman,wikidata_id
+name:mary ann shaffer,Mary Ann Shaffer,,mary ann shaffer,21,1,0,2008,2009,True,Mary Ann Shaffer,0,,,,,0,woman,wikidata_name_search
+name:mattie stepanek,Mattie J. T. Stepanek,,mattie stepanek,21,4,2,2001,2002,False,Mattie J. T. Stepanek | Mattie J.T. Stepanek,0,,,,,0,man,manual
+Q182658,Harper Lee,Q182658,harper lee,21,1,6,2015,2016,False,Harper Lee,0,,,,,0,woman,wikidata_id
+Q49072,Herman Wouk,Q49072,herman wouk,21,2,0,1985,1994,False,Herman Wouk,0,,,,,0,man,wikidata_id
+name:annie barrows,Annie Barrows,,annie barrows,21,1,0,2008,2009,True,Annie Barrows,0,,,,,0,woman,wikidata_name_search
+Q239923,Elizabeth Kostova,Q239923,elizabeth kostova,21,2,1,2005,2010,False,Elizabeth Kostova,0,,,,,0,woman,wikidata_id
+Q232359,Helen Fielding,Q232359,helen fielding,21,4,0,1998,2013,False,Helen Fielding,0,,,,,0,woman,wikidata_id
+Q537141,Christine Feehan,Q537141,christine feehan,21,14,2,2006,2018,False,Christine Feehan,0,,,,,0,woman,wikidata_id
+Q44306,Salman Rushdie,Q44306,salman rushdie,20,2,9,1989,2015,False,Salman Rushdie,0,,,,,0,man,wikidata_id
+Q83059,Saul Bellow,Q83059,saul bellow,20,3,0,1982,2000,False,Saul Bellow,0,,,,,0,man,wikidata_id
+Q212801,Arundhati Roy,Q212801,arundhati roy,20,2,0,1997,2017,False,Arundhati Roy,0,,,,,0,woman,wikidata_id
+Q460414,Louise Penny,Q460414,louise penny,20,10,7,2011,2020,False,Louise Penny,0,,,,,0,woman,wikidata_id
+Q361257,Shel Silverstein,Q361257,shel silverstein,20,1,0,1996,1996,False,Shel Silverstein,0,,,,,0,man,wikidata_id
+name:dustin thomason,Dustin Thomason,,dustin thomason,20,1,0,2004,2004,True,Dustin Thomason,0,,,,,0,man,wikidata_name_search
+Q852306,Fred Mustard Stewart,Q852306,fred mustard stewart,20,2,0,1981,1983,False,Fred Mustard Stewart,0,,,,,0,man,wikidata_id
+name:ian caldwell,Ian Caldwell,,ian caldwell,20,1,0,2004,2004,True,Ian Caldwell,0,,,,,0,man,wikidata_name_search
+Q2035970,Paul Erdman,Q2035970,paul erdman,20,2,0,1981,1987,False,Paul Erdman,0,,,,,0,man,wikidata_id
+Q2908695,Gail Godwin,Q2908695,gail godwin,19,3,0,1982,1987,False,Gail Godwin,0,,,,,0,woman,wikidata_id
+Q262712,Elizabeth Strout,Q262712,elizabeth strout,19,5,1,1999,2019,False,Elizabeth Strout,1,Pulitzer,2009.0,female,Elizabeth Strout,1,woman,prize_dataset
+name:william butterworth iv,William E. Butterworth IV,,william butterworth iv,19,14,0,2006,2015,True,William E. Butterworth IV,0,,,,,0,man,wikidata_name_search
+name:jack du brul,Jack Du Brul,,jack du brul,19,6,1,2008,2019,True,Jack Du Brul,0,,,,,0,man,wikidata_name_search
+Q35155,Thomas Pynchon,Q35155,thomas pynchon,19,4,0,1990,2013,False,Thomas Pynchon,0,,,,,0,man,wikidata_id
+Q188286,Martha Grimes,Q188286,martha grimes,19,8,0,1987,2010,False,Martha Grimes,0,,,,,0,woman,wikidata_id
+name:graham brown,Graham Brown,,graham brown,19,9,2,2011,2020,True,Graham Brown,0,,,,,0,man,wikidata_name_search
+Q4276189,David Lagercrantz,Q4276189,david lagercrantz,19,3,0,2015,2019,False,David Lagercrantz,0,,,,,0,man,wikidata_id
+Q372737,Patricia Briggs,Q372737,patricia briggs,18,12,2,2009,2020,False,Patricia Briggs,0,,,,,0,woman,wikidata_id
+Q2755947,Larry Bond,Q2755947,larry bond,18,2,0,1989,1991,False,Larry Bond,0,,,,,0,man,wikidata_id
+Q249544,Arthur Hailey,Q249544,arthur hailey,18,2,0,1984,1990,False,Arthur Hailey,0,,,,,0,man,wikidata_id
+Q233046,Anne McCaffrey,Q233046,anne mccaffrey,18,6,0,1983,2001,False,Anne McCaffrey,0,,,,,0,woman,wikidata_id
+name:candice fox,Candice Fox,,candice fox,18,4,2,2017,2019,True,Candice Fox,0,,,,,0,woman,wikidata_name_search
+Q6104507,J. A. Jance,Q6104507,ja jance,18,15,0,2002,2017,False,J. A. Jance | J.A. Jance,0,,,,,0,woman,wikidata_id
+Q958469,Susan Howatch,Q958469,susan howatch,18,2,0,1980,1984,False,Susan Howatch,0,,,,,0,woman,wikidata_id
+Q52157361,Helen Van Slyke,Q52157361,helen van slyke,18,2,0,1980,1982,True,Helen Van Slyke,0,,,,,0,woman,wikidata_id
+Q214677,Nora Ephron,Q214677,nora ephron,17,1,0,1983,1983,False,Nora Ephron,0,,,,,0,woman,wikidata_id
+Q240933,Joan Rivers,Q240933,joan rivers,17,1,0,1984,1985,False,Joan Rivers,0,,,,,0,woman,wikidata_id
+Q6779987,Mary Kay Andrews,Q6779987,mary kay andrews,17,9,0,2011,2020,False,Mary Kay Andrews,0,,,,,0,woman,wikidata_id
+Q271111,Mary Stewart,Q271111,mary stewart,17,2,0,1980,1984,False,Mary Stewart,0,,,,,0,woman,wikidata_id
+Q2541295,Deborah Harkness,Q2541295,deborah harkness,17,4,2,2011,2018,False,Deborah Harkness,0,,,,,0,woman,wikidata_id
+Q83566,Isabel Allende,Q83566,isabel allende,17,5,0,1985,2020,False,Isabel Allende,0,,,,,0,woman,wikidata_id
+Q445429,Taylor Caldwell,Q445429,taylor caldwell,16,1,0,1980,1981,False,Taylor Caldwell,0,,,,,0,woman,wikidata_id
+name:richard dilallo,Richard DiLallo,,richard dilallo,16,3,1,2009,2017,True,Richard DiLallo,0,,,,,0,man,wikidata_name_search
+Q6950,Tess Gerritsen,Q6950,tess gerritsen,16,11,0,2002,2017,False,Tess Gerritsen,0,,,,,0,woman,wikidata_id
+Q311744,Dennis Lehane,Q311744,dennis lehane,16,6,0,2001,2017,False,Dennis Lehane,0,,,,,0,man,wikidata_id
+name:jimmy stewart,Jimmy Stewart,,jimmy stewart,16,2,0,1989,1990,False,Jimmy Stewart | Jimmy Stewart.,0,,,,,0,man,manual
+Q337103,Irving Stone,Q337103,irving stone,16,1,0,1980,1981,False,Irving Stone,0,,,,,0,man,wikidata_id
+name:bill clinton,Bill Clinton,,bill clinton,16,1,7,2018,2018,True,Bill Clinton,0,,,,,0,man,manual
+Q448776,Lisa See,Q448776,lisa see,16,6,1,2007,2019,False,Lisa See,0,,,,,0,woman,wikidata_id
+Q1372850,Trevanian,Q1372850,trevanian,16,2,0,1983,1983,False,Trevanian | Trevanian.,0,,,,,0,man,wikidata_id
+Q446209,Sherrilyn Kenyon,Q446209,sherrilyn kenyon,16,11,2,2006,2018,False,Sherrilyn Kenyon,0,,,,,0,woman,wikidata_id
+Q56084685,A.J. Finn,Q56084685,aj finn,16,1,4,2018,2018,False,A.J. Finn,0,,,,,0,man,wikidata_id
+Q3161920,Janet Fitch,Q3161920,janet fitch,16,1,0,1999,1999,False,Janet Fitch,0,,,,,0,woman,wikidata_id
+Q2748902,Jeff Shaara,Q2748902,jeff shaara,16,9,0,1996,2017,False,Jeff Shaara,0,,,,,0,man,wikidata_id
+Q245257,William Styron,Q245257,william styron,16,1,0,1980,1980,False,William Styron,1,National Book Award,1980.0,male,William Styron,1,man,prize_dataset
+Q861482,Christopher Moore,Q861482,christopher moore,15,8,0,2006,2018,False,Christopher Moore,0,,,,,0,man,wikidata_id
+Q454937,Kim Harrison,Q454937,kim harrison,15,9,1,2007,2014,False,Kim Harrison,0,,,,,0,woman,wikidata_id
+Q558430,Richard Russo,Q558430,richard russo,15,5,0,2007,2019,False,Richard Russo,1,Pulitzer,2002.0,male,Richard Russo,1,man,prize_dataset
+Q254820,Candace Bushnell,Q254820,candace bushnell,15,4,0,2000,2008,False,Candace Bushnell,0,,,,,0,woman,wikidata_id
+Q7608720,Stephen Birmingham,Q7608720,stephen birmingham,15,2,0,1983,1986,False,Stephen Birmingham,0,,,,,0,man,wikidata_id
+Q245407,Richard Bach,Q245407,richard bach,15,1,0,1988,1989,False,Richard Bach,0,,,,,0,man,wikidata_id
+name:kevin anderson,Kevin J. Anderson,,kevin anderson,15,7,0,2000,2007,True,Kevin J. Anderson,0,,,,,0,man,wikidata_name_search
+name:james born,James O. Born,,james born,15,4,1,2017,2020,True,James O. Born,0,,,,,0,man,wikidata_name_search
+name:brian herbert,Brian Herbert,,brian herbert,15,7,0,2000,2007,True,Brian Herbert,0,,,,,0,man,wikidata_name_search
+Q271423,Tana French,Q271423,tana french,14,6,0,2010,2020,False,Tana French,0,,,,,0,woman,wikidata_id
+Q452404,Tom Robbins,Q452404,tom robbins,14,2,0,1985,1990,False,Tom Robbins,0,,,,,0,man,wikidata_id
+Q97738200,Lucy Foley,Q97738200,lucy foley,14,1,0,2020,2020,False,Lucy Foley,0,,,,,0,woman,wikidata_id
+Q268466,Faye Kellerman,Q268466,faye kellerman,14,7,0,1999,2008,False,Faye Kellerman,0,,,,,0,woman,wikidata_id
+Q21099859,Lalita Tademy,Q21099859,lalita tademy,14,1,0,2001,2001,False,Lalita Tademy,0,,,,,0,woman,wikidata_id
+Q1251926,George Saunders,Q1251926,george saunders,14,2,2,2013,2017,False,George Saunders,0,,,,,0,man,wikidata_id
+Q10312711,Judith Rossner,Q10312711,judith rossner,14,1,0,1983,1983,False,Judith Rossner,0,,,,,0,woman,wikidata_id
+Q315380,Irwin Shaw,Q315380,irwin shaw,14,2,0,1980,1981,False,Irwin Shaw,0,,,,,0,man,wikidata_id
+Q1969995,D.M. Thomas,Q1969995,dm thomas,14,1,0,1981,1981,False,D.M. Thomas,0,,,,,0,man,wikidata_id
+name:greer hendricks,Greer Hendricks,,greer hendricks,13,3,1,2018,2020,True,Greer Hendricks,0,,,,,0,woman,wikidata_name_search
+Q456855,Curtis Sittenfeld,Q456855,curtis sittenfeld,13,4,0,2005,2020,False,Curtis Sittenfeld,0,,,,,0,woman,wikidata_id
+Q6162462,Jason Wright,Q6162462,jason wright,13,2,2,2007,2010,True,Jason F. Wright | Jason Wright,0,,,,,0,man,wikidata_id
+Q2909151,Barbara Delinsky,Q2909151,barbara delinsky,13,6,0,1999,2004,False,Barbara Delinsky,0,,,,,0,woman,wikidata_id
+Q23434,Ernest Hemingway,Q23434,ernest hemingway,13,1,0,1986,1986,False,Ernest Hemingway,0,,,,,0,man,wikidata_id
+name:sarah pekkanen,Sarah Pekkanen,,sarah pekkanen,13,3,1,2018,2020,True,Sarah Pekkanen,0,,,,,0,woman,wikidata_name_search
+Q465208,Jhumpa Lahiri,Q465208,jhumpa lahiri,13,3,1,2003,2013,False,Jhumpa Lahiri,1,Pulitzer,2000.0,female,Jhumpa Lahiri,1,woman,prize_dataset
+Q123078,Robert A. Heinlein,Q123078,robert heinlein,13,3,0,1982,1985,False,Robert A. Heinlein,0,,,,,0,man,wikidata_id
+Q448425,Karin Slaughter,Q448425,karin slaughter,13,11,0,2006,2020,False,Karin Slaughter,0,,,,,0,woman,wikidata_id
+Q187019,Philip Roth,Q187019,philip roth,13,3,0,2004,2008,False,Philip Roth,5,National Book Award; PEN/Faulkner; Pulitzer,1994.0,male,Philip Roth,1,man,prize_dataset
+Q6551554,Linda Fairstein,Q6551554,linda fairstein,12,9,0,2003,2012,False,Linda Fairstein,0,,,,,0,woman,wikidata_id
+Q134798,Haruki Murakami,Q134798,haruki murakami,12,5,2,2011,2018,False,Haruki Murakami,0,,,,,0,man,wikidata_id
+Q312853,Neal Stephenson,Q312853,neal stephenson,12,7,1,2003,2019,False,Neal Stephenson,0,,,,,0,man,wikidata_id
+Q7794437,Thomas Thompson,Q7794437,thomas thompson,12,1,0,1982,1982,False,Thomas Thompson,0,,,,,0,man,wikidata_id
+Q7650783,Suzanne Brockmann,Q7650783,suzanne brockmann,12,8,0,2003,2009,False,Suzanne Brockmann,0,,,,,0,woman,wikidata_id
+Q271931,Marilyn French,Q271931,marilyn french,12,1,0,1980,1980,False,Marilyn French,0,,,,,0,woman,wikidata_id
+Q446605,Bernard Cornwell,Q446605,bernard cornwell,12,9,0,2005,2018,False,Bernard Cornwell,0,,,,,0,man,wikidata_id
+Q272767,Susan Elizabeth Phillips,Q272767,susan elizabeth phillips,12,7,0,2001,2012,False,Susan Elizabeth Phillips,0,,,,,0,woman,wikidata_id
+Q3564828,Anton Myrer,Q3564828,anton myrer,12,1,0,1982,1982,False,Anton Myrer,0,,,,,0,man,wikidata_id
+Q6372486,Karleen Koen,Q6372486,karleen koen,11,1,0,1986,1986,False,Karleen Koen,0,,,,,0,woman,wikidata_id
+Q3945643,Sally Beauman,Q3945643,sally beauman,11,1,0,1987,1987,False,Sally Beauman,0,,,,,0,woman,wikidata_id
+Q1208990,Diane Mott Davidson,Q1208990,diane mott davidson,11,7,0,2000,2013,False,Diane Mott Davidson,0,,,,,0,woman,wikidata_id
+Q6213288,Joel C. Rosenberg,Q6213288,joel rosenberg,11,6,0,2003,2017,False,Joel C. Rosenberg,0,,,,,0,man,wikidata_id
+name:kevin balfe,Kevin Balfe,,kevin balfe,11,1,2,2008,2010,True,Kevin Balfe,0,,,,,0,man,manual
+Q6152562,Jane Mendelsohn,Q6152562,jane mendelsohn,11,1,0,1996,1996,False,Jane Mendelsohn,0,,,,,0,woman,wikidata_id
+Q375217,Adriana Trigiani,Q375217,adriana trigiani,11,6,0,2003,2017,False,Adriana Trigiani,0,,,,,0,woman,wikidata_id
+Q323353,Dale Brown,Q323353,dale brown,11,4,0,1989,1992,False,Dale Brown,0,,,,,0,man,wikidata_id
+Q6812469,Melinda Haynes,Q6812469,melinda haynes,11,1,0,1999,1999,False,Melinda Haynes,0,,,,,0,woman,wikidata_id
+Q710422,Raymond Khoury,Q710422,raymond khoury,11,3,0,2006,2009,False,Raymond Khoury,0,,,,,0,man,wikidata_id
+Q7292502,Randy Wayne White,Q7292502,randy wayne white,11,10,0,2008,2018,False,Randy Wayne White,0,,,,,0,man,wikidata_id
+Q208101,Joseph Heller,Q208101,joseph heller,11,1,0,1984,1985,False,Joseph Heller,0,,,,,0,man,wikidata_id
+Q2635762,Sara Gruen,Q2635762,sara gruen,11,3,0,2006,2015,False,Sara Gruen,0,,,,,0,woman,wikidata_id
+Q231424,Elizabeth Gilbert,Q231424,elizabeth gilbert,11,2,0,2013,2019,False,Elizabeth Gilbert,0,,,,,0,woman,wikidata_id
+Q1928275,Michael Korda,Q1928275,michael korda,11,2,0,1985,1989,False,Michael Korda,0,,,,,0,man,wikidata_id
+Q313981,Robert Harris,Q313981,robert harris,11,4,0,1992,2014,False,Robert Harris,0,,,,,0,man,wikidata_id
+name:boyd morrison,Boyd Morrison,,boyd morrison,11,5,1,2015,2020,True,Boyd Morrison,0,,,,,0,man,wikidata_name_search
+Q27804504,Cynthia D'Aprix Sweeney,Q27804504,cynthia daprix sweeney,11,1,0,2016,2016,False,Cynthia D'Aprix Sweeney,0,,,,,0,woman,wikidata_id
+Q7347798,Robert Morgan,Q7347798,robert morgan,11,1,0,2000,2000,False,Robert Morgan,0,,,,,0,man,wikidata_id
+Q2664403,Alan Lightman,Q2664403,alan lightman,10,1,0,1993,1993,False,Alan Lightman,0,,,,,0,man,wikidata_id
+Q18609288,Christina Schwarz,Q18609288,christina schwarz,10,1,1,2000,2000,False,Christina Schwarz,0,,,,,0,woman,wikidata_id
+Q260011,Geraldine Brooks,Q260011,geraldine brooks,10,2,0,2008,2011,False,Geraldine Brooks,1,Pulitzer,2006.0,female,Geraldine Brooks,1,woman,prize_dataset
+Q26023376,Emma Cline,Q26023376,emma cline,10,1,0,2016,2016,False,Emma Cline,0,,,,,0,woman,wikidata_id
+name:robin burcell,Robin Burcell,,robin burcell,10,4,0,2016,2019,True,Robin Burcell,0,,,,,0,woman,wikidata_name_search
+Q441067,Jane Smiley,Q441067,jane smiley,10,4,0,1992,2015,False,Jane Smiley,1,Pulitzer,1992.0,female,Jane Smiley,1,woman,prize_dataset
+Q1909623,Matthew Stover,Q1909623,matthew stover,10,1,0,2005,2005,False,Matthew Stover,0,,,,,0,man,wikidata_id
+Q357970,Wilbur Smith,Q357970,wilbur smith,10,6,0,1980,2014,False,Wilbur Smith,0,,,,,0,man,wikidata_id
+Q1929421,Nicholson Baker,Q1929421,nicholson baker,10,1,0,1992,1992,False,Nicholson Baker,0,,,,,0,man,wikidata_id
+name:caroline kennedy,Caroline Kennedy,,caroline kennedy,10,1,0,2001,2002,False,Caroline Kennedy,0,,,,,0,woman,wikidata_name_search
+Q190631,Bette Midler,Q190631,bette midler,10,1,0,1983,1984,False,Bette Midler,0,,,,,0,woman,wikidata_id
+Q13564244,Paula McLain,Q13564244,paula mclain,10,2,0,2011,2015,False,Paula McLain | Paula Mclain,0,,,,,0,woman,wikidata_id
+Q5105924,Chris Bohjalian,Q5105924,chris bohjalian,10,4,0,2007,2018,False,Chris Bohjalian,0,,,,,0,man,wikidata_id
+Q3157819,Jacqueline Winspear,Q3157819,jacqueline winspear,10,9,0,2009,2019,False,Jacqueline Winspear,0,,,,,0,woman,wikidata_id
+Q447404,Nevada Barr,Q447404,nevada barr,10,6,0,2002,2014,False,Nevada Barr,0,,,,,0,woman,wikidata_id
+Q4567381,Karen Kingsbury,Q4567381,karen kingsbury,10,10,0,2012,2020,False,Karen Kingsbury,0,,,,,0,woman,wikidata_id
+Q4973520,Eugenia Price,Q4973520,eugenia price,10,3,0,1989,1995,False,Eugenia Price,0,,,,,0,woman,wikidata_id
+Q370377,Joe Hill,Q370377,joe hill,10,6,1,2007,2019,False,Joe Hill,0,,,,,0,man,wikidata_id
+Q442679,Louise Erdrich,Q442679,louise erdrich,10,4,0,1986,2020,True,Louise Erdrich,1,National Book Award,2012.0,female,Louise Erdrich,1,woman,prize_dataset
+Q5386815,Eric Jerome Dickey,Q5386815,eric jerome dickey,10,7,0,2000,2007,False,Eric Jerome Dickey,0,,,,,0,man,wikidata_id
+Q54917980,Mike Maden,Q54917980,mike maden,10,4,0,2017,2020,False,Mike Maden,0,,,,,0,man,wikidata_id
+Q1176577,David Sedaris,Q1176577,david sedaris,10,1,0,2010,2011,False,David Sedaris,0,,,,,0,man,wikidata_id
+Q454920,Karen Marie Moning,Q454920,karen marie moning,10,8,1,2007,2017,False,Karen Marie Moning,0,,,,,0,woman,wikidata_id
+Q176909,Walker Percy,Q176909,walker percy,10,2,0,1980,1987,False,Walker Percy,0,,,,,0,man,wikidata_id
+Q465700,Hilary Mantel,Q465700,hilary mantel,10,3,1,2009,2020,False,Hilary Mantel,0,,,,,0,woman,wikidata_id
+name:ridley pearson,Ridley Pearson,,ridley pearson,9,1,1,2002,2002,False,Joyce Reardon,0,,,,,0,man,wikidata_name_search
+Q272622,Kate Atkinson,Q272622,kate atkinson,9,4,0,2013,2019,False,Kate Atkinson,0,,,,,0,woman,wikidata_id
+Q531759,Peter Mayle,Q531759,peter mayle,9,2,0,1995,1997,False,Peter Mayle,0,,,,,0,man,wikidata_id
+name:brendan dubois,Brendan DuBois,,brendan dubois,9,2,0,2019,2020,True,Brendan DuBois,0,,,,,0,man,wikidata_name_search
+Q736137,Gregory Maguire,Q736137,gregory maguire,9,3,0,2005,2011,False,Gregory Maguire,0,,,,,0,man,wikidata_id
+Q13563137,Elizabeth Berg,Q13563137,elizabeth berg,9,2,0,2000,2005,False,Elizabeth Berg,0,,,,,0,woman,wikidata_id
+Q799543,Shirley Conran,Q799543,shirley conran,9,1,0,1982,1982,False,Shirley Conran,0,,,,,0,woman,wikidata_id
+Q80133770,Kiley Reid,Q80133770,kiley reid,9,1,0,2020,2020,False,Kiley Reid,0,,,,,0,woman,wikidata_id
+Q8014284,William Landay,Q8014284,william landay,9,1,0,2012,2012,False,William Landay,0,,,,,0,man,wikidata_id
+name:william bennett,William J. Bennett,,william bennett,9,1,0,1995,1996,False,William J. Bennett,0,,,,,0,man,manual
+Q232417,A. S. Byatt,Q232417,as byatt,9,1,0,1991,1991,False,A. S. Byatt,0,,,,,0,woman,wikidata_id
+Q7422106,Sarah Blake,Q7422106,sarah blake,9,2,0,2010,2019,False,Sarah Blake,0,,,,,0,woman,wikidata_id
+Q274500,Sarah Dunant,Q274500,sarah dunant,9,2,0,2004,2006,False,Sarah Dunant,0,,,,,0,woman,wikidata_id
+Q1805285,Allan Gurganus,Q1805285,allan gurganus,9,1,0,1989,1989,False,Allan Gurganus,0,,,,,0,man,wikidata_id
+Q273677,Johanna Lindsey,Q273677,johanna lindsey,9,9,0,1995,2008,False,Johanna Lindsey,0,,,,,0,woman,wikidata_id
+Q452722,Alice Hoffman,Q452722,alice hoffman,9,6,0,1990,2020,False,Alice Hoffman,0,,,,,0,woman,wikidata_id
+Q327278,John Lescroart,Q327278,john lescroart,9,6,0,2003,2010,False,John Lescroart,0,,,,,0,man,wikidata_id
+Q333251,Peter Benchley,Q333251,peter benchley,9,1,0,1991,1991,False,Peter Benchley,0,,,,,0,man,wikidata_id
+name:don ferguson,Don Ferguson,,don ferguson,9,1,0,1994,1994,False,Don Ferguson,0,,,,,0,man,manual
+Q313466,Michael Chabon,Q313466,michael chabon,8,2,0,2007,2012,False,Michael Chabon,1,Pulitzer,2001.0,male,Michael Chabon,1,man,prize_dataset
+Q4538,Jonathan Winters,Q4538,jonathan winters,8,1,0,1988,1988,False,Jonathan Winters,0,,,,,0,man,wikidata_id
+name:andrew bourelle,Andrew Bourelle,,andrew bourelle,8,2,2,2018,2020,True,Andrew Bourelle,0,,,,,0,man,manual
+name:maureen strange foster,Maureen Strange Foster,,maureen strange foster,8,1,0,1986,1986,True,Maureen Strange Foster,0,,,,,0,woman,manual
+name:patti davis,Patti Davis,,patti davis,8,1,0,1986,1986,True,Patti Davis,0,,,,,0,woman,wikidata_name_search
+Q236950,Erica Jong,Q236950,erica jong,8,1,0,1980,1980,False,Erica Jong,0,,,,,0,woman,wikidata_id
+Q454595,Helen MacInnes,Q454595,helen macinnes,8,3,0,1980,1984,False,Helen MacInnes,0,,,,,0,woman,wikidata_id
+Q16207229,Jonathan Cahn,Q16207229,jonathan cahn,8,2,0,2019,2020,False,Jonathan Cahn,0,,,,,0,man,wikidata_id
+Q1622795,Alex Berenson,Q1622795,alex berenson,8,7,0,2010,2017,False,Alex Berenson,0,,,,,0,man,wikidata_id
+name:owen king,Owen King,,owen king,8,1,1,2017,2018,True,Owen King,0,,,,,0,man,wikidata_name_search
+name:emily raymond,Emily Raymond,,emily raymond,8,4,0,2014,2017,True,Emily Raymond,0,,,,,0,woman,manual
+Q6206118,Joanne Fluke,Q6206118,joanne fluke,8,8,0,2012,2020,False,Joanne Fluke,0,,,,,0,woman,wikidata_id
+Q6714,Wilhelm Grimm,Q6714,wilhelm grimm,8,1,0,1988,1989,False,Wilhelm Grimm,0,,,,,0,man,wikidata_id
+Q451009,Elizabeth Peters,Q451009,elizabeth peters,8,7,0,2001,2017,True,Elizabeth Peters,0,,,,,0,woman,wikidata_id
+Q1400307,Mark Helprin,Q1400307,mark helprin,8,2,0,1983,1989,False,Mark Helprin,0,,,,,0,man,wikidata_id
+Q1985394,Allan Folsom,Q1985394,allan folsom,8,1,0,1994,1994,False,Allan Folsom,0,,,,,0,man,wikidata_id
+Q202693,Jo Nesbo,Q202693,jo nesbo,8,7,0,2011,2019,False,Jo Nesbo | Jo Nesbø,0,,,,,0,man,wikidata_id
+Q268254,Marlo Morgan,Q268254,marlo morgan,8,1,0,1994,1995,False,Marlo Morgan,0,,,,,0,woman,wikidata_id
+Q14155798,Fredrik Backman,Q14155798,fredrik backman,8,3,1,2017,2020,False,Fredrik Backman,0,,,,,0,man,wikidata_id
+Q1522742,Stephen L. Carter,Q1522742,stephen carter,8,1,0,2002,2002,False,Stephen L. Carter,0,,,,,0,man,wikidata_id
+Q188987,William Gibson,Q188987,william gibson,8,5,0,2003,2020,False,William Gibson,0,,,,,0,man,wikidata_id
+name:lee goldberg,Lee Goldberg,,lee goldberg,8,5,0,2013,2016,True,Lee Goldberg,0,,,,,0,man,wikidata_name_search
+Q18421535,Ayana Mathis,Q18421535,ayana mathis,8,1,0,2012,2013,False,Ayana Mathis,0,,,,,0,woman,wikidata_id
+Q3002021,Craig Johnson,Q3002021,craig johnson,8,8,0,2014,2020,False,Craig Johnson,0,,,,,0,man,wikidata_id
+Q310048,Don DeLillo,Q310048,don delillo,8,2,0,1988,1997,False,Don DeLillo,2,National Book Award; PEN/Faulkner,1985.0,male,Don DeLillo,1,man,prize_dataset
+Q545375,Robertson Davies,Q545375,robertson davies,8,3,0,1986,1995,False,Robertson Davies,0,,,,,0,man,wikidata_id
+Q471021,Morris West,Q471021,morris west,7,1,0,1981,1981,False,Morris West,0,,,,,0,man,wikidata_id
+name:ve schwab,V.E. Schwab,,ve schwab,7,3,0,2017,2020,False,V. E. Schwab | V.E. Schwab,0,,,,,0,woman,wikidata_name_search
+Q504317,Alan Bradley,Q504317,alan bradley,7,7,0,2011,2019,False,Alan Bradley,0,,,,,0,man,wikidata_id
+Q445930,Diane Duane,Q445930,diane duane,7,1,0,1988,1988,False,Diane Duane,0,,,,,0,woman,wikidata_id
+Q232772,Susanna Clarke,Q232772,susanna clarke,7,2,0,2004,2020,False,Susanna Clarke,0,,,,,0,woman,wikidata_id
+Q7045396,Noah Hawley,Q7045396,noah hawley,7,1,0,2016,2016,False,Noah Hawley,0,,,,,0,man,wikidata_id
+Q588653,David Weber,Q588653,david weber,7,7,0,2002,2018,False,David Weber,0,,,,,0,man,wikidata_id
+Q764950,Richard Castle,Q764950,richard castle,7,6,1,2009,2014,False,Richard Castle,0,,,,,0,man,wikidata_id
+Q7405266,Sally Quinn,Q7405266,sally quinn,7,1,0,1986,1986,False,Sally Quinn,0,,,,,0,woman,wikidata_id
+Q2830508,Alan Furst,Q2830508,alan furst,7,4,0,2010,2016,False,Alan Furst,0,,,,,0,man,wikidata_id
+Q18590295,Andy Weir,Q18590295,andy weir,7,1,0,2017,2018,False,Andy Weir,0,,,,,0,man,wikidata_id
+Q6812633,Melissa Bank,Q6812633,melissa bank,7,1,0,1999,1999,False,Melissa Bank,0,,,,,0,woman,wikidata_id
+name:gabrielle charbonnet,Gabrielle Charbonnet,,gabrielle charbonnet,7,1,1,2008,2008,True,Gabrielle Charbonnet,0,,,,,0,woman,wikidata_name_search
+name:jewel kilcher,Jewel Kilcher,,jewel kilcher,7,1,0,1998,1999,False,Jewel Kilcher,0,,,,,0,woman,wikidata_name_search
+name:jt ellison,J. T. Ellison,,jt ellison,7,5,0,2013,2018,True,J. T. Ellison | J.T. Ellison,0,,,,,0,woman,wikidata_name_search
+Q3516315,Tawni O'Dell,Q3516315,tawni odell,7,1,0,2000,2000,False,Tawni O'Dell,0,,,,,0,woman,wikidata_id
+Q153701,Justin Cronin,Q153701,justin cronin,7,3,1,2010,2016,False,Justin Cronin,0,,,,,0,man,wikidata_id
+Q152824,Susan Sontag,Q152824,susan sontag,7,1,0,1992,1992,False,Susan Sontag,1,National Book Award,2000.0,female,Susan Sontag,1,woman,prize_dataset
+Q7689755,Tayari Jones,Q7689755,tayari jones,7,1,0,2018,2018,False,Tayari Jones,0,,,,,0,woman,wikidata_id
+Q1354608,Erin Morgenstern,Q1354608,erin morgenstern,7,2,0,2011,2019,False,Erin Morgenstern,0,,,,,0,woman,wikidata_id
+Q1374243,Richard Price,Q1374243,richard price,7,2,0,2008,2015,False,Richard Price,0,,,,,0,man,wikidata_id
+Q54917984,Marc Cameron,Q54917984,marc cameron,7,3,0,2017,2020,False,Marc Cameron,0,,,,,0,man,wikidata_id
+Q518084,Jeannette Walls,Q518084,jeannette walls,6,2,0,2009,2013,False,Jeannette Walls,0,,,,,0,woman,wikidata_id
+Q52255,Emma Donoghue,Q52255,emma donoghue,6,1,0,2010,2011,False,Emma Donoghue,0,,,,,0,woman,wikidata_id
+Q19526,Maya Angelou,Q19526,maya angelou,6,3,0,1995,2006,False,Maya Angelou,0,,,,,0,woman,wikidata_id
+Q5213748,Dan Jenkins,Q5213748,dan jenkins,6,1,0,1984,1985,False,Dan Jenkins,0,,,,,0,man,wikidata_id
+Q19810457,M. L. Stedman,Q19810457,ml stedman,6,1,0,2012,2012,False,M. L. Stedman,0,,,,,0,woman,wikidata_id
+Q437810,Josephine Hart,Q437810,josephine hart,6,1,0,1991,1991,False,Josephine Hart,0,,,,,0,woman,wikidata_id
+Q469349,Madeline Miller,Q469349,madeline miller,6,1,1,2018,2019,False,Madeline Miller,0,,,,,0,woman,wikidata_id
+Q2550958,Diane Setterfield,Q2550958,diane setterfield,6,1,2,2006,2006,False,Diane Setterfield,0,,,,,0,woman,wikidata_id
+Q3661499,Joseph F. Girzone,Q3661499,joseph girzone,6,1,0,1989,1989,False,Joseph F. Girzone,0,,,,,0,man,wikidata_id
+Q7172000,Pete Hamill,Q7172000,pete hamill,6,2,0,1997,2003,False,Pete Hamill,0,,,,,0,man,wikidata_id
+Q514546,Patrick Rothfuss,Q514546,patrick rothfuss,6,2,1,2011,2014,False,Patrick Rothfuss,0,,,,,0,man,wikidata_id
+name:barbara raskin,Barbara Raskin,,barbara raskin,6,1,0,1987,1987,False,Barbara Raskin,0,,,,,0,woman,wikidata_name_search
+Q2416071,Thomas Flanagan,Q2416071,thomas flanagan,6,1,0,1988,1988,False,Thomas Flanagan,0,,,,,0,man,wikidata_id
+Q106714830,Alice Alfonsi,Q106714830,alice alfonsi,6,1,0,2001,2001,False,Alice Alfonsi,0,,,,,0,woman,wikidata_id
+Q2386817,Michael Palmer,Q2386817,michael palmer,6,5,0,1995,2011,False,Michael Palmer,0,,,,,0,man,wikidata_id
+Q4766560,Elizabeth Lowell,Q4766560,elizabeth lowell,6,6,0,2000,2005,False,Elizabeth Lowell,0,,,,,0,woman,wikidata_id
+Q23763114,Jessica Knoll,Q23763114,jessica knoll,6,1,0,2015,2015,False,Jessica Knoll,0,,,,,0,woman,wikidata_id
+Q4940683,Jacqueline Briskin,Q4940683,jacqueline briskin,6,3,0,1983,1987,False,Jacqueline Briskin,0,,,,,0,woman,wikidata_id
+name:richard marcinko,Richard Marcinko,,richard marcinko,6,2,0,1994,1996,True,Richard Marcinko,0,,,,,0,man,wikidata_name_search
+name:max dilallo,Max DiLallo,,max dilallo,6,2,0,2019,2019,True,Max DiLallo,0,,,,,0,man,manual
+Q188440,Irving Wallace,Q188440,irving wallace,6,1,0,1980,1980,False,Irving Wallace,0,,,,,0,man,wikidata_id
+Q313007,Nick Hornby,Q313007,nick hornby,6,2,0,2005,2015,False,Nick Hornby,0,,,,,0,man,wikidata_id
+Q40479,David Mitchell,Q40479,david mitchell,6,2,0,2014,2020,False,David Mitchell,0,,,,,0,man,wikidata_id
+Q15808036,Emma Straub,Q15808036,emma straub,6,2,0,2014,2020,False,Emma Straub,0,,,,,0,woman,wikidata_id
+name:peter telep,Peter Telep,,peter telep,6,1,1,2011,2011,True,Peter Telep,0,,,,,0,man,wikidata_name_search
+name:james elward,James Elward,,james elward,6,1,0,1982,1982,True,James Elward,0,,,,,0,man,wikidata_name_search
+Q1351554,Peter David,Q1351554,peter david,6,2,0,1992,1994,False,Peter David,0,,,,,0,man,wikidata_id
+name:felix francis,Felix Francis,,felix francis,6,3,0,2007,2009,True,Felix Francis,0,,,,,0,man,wikidata_name_search
+name:john weisman,John Weisman,,john weisman,6,2,0,1994,1996,True,John Weisman,0,,,,,0,man,manual
+Q433994,Mary Gordon,Q433994,mary gordon,6,1,0,1981,1981,False,Mary Gordon,0,,,,,0,woman,wikidata_id
+Q438024,Sara Paretsky,Q438024,sara paretsky,6,5,0,1992,2010,False,Sara Paretsky,0,,,,,0,woman,wikidata_id
+Q444534,M.M. Kaye,Q444534,mm kaye,6,1,0,1981,1981,False,M.M. Kaye,0,,,,,0,woman,wikidata_id
+Q1174627,David Guterson,Q1174627,david guterson,6,1,0,1999,1999,False,David Guterson,1,PEN/Faulkner,1995.0,male,David Guterson,1,man,prize_dataset
+Q12881,Paulo Coelho,Q12881,paulo coelho,6,3,0,2011,2014,False,Paulo Coelho,0,,,,,0,man,wikidata_id
+name:chris tebbetts,Chris Tebbetts,,chris tebbetts,5,1,0,2020,2020,True,Chris Tebbetts,0,,,,,0,man,wikidata_name_search
+Q5126164,Clare Francis,Q5126164,clare francis,5,1,0,1984,1984,False,Clare Francis,0,,,,,0,woman,wikidata_id
+name:janet ahlberg,Janet Ahlberg,,janet ahlberg,5,1,0,1991,1992,True,Janet Ahlberg,0,,,,,0,woman,manual
+name:jp delaney,J. P. Delaney,,jp delaney,5,1,0,2017,2017,False,J. P. Delaney,0,,,,,0,man,wikidata_name_search
+name:seamus heaney,Seamus Heaney,,seamus heaney,5,1,0,2000,2000,False,Seamus Heaney,0,,,,,0,man,wikidata_name_search
+Q7315,E. T. A. Hoffmann,Q7315,eta hoffmann,5,1,0,1984,1985,False,E. T. A. Hoffmann,0,,,,,0,man,wikidata_id
+name:allan ahlberg,Allan Ahlberg,,allan ahlberg,5,1,0,1991,1992,True,Allan Ahlberg,0,,,,,0,man,wikidata_name_search
+Q575345,Alan Dean Foster,Q575345,alan dean foster,5,2,1,2016,2016,False,Alan Dean Foster,0,,,,,0,man,wikidata_id
+Q7693001,Ted Bell,Q7693001,ted bell,5,4,0,2006,2012,False,Ted Bell,0,,,,,0,man,wikidata_id
+name:liza marklund,Liza Marklund,,liza marklund,5,1,1,2010,2010,True,Liza Marklund,0,,,,,0,woman,wikidata_name_search
+name:alafair burke,Alafair Burke,,alafair burke,5,4,0,2014,2020,True,Alafair Burke,0,,,,,0,woman,wikidata_name_search
+Q940902,Scott Smith,Q940902,scott smith,5,1,0,2006,2006,False,Scott Smith,0,,,,,0,man,wikidata_id
+Q908571,Don Winslow,Q908571,don winslow,5,2,0,2017,2019,False,Don Winslow,0,,,,,0,man,wikidata_id
+name:maria shriver,Maria Shriver,,maria shriver,5,1,0,1999,1999,False,Maria Shriver,0,,,,,0,woman,manual
+Q5592199,Graeme Base,Q5592199,graeme base,5,1,0,1989,1990,False,Graeme Base,0,,,,,0,man,wikidata_id
+name:wm paul young,Wm. Paul Young,,wm paul young,5,1,0,2012,2013,False,Wm. Paul Young,0,,,,,0,man,wikidata_name_search
+Q217110,Orson Scott Card,Q217110,orson scott card,5,4,0,2001,2012,False,Orson Scott Card,0,,,,,0,man,wikidata_id
+Q16961273,Sarah Addison Allen,Q16961273,sarah addison allen,5,4,0,2007,2015,False,Sarah Addison Allen,0,,,,,0,woman,wikidata_id
+Q46248,Terry Pratchett,Q46248,terry pratchett,5,4,0,2005,2014,False,Terry Pratchett,0,,,,,0,man,wikidata_id
+Q18355929,Ocean Vuong,Q18355929,ocean vuong,5,1,0,2019,2019,False,Ocean Vuong,0,,,,,0,man,wikidata_id
+Q2038095,Karl Marlantes,Q2038095,karl marlantes,5,1,0,2010,2010,False,Karl Marlantes,0,,,,,0,man,wikidata_id
+Q214660,John Fowles,Q214660,john fowles,5,1,0,1985,1985,False,John Fowles,0,,,,,0,man,wikidata_id
+Q216896,L. Ron Hubbard,Q216896,l ron hubbard,5,5,0,1986,1999,True,L. Ron Hubbard,0,,,,,0,man,wikidata_id
+Q2263,Tom Hanks,Q2263,tom hanks,5,1,0,2017,2017,False,Tom Hanks,0,,,,,0,man,wikidata_id
+Q232212,Tracy Chevalier,Q232212,tracy chevalier,5,2,0,2001,2004,False,Tracy Chevalier,0,,,,,0,woman,wikidata_id
+Q23685,Jimmy Carter,Q23685,jimmy carter,5,2,0,1995,2004,False,Jimmy Carter,0,,,,,0,man,wikidata_id
+Q237420,Donna Leon,Q237420,donna leon,5,5,0,2012,2016,False,Donna Leon,0,,,,,0,woman,wikidata_id
+Q242351,Ivana Trump,Q242351,ivana trump,5,1,0,1992,1992,False,Ivana Trump,0,,,,,0,woman,wikidata_id
+Q2426488,Thomas Perry,Q2426488,thomas perry,5,3,0,2006,2013,True,Thomas Perry,0,,,,,0,man,wikidata_id
+Q253926,Marilynne Robinson,Q253926,marilynne robinson,5,2,0,2014,2020,False,Marilynne Robinson,1,Pulitzer,2005.0,female,Marilynne Robinson,1,woman,prize_dataset
+Q4383379,Karen Joy Fowler,Q4383379,karen joy fowler,5,1,0,2004,2004,False,Karen Joy Fowler,1,PEN/Faulkner,2014.0,female,Karen Joy Fowler,1,woman,prize_dataset
+Q272855,Kazuo Ishiguro,Q272855,kazuo ishiguro,5,1,0,2015,2015,False,Kazuo Ishiguro,0,,,,,0,man,wikidata_id
+Q3052385,Emily St. John Mandel,Q3052385,emily st john mandel,5,2,0,2015,2020,False,Emily St. John Mandel,0,,,,,0,woman,wikidata_id
+Q311591,Seth Grahame-Smith,Q311591,seth grahame smith,5,1,0,2010,2010,False,Seth Grahame-Smith,0,,,,,0,man,wikidata_id
+Q402664,Junot Díaz,Q402664,junot diaz,5,1,0,2012,2012,False,Junot Díaz,1,Pulitzer,2008.0,male,Junot Diaz,1,man,prize_dataset
+Q173540,Margaret Mitchell,Q173540,margaret mitchell,5,2,0,1986,1996,False,Margaret Mitchell,0,,,,,0,woman,wikidata_id
+Q356429,Troy Denning,Q356429,troy denning,5,4,0,2003,2012,False,Troy Denning,0,,,,,0,man,wikidata_id
+Q16473,Steve Martin,Q16473,steve martin,5,2,0,2000,2003,False,Steve Martin,0,,,,,0,man,wikidata_id
+Q15452495,Ta-Nehisi Coates,Q15452495,ta nehisi coates,5,1,2,2019,2020,False,Ta-Nehisi Coates,0,,,,,0,man,wikidata_id
+Q4765521,Anita Diamant,Q4765521,anita diamant,5,1,0,2015,2015,False,Anita Diamant,0,,,,,0,woman,wikidata_id
+Q4766601,Ann Packer,Q4766601,ann packer,5,2,0,2002,2007,False,Ann Packer,0,,,,,0,woman,wikidata_id
+Q476660,Lisa Jackson,Q476660,lisa jackson,5,3,0,2006,2009,False,Lisa Jackson,0,,,,,0,woman,wikidata_id
+Q1633025,Robert Stone,Q1633025,robert stone,5,2,0,1981,1992,False,Robert Stone,0,,,,,0,man,wikidata_id
+Q1619374,Rebecca Wells,Q1619374,rebecca wells,5,1,0,2005,2005,False,Rebecca Wells,0,,,,,0,woman,wikidata_id
+Q106476945,Martha Hall Kelly,Q106476945,martha hall kelly,4,1,0,2019,2019,False,Martha Hall Kelly,0,,,,,0,woman,wikidata_id
+Q6152306,Jane Green,Q6152306,jane green,4,2,0,2008,2014,False,Jane Green,0,,,,,0,woman,wikidata_id
+name:taylor jenkins reid,Taylor Jenkins Reid,,taylor jenkins reid,4,1,0,2019,2019,False,Taylor Jenkins Reid,0,,,,,0,woman,wikidata_name_search
+Q275328,Christie Golden,Q275328,christie golden,4,4,0,2009,2018,False,Christie Golden,0,,,,,0,woman,wikidata_id
+Q7345493,Robert Hicks,Q7345493,robert hicks,4,1,0,2005,2005,False,Robert Hicks,0,,,,,0,man,wikidata_id
+Q721386,Don Imus,Q721386,don imus,4,1,0,1994,1994,False,Don Imus,0,,,,,0,man,wikidata_id
+Q296752,Carlos Ruiz Zafón,Q296752,carlos ruiz zafon,4,2,0,2009,2012,False,Carlos Ruiz Zafon | Carlos Ruiz Zafón,0,,,,,0,man,wikidata_id
+Q301632,Aaron Allston,Q301632,aaron allston,4,4,0,2006,2011,False,Aaron Allston,0,,,,,0,man,wikidata_id
+Q3243146,Mohsin Hamid,Q3243146,mohsin hamid,4,2,0,2007,2017,False,Mohsin Hamid,0,,,,,0,man,wikidata_id
+Q63341394,Tommy Orange,Q63341394,tommy orange,4,1,0,2018,2018,False,Tommy Orange,0,,,,,0,man,wikidata_id
+Q6761576,Maria Semple,Q6761576,maria semple,4,2,0,2012,2016,False,Maria Semple,0,,,,,0,woman,wikidata_id
+Q6759997,Margaret Wander Bonanno,Q6759997,margaret wander bonanno,4,1,0,1992,1992,False,Margaret Wander Bonanno,0,,,,,0,woman,wikidata_id
+Q272794,Laurie R. King,Q272794,laurie king,4,4,0,2009,2015,False,Laurie R. King,0,,,,,0,woman,wikidata_id
+Q6500240,Lauren Groff,Q6500240,lauren groff,4,1,0,2015,2016,False,Lauren Groff,0,,,,,0,woman,wikidata_id
+Q6178198,Jennifer Chiaverini,Q6178198,jennifer chiaverini,4,4,0,2009,2013,False,Jennifer Chiaverini,0,,,,,0,woman,wikidata_id
+Q6376412,Katherine Howe,Q6376412,katherine howe,4,1,0,2009,2009,False,Katherine Howe,0,,,,,0,woman,wikidata_id
+Q6369994,Karen Robards,Q6369994,karen robards,4,4,0,2003,2010,False,Karen Robards,0,,,,,0,woman,wikidata_id
+Q6808023,Meg Wolitzer,Q6808023,meg wolitzer,4,1,0,2018,2018,False,Meg Wolitzer,0,,,,,0,woman,wikidata_id
+Q2558063,Lev Grossman,Q2558063,lev grossman,4,3,1,2009,2014,False,Lev Grossman,0,,,,,0,man,wikidata_id
+Q264283,Jennifer Egan,Q264283,jennifer egan,4,1,0,2017,2017,False,Jennifer Egan,1,Pulitzer,2011.0,female,Jennifer Egan,1,woman,prize_dataset
+Q254983,William Safire,Q254983,william safire,4,1,0,1987,1987,False,William Safire,0,,,,,0,man,wikidata_id
+Q17386413,Silvia Moreno-Garcia,Q17386413,silvia moreno garcia,4,1,0,2020,2020,False,Silvia Moreno-Garcia,0,,,,,0,woman,wikidata_id
+name:doug dorst,Doug Dorst,,doug dorst,4,1,0,2013,2013,False,Doug Dorst,0,,,,,0,man,wikidata_name_search
+Q1614481,Javier Sierra,Q1614481,javier sierra,4,1,0,2006,2006,False,Javier Sierra,0,,,,,0,man,wikidata_id
+Q19665989,Pierce Brown,Q19665989,pierce brown,4,4,1,2015,2019,False,Pierce Brown,0,,,,,0,man,wikidata_id
+Q21086870,Brunonia Barry,Q21086870,brunonia barry,4,1,0,2008,2008,False,Brunonia Barry,0,,,,,0,woman,wikidata_id
+name:ann napolitano,Ann Napolitano,,ann napolitano,4,1,0,2020,2020,False,Ann Napolitano,0,,,,,0,woman,wikidata_name_search
+name:andrew child,Andrew Child,,andrew child,4,1,1,2020,2020,True,Andrew Child,0,,,,,0,man,wikidata_name_search
+Q140052,Zadie Smith,Q140052,zadie smith,4,2,0,2005,2012,False,Zadie Smith,0,,,,,0,woman,wikidata_id
+Q1368134,Steve Perry,Q1368134,steve perry,4,1,0,1996,1996,False,Steve Perry,0,,,,,0,man,wikidata_id
+Q357108,Jeffrey Eugenides,Q357108,jeffrey eugenides,4,1,0,2011,2011,False,Jeffrey Eugenides,1,Pulitzer,2003.0,male,Jeffrey Eugenides,1,man,prize_dataset
+Q13563049,Julie Salamon,Q13563049,julie salamon,4,1,0,1996,1997,False,Julie Salamon,0,,,,,0,woman,wikidata_id
+Q957931,James Luceno,Q957931,james luceno,4,4,0,2003,2016,False,James Luceno,0,,,,,0,man,wikidata_id
+name:nancy allen,Nancy Allen,,nancy allen,4,1,1,2018,2018,True,Nancy Allen,0,,,,,0,woman,wikidata_name_search
+Q9153566,Nancy Horan,Q9153566,nancy horan,4,2,0,2007,2014,False,Nancy Horan,0,,,,,0,woman,wikidata_id
+name:neil mcmahon,Neil McMahon,,neil mcmahon,4,1,1,2011,2011,True,Neil McMahon,0,,,,,0,man,wikidata_name_search
+name:parnell hall,Parnell Hall,,parnell hall,4,4,0,2016,2019,True,Parnell Hall,0,,,,,0,man,wikidata_name_search
+Q1243147,Plum Sykes,Q1243147,plum sykes,4,1,0,2004,2004,False,Plum Sykes,0,,,,,0,woman,wikidata_id
+name:rebecca serle,Rebecca Serle,,rebecca serle,4,1,0,2020,2020,False,Rebecca Serle,0,,,,,0,woman,wikidata_name_search
+Q113233,Audrey Niffenegger,Q113233,audrey niffenegger,4,2,0,2003,2009,False,Audrey Niffenegger,0,,,,,0,woman,wikidata_id
+Q48791680,Carmen Carter,Q48791680,carmen carter,4,1,0,1993,1993,False,Carmen Carter,0,,,,,0,woman,wikidata_id
+Q903331,Dee Brown,Q903331,dee brown,4,1,0,1980,1980,False,Dee Brown,0,,,,,0,man,wikidata_id
+Q440793,Kay Hooper,Q440793,kay hooper,4,4,0,2003,2010,False,Kay Hooper,0,,,,,0,woman,wikidata_id
+Q454836,Mary Oliver,Q454836,mary oliver,4,2,0,2013,2019,False,Mary Oliver,0,,,,,0,woman,wikidata_id
+Q5548861,Gerald A. Browne,Q5548861,gerald browne,4,2,0,1982,1986,False,Gerald A. Browne,0,,,,,0,man,wikidata_id
+Q466167,Herman Koch,Q466167,herman koch,4,1,0,2013,2013,False,Herman Koch,0,,,,,0,man,wikidata_id
+Q5110744,Christina Baker Kline,Q5110744,christina baker kline,4,2,0,2017,2020,False,Christina Baker Kline,0,,,,,0,woman,wikidata_id
+Q459925,B. J. Novak,Q459925,bj novak,4,1,0,2014,2014,False,B. J. Novak,0,,,,,0,man,wikidata_id
+Q42211812,Jessica Shattuck,Q42211812,jessica shattuck,4,1,0,2017,2017,False,Jessica Shattuck,0,,,,,0,woman,wikidata_id
+Q547794,Richard Ford,Q547794,richard ford,4,1,0,2012,2012,False,Richard Ford,2,PEN/Faulkner; Pulitzer,1996.0,male,Richard Ford,1,man,prize_dataset
+Q5444469,Fern Michaels,Q5444469,fern michaels,4,2,0,2001,2003,False,Fern Michaels,0,,,,,0,woman,wikidata_id
+Q54861296,Sally Rooney,Q54861296,sally rooney,4,1,0,2019,2019,False,Sally Rooney,0,,,,,0,woman,wikidata_id
+Q4732812,Allison Pearson,Q4732812,allison pearson,4,1,0,2002,2003,False,Allison Pearson,0,,,,,0,woman,wikidata_id
+Q589497,Dave Eggers,Q589497,dave eggers,3,2,0,2013,2016,False,Dave Eggers,0,,,,,0,man,wikidata_id
+Q465890,Kate Morton,Q465890,kate morton,3,3,0,2012,2018,False,Kate Morton,0,,,,,0,woman,wikidata_id
+Q550996,Hank Green,Q550996,hank green,3,2,1,2018,2020,False,Hank Green,0,,,,,0,man,wikidata_id
+name:guillermo del toro,Guillermo del Toro,,guillermo del toro,3,3,0,2009,2011,True,Guillermo del Toro,0,,,,,0,man,wikidata_name_search
+Q1699753,John Darnton,Q1699753,john darnton,3,1,0,1996,1996,False,John Darnton,0,,,,,0,man,wikidata_id
+name:harriet parke,Harriet Parke,,harriet parke,3,1,0,2012,2012,True,Harriet Parke,0,,,,,0,woman,manual
+Q4720619,Alexandra Day,Q4720619,alexandra day,3,1,0,1990,1990,False,Alexandra Day,0,,,,,0,woman,wikidata_id
+Q2822929,Ace Atkins,Q2822929,ace atkins,3,3,0,2012,2015,False,Ace Atkins,0,,,,,0,man,wikidata_id
+Q288198,Barbara Hambly,Q288198,barbara hambly,3,1,0,1995,1995,False,Barbara Hambly,0,,,,,0,woman,wikidata_id
+Q288627,Anne Perry,Q288627,anne perry,3,3,0,2002,2012,False,Anne Perry,0,,,,,0,woman,wikidata_id
+Q28943640,Helen Simonson,Q28943640,helen simonson,3,1,0,2016,2016,False,Helen Simonson,0,,,,,0,woman,wikidata_id
+Q451839,Nancy Grace,Q451839,nancy grace,3,1,0,2009,2009,False,Nancy Grace,0,,,,,0,woman,wikidata_id
+Q291779,Kathleen E. Woodiwiss,Q291779,kathleen woodiwiss,3,1,0,2003,2003,False,Kathleen E. Woodiwiss,0,,,,,0,woman,wikidata_id
+name:jm dillard,J.M. Dillard,,jm dillard,3,1,0,1989,1989,False,J.M. Dillard,0,,,,,0,woman,wikidata_name_search
+name:garfield reeves stevens,Garfield Reeves-Stevens,,garfield reeves stevens,3,2,0,1990,1996,True,Garfield Reeves-Stevens,0,,,,,0,man,wikidata_name_search
+Q465179,Marion Zimmer Bradley,Q465179,marion zimmer bradley,3,1,0,1983,1983,False,Marion Zimmer Bradley,0,,,,,0,woman,wikidata_id
+Q272194,Ted Hughes,Q272194,ted hughes,3,1,0,1998,1998,False,Ted Hughes,0,,,,,0,man,wikidata_id
+name:elizabeth wetmore,Elizabeth Wetmore,,elizabeth wetmore,3,1,0,2020,2020,False,Elizabeth Wetmore,0,,,,,0,woman,wikidata_name_search
+Q983243,Stephen Hunter,Q983243,stephen hunter,3,2,0,2013,2014,False,Stephen Hunter,0,,,,,0,man,wikidata_id
+Q93166,Milan Kundera,Q93166,milan kundera,3,1,0,1991,1991,False,Milan Kundera,0,,,,,0,man,wikidata_id
+Q5362785,Elizabeth Forsythe Hailey,Q5362785,elizabeth forsythe hailey,3,1,0,1986,1986,False,Elizabeth Forsythe Hailey,0,,,,,0,woman,wikidata_id
+Q533373,Kathy Tyers,Q533373,kathy tyers,3,1,0,1993,1993,False,Kathy Tyers,0,,,,,0,woman,wikidata_id
+Q21512147,Chuck Wendig,Q21512147,chuck wendig,3,3,0,2015,2017,False,Chuck Wendig,0,,,,,0,man,wikidata_id
+Q457177,Danielle Trussoni,Q457177,danielle trussoni,3,1,0,2010,2010,False,Danielle Trussoni,0,,,,,0,woman,wikidata_id
+Q20948755,Kevin Kwan,Q20948755,kevin kwan,3,1,0,2020,2020,False,Kevin Kwan,0,,,,,0,man,wikidata_id
+Q2055564,Tom Perrotta,Q2055564,tom perrotta,3,2,0,2011,2017,False,Tom Perrotta,0,,,,,0,man,wikidata_id
+Q529082,Claire Messud,Q529082,claire messud,3,1,0,2006,2006,False,Claire Messud,0,,,,,0,woman,wikidata_id
+Q24663186,Leila Meacham,Q24663186,leila meacham,3,1,0,2010,2010,False,Leila Meacham,0,,,,,0,woman,wikidata_id
+Q8006640,William J. Caunitz,Q8006640,william caunitz,3,1,0,1986,1986,False,William J. Caunitz,0,,,,,0,man,wikidata_id
+Q193346,Henning Mankell,Q193346,henning mankell,3,2,0,2010,2011,False,Henning Mankell,0,,,,,0,man,wikidata_id
+name:chloe benjamin,Chloe Benjamin,,chloe benjamin,3,1,0,2018,2018,False,Chloe Benjamin,0,,,,,0,woman,wikidata_name_search
+name:chuck hogan,Chuck Hogan,,chuck hogan,3,3,0,2009,2011,True,Chuck Hogan,0,,,,,0,man,wikidata_name_search
+Q181917,David Niven,Q181917,david niven,3,1,0,1982,1982,False,David Niven,0,,,,,0,man,wikidata_id
+Q439226,Tea Obreht,Q439226,tea obreht,3,2,0,2011,2019,False,Tea Obreht | Téa Obreht,0,,,,,0,woman,wikidata_id
+Q266959,Margaret Truman,Q266959,margaret truman,3,3,0,1980,1989,False,Margaret Truman | Margaret Truman.,0,,,,,0,woman,wikidata_id
+name:judith reeves stevens,Judith Reeves-Stevens,,judith reeves stevens,3,2,0,1990,1996,True,Judith Reeves-Stevens,0,,,,,0,woman,wikidata_name_search
+Q16211564,Marlon James,Q16211564,marlon james,3,1,0,2019,2019,False,Marlon James,0,,,,,0,man,wikidata_id
+name:lara prescott,Lara Prescott,,lara prescott,3,1,0,2019,2019,False,Lara Prescott,0,,,,,0,woman,wikidata_name_search
+Q313593,Michael Ondaatje,Q313593,michael ondaatje,3,1,0,2018,2018,False,Michael Ondaatje,0,,,,,0,man,wikidata_id
+Q317491,Greg Bear,Q317491,greg bear,3,2,0,2000,2013,False,Greg Bear,0,,,,,0,man,wikidata_id
+Q3177574,Jesmyn Ward,Q3177574,jesmyn ward,3,1,0,2018,2018,False,Jesmyn Ward,2,National Book Award,2011.0,female,Jesmyn Ward,1,woman,prize_dataset
+Q56073649,Linda Holmes,Q56073649,linda holmes,3,1,0,2019,2019,False,Linda Holmes,0,,,,,0,woman,wikidata_id
+Q47490001,Anne Hillerman,Q47490001,anne hillerman,3,3,0,2013,2019,False,Anne Hillerman,0,,,,,0,woman,wikidata_id
+Q1242948,Alice McDermott,Q1242948,alice mcdermott,3,2,0,1999,2013,False,Alice McDermott,1,National Book Award,1998.0,female,Alice McDermott,1,woman,prize_dataset
+Q5694142,Marie Benedict,Q5694142,marie benedict,3,1,0,2019,2019,False,Marie Benedict,0,,,,,0,woman,wikidata_id
+Q3732112,Ernest Cline,Q3732112,ernest cline,3,1,0,2015,2015,False,Ernest Cline,0,,,,,0,man,wikidata_id
+name:raymond chandler,Raymond Chandler,,raymond chandler,3,1,0,1989,1989,True,Raymond Chandler,0,,,,,0,man,wikidata_name_search
+Q1173398,Dave Wolverton,Q1173398,dave wolverton,3,2,0,1994,1999,True,Dave Wolverton,0,,,,,0,man,wikidata_id
+name:rumaan alam,Rumaan Alam,,rumaan alam,3,1,0,2020,2020,False,Rumaan Alam,0,,,,,0,man,wikidata_name_search
+name:therese anne fowler,Therese Anne Fowler,,therese anne fowler,3,2,0,2013,2020,False,Therese Anne Fowler,0,,,,,0,woman,wikidata_name_search
+Q355438,Patrick O'Brian,Q355438,patrick obrian,3,1,0,1998,1998,False,Patrick O'Brian,0,,,,,0,man,wikidata_id
+Q108941,Carrie Fisher,Q108941,carrie fisher,3,1,0,1990,1990,False,Carrie Fisher,0,,,,,0,woman,wikidata_id
+name:vincent lardo,Vincent Lardo,,vincent lardo,3,2,0,2000,2001,False,Vincent Lardo,0,,,,,0,man,wikidata_name_search
+Q6125032,Jake Tapper,Q6125032,jake tapper,3,1,0,2018,2018,False,Jake Tapper,0,,,,,0,man,wikidata_id
+Q356357,Mark Haddon,Q356357,mark haddon,3,1,0,2003,2003,False,Mark Haddon,0,,,,,0,man,wikidata_id
+Q1058570,Chad Harbach,Q1058570,chad harbach,3,1,0,2011,2011,False,Chad Harbach,0,,,,,0,man,wikidata_id
+Q105412896,Marisa de los Santos,Q105412896,marisa de los santos,3,1,0,2008,2008,False,Marisa de los Santos,0,,,,,0,woman,wikidata_id
+Q6105174,J. Courtney Sullivan,Q6105174,j courtney sullivan,3,2,0,2011,2020,False,J. Courtney Sullivan,0,,,,,0,woman,wikidata_id
+Q3168992,Sister Souljah,Q3168992,sister souljah,3,2,0,2008,2013,False,Sister Souljah,0,,,,,0,woman,wikidata_id
+name:phoef sutton,Phoef Sutton,,phoef sutton,3,2,0,2015,2016,True,Phoef Sutton,0,,,,,0,man,wikidata_name_search
+name:michael dorris,Michael Dorris,,michael dorris,3,1,0,1991,1991,True,Michael Dorris,0,,,,,0,man,wikidata_name_search
+Q673567,Dave Barry,Q673567,dave barry,3,2,0,1999,2002,False,Dave Barry,0,,,,,0,man,wikidata_id
+Q1532656,John Hart,Q1532656,john hart,3,3,0,2009,2018,False,John Hart,0,,,,,0,man,wikidata_id
+name:marguerite duras,Marguerite Duras,,marguerite duras,3,1,0,1985,1985,False,Marguerite Duras,0,,,,,0,woman,wikidata_name_search
+name:marisha pessi,Marisha Pessi,,marisha pessi,3,1,0,2006,2006,False,Marisha Pessi,0,,,,,0,woman,manual
+Q534738,William Kent Krueger,Q534738,william kent krueger,3,3,0,2017,2019,False,William Kent Krueger,0,,,,,0,man,wikidata_id
+name:michael brandman,Michael Brandman,,michael brandman,3,3,0,2011,2013,False,Michael Brandman,0,,,,,0,man,manual
+Q510320,Paul Theroux,Q510320,paul theroux,3,1,0,1982,1982,False,Paul Theroux,0,,,,,0,man,wikidata_id
+name:james kunetka,James W. Kunetka,,james kunetka,2,1,0,1984,1984,True,James W. Kunetka,0,,,,,0,man,wikidata_name_search
+name:anders roslund,Anders Roslund,,anders roslund,2,1,0,2011,2011,True,Anders Roslund,0,,,,,0,man,wikidata_name_search
+name:borge hellstrom,Borge Hellstrom,,borge hellstrom,2,1,0,2011,2011,True,Borge Hellstrom,0,,,,,0,man,wikidata_name_search
+name:jill dembowski,Jill Dembowski,,jill dembowski,2,1,0,2017,2017,True,Jill Dembowski,0,,,,,0,woman,manual
+Q20640708,Sarah J. Maas,Q20640708,sarah maas,2,1,1,2020,2020,False,Sarah J. Maas,0,,,,,0,woman,wikidata_id
+name:oliver north,Oliver North,,oliver north,2,1,0,2002,2002,True,Oliver North,0,,,,,0,man,manual
+Q5296490,Donna VanLiere,Q5296490,donna vanliere,2,1,0,2002,2002,False,Donna VanLiere,0,,,,,0,woman,wikidata_id
+Q513262,Judith Guest,Q513262,judith guest,2,1,0,1982,1982,False,Judith Guest,0,,,,,0,woman,wikidata_id
+name:greg dinallo,Greg Dinallo,,greg dinallo,2,1,0,2003,2003,True,Greg Dinallo,0,,,,,0,man,manual
+Q16202760,Mary Beth Keane,Q16202760,mary beth keane,2,1,0,2019,2019,False,Mary Beth Keane,0,,,,,0,woman,wikidata_id
+name:whitley strieber,Whitley Strieber,,whitley strieber,2,1,0,1984,1984,True,Whitley Strieber,0,,,,,0,man,wikidata_name_search
+name:joe musser,Joe Musser,,joe musser,2,1,0,2002,2002,True,Joe Musser,0,,,,,0,man,manual
+Q99395425,Riley Sager,Q99395425,riley sager,2,2,0,2019,2020,False,Riley Sager,0,,,,,0,man,wikidata_id
+Q5129181,Claudia Gray,Q5129181,claudia gray,2,2,0,2016,2019,False,Claudia Gray,0,,,,,0,woman,wikidata_id
+name:joseph fink,Joseph Fink,,joseph fink,2,2,0,2015,2017,True,Joseph Fink,0,,,,,0,man,wikidata_name_search
+Q983249,Michel Faber,Q983249,michel faber,2,1,0,2002,2002,False,Michel Faber,0,,,,,0,man,wikidata_id
+name:william shatner,William Shatner,,william shatner,2,1,0,1996,1996,True,William Shatner,0,,,,,0,man,manual
+Q204168,Lorrie Moore,Q204168,lorrie moore,2,1,0,2009,2009,False,Lorrie Moore,0,,,,,0,woman,wikidata_id
+name:brian sitts,Brian Sitts,,brian sitts,2,2,0,2017,2017,True,Brian Sitts,0,,,,,0,man,manual
+Q152843,Joan Collins,Q152843,joan collins,2,1,0,1988,1988,False,Joan Collins,0,,,,,0,woman,wikidata_id
+name:mary carey,Mary Carey,,mary carey,2,1,0,1984,1984,False,Mary Carey,0,,,,,0,woman,manual
+name:frank costantini,Frank Costantini,,frank costantini,2,2,0,2017,2017,True,Frank Constantini | Frank Costantini,0,,,,,0,man,manual
+Q1191315,Michael Reaves,Q1191315,michael reaves,2,1,0,2001,2001,False,Michael Reaves,0,,,,,0,man,wikidata_id
+Q118383953,Tara Conklin,Q118383953,tara conklin,2,1,0,2019,2019,False,Tara Conklin,0,,,,,0,woman,wikidata_id
+Q1612773,Christopher Reich,Q1612773,christopher reich,2,2,0,1998,2008,False,Christopher Reich,0,,,,,0,man,wikidata_id
+name:donald mccaig,Donald McCaig,,donald mccaig,2,1,0,2007,2007,False,Donald McCaig,0,,,,,0,man,wikidata_name_search
+Q18026907,Phil Klay,Q18026907,phil klay,2,1,0,2015,2015,False,Phil Klay,1,National Book Award,2014.0,male,Phil Klay,1,man,prize_dataset
+name:jd barker,J.D. Barker,,jd barker,2,1,0,2020,2020,True,J.D. Barker,0,,,,,0,man,manual
+name:jeffrey cranor,Jeffrey Cranor,,jeffrey cranor,2,2,0,2015,2017,True,Jeffrey Cranor,0,,,,,0,man,wikidata_name_search
+Q4749108,Amy Bloom,Q4749108,amy bloom,2,1,0,2007,2007,False,Amy Bloom,0,,,,,0,woman,wikidata_id
+name:jennifer crusie,Jennifer Crusie,,jennifer crusie,2,1,0,2004,2004,False,Jennifer Crusie,0,,,,,0,woman,wikidata_name_search
+Q5045438,Carolyn Parkhurst,Q5045438,carolyn parkhurst,2,1,0,2003,2003,False,Carolyn Parkhurst,0,,,,,0,woman,wikidata_id
+name:rita mae brown,Rita Mae Brown,,rita mae brown,2,2,0,2002,2006,True,Rita Mae Brown,0,,,,,0,woman,wikidata_name_search
+Q167289,Michael Jan Friedman,Q167289,michael jan friedman,2,2,0,1991,1994,False,Michael Jan Friedman,0,,,,,0,man,wikidata_id
+name:russell blake,Russell Blake,,russell blake,2,1,0,2014,2014,True,Russell Blake,0,,,,,0,man,wikidata_name_search
+name:shan serafin,Shan Serafin,,shan serafin,2,1,0,2020,2020,True,Shan Serafin,0,,,,,0,man,manual
+Q1942017,Ted Dekker,Q1942017,ted dekker,2,2,0,2009,2011,False,Ted Dekker,0,,,,,0,man,wikidata_id
+Q440569,A.C. Crispin,Q440569,ac crispin,2,1,0,1994,1994,False,A.C. Crispin,0,,,,,0,woman,wikidata_id
+Q95389379,Kate Elizabeth Russell,Q95389379,kate elizabeth russell,2,1,0,2020,2020,False,Kate Elizabeth Russell,0,,,,,0,woman,wikidata_id
+Q27757818,Yaa Gyasi,Q27757818,yaa gyasi,2,1,0,2020,2020,False,Yaa Gyasi,0,,,,,0,woman,wikidata_id
+Q2468256,Lisa Kleypas,Q2468256,lisa kleypas,2,2,0,2008,2009,False,Lisa Kleypas,0,,,,,0,woman,wikidata_id
+Q3296143,Mary Balogh,Q3296143,mary balogh,2,2,0,2009,2010,False,Mary Balogh,0,,,,,0,woman,wikidata_id
+Q6228586,John Darnielle,Q6228586,john darnielle,2,2,0,2014,2017,False,John Darnielle,0,,,,,0,man,wikidata_id
+Q39987,Ann Brashares,Q39987,ann brashares,2,1,0,2011,2011,False,Ann Brashares,0,,,,,0,woman,wikidata_id
+Q778585,Mark Frost,Q778585,mark frost,2,2,0,2016,2017,False,Mark Frost,0,,,,,0,man,wikidata_id
+Q6370083,Karen Thompson Walker,Q6370083,karen thompson walker,2,1,0,2012,2012,False,Karen Thompson Walker,0,,,,,0,woman,wikidata_id
+Q6375855,Kate White,Q6375855,kate white,2,1,0,2002,2002,False,Kate White,0,,,,,0,woman,wikidata_id
+Q7408727,Samantha Shannon,Q7408727,samantha shannon,2,1,0,2013,2013,False,Samantha Shannon,0,,,,,0,woman,wikidata_id
+Q43325488,Liz Moore,Q43325488,liz moore,2,1,0,2020,2020,False,Liz Moore,0,,,,,0,woman,wikidata_id
+Q28170,Max Brooks,Q28170,max brooks,2,2,0,2006,2020,False,Max Brooks,0,,,,,0,man,wikidata_id
+Q237555,Sarah Waters,Q237555,sarah waters,2,1,0,2014,2014,False,Sarah Waters,0,,,,,0,woman,wikidata_id
+Q42307278,Shari Lapena,Q42307278,shari lapena,2,2,0,2017,2018,False,Shari Lapena,0,,,,,0,woman,wikidata_id
+Q6778812,Mary Alice Monroe,Q6778812,mary alice monroe,2,2,0,2018,2019,False,Mary Alice Monroe,0,,,,,0,woman,wikidata_id
+Q552911,Sean Williams,Q552911,sean williams,2,1,1,2008,2008,False,Sean Williams,0,,,,,0,man,wikidata_id
+Q55646450,Matthew Thomas,Q55646450,matthew thomas,2,1,0,2014,2014,False,Matthew Thomas,0,,,,,0,man,wikidata_id
+Q289812,Marisha Pessl,Q289812,marisha pessl,2,1,0,2013,2013,False,Marisha Pessl,0,,,,,0,woman,wikidata_id
+Q714485,Walter Jon Williams,Q714485,walter jon williams,2,1,0,2002,2002,False,Walter Jon Williams,0,,,,,0,man,wikidata_id
+Q713778,Jasper Fforde,Q713778,jasper fforde,2,2,0,2007,2019,False,Jasper Fforde,0,,,,,0,man,wikidata_id
+Q5538431,George Dawes Green,Q5538431,george dawes green,2,1,0,1995,1995,False,George Dawes Green,0,,,,,0,man,wikidata_id
+Q301372,Gary Jennings,Q301372,gary jennings,2,1,0,1984,1984,False,Gary Jennings,0,,,,,0,man,wikidata_id
+Q337384,Peter Hoeg,Q337384,peter hoeg,2,1,0,1994,1994,False,Peter Hoeg,0,,,,,0,man,wikidata_id
+Q76498,Michael Ende,Q76498,michael ende,2,1,0,1984,1984,False,Michael Ende,0,,,,,0,man,wikidata_id
+Q368127,Elena Ferrante,Q368127,elena ferrante,2,1,0,2020,2020,False,Elena Ferrante,0,,,,,0,woman,wikidata_id
+Q359548,Jonathan Safran Foer,Q359548,jonathan safran foer,2,1,0,2016,2016,False,Jonathan Safran Foer,0,,,,,0,man,wikidata_id
+Q909874,Brent Weeks,Q909874,brent weeks,2,2,0,2014,2016,False,Brent Weeks,0,,,,,0,man,wikidata_id
+Q2349371,Marek Halter,Q2349371,marek halter,2,1,0,1986,1986,False,Marek Halter,0,,,,,0,man,wikidata_id
+Q3499028,Alex North,Q3499028,alex north,1,1,0,2019,2019,False,Alex North,0,,,,,0,man,wikidata_id
+Q4766241,Ann B. Ross,Q4766241,ann ross,1,1,0,2014,2014,False,Ann B. Ross,0,,,,,0,woman,wikidata_id
+Q556815,Philip Kerr,Q556815,philip kerr,1,1,0,2019,2019,False,Philip Kerr,0,,,,,0,man,wikidata_id
+Q423597,Armistead Maupin,Q423597,armistead maupin,1,1,0,2014,2014,False,Armistead Maupin,0,,,,,0,man,wikidata_id
+Q13914,Yann Martel,Q13914,yann martel,1,1,0,2003,2003,False,Yann Martel,0,,,,,0,man,wikidata_id
+Q4726063,Alice Randall,Q4726063,alice randall,1,1,0,2001,2001,False,Alice Randall,0,,,,,0,woman,wikidata_id
+name:toni kelner,Toni L. P. Kelner,,toni kelner,1,1,0,2010,2010,True,Toni L. P. Kelner,0,,,,,0,woman,wikidata_name_search
+name:tracy hickman,Tracy Hickman,,tracy hickman,1,1,0,2002,2002,True,Tracy Hickman,0,,,,,0,man,wikidata_name_search
+Q6695027,Luanne Rice,Q6695027,luanne rice,1,1,0,2006,2006,False,Luanne Rice,0,,,,,0,woman,wikidata_id
+Q1351191,Richard Flanagan,Q1351191,richard flanagan,1,1,0,2014,2014,False,Richard Flanagan,0,,,,,0,man,wikidata_id
+Q1349297,James Frey,Q1349297,james frey,1,1,0,2008,2008,False,James Frey,0,,,,,0,man,wikidata_id
+name:tod goldberg,Tod Goldberg,,tod goldberg,1,1,0,2016,2016,True,Tod Goldberg,0,,,,,0,man,wikidata_name_search
+Q310257,Michael Cunningham,Q310257,michael cunningham,1,1,0,1999,1999,False,Michael Cunningham,2,PEN/Faulkner; Pulitzer,1999.0,male,Michael Cunningham,1,man,prize_dataset
+name:lolly winston,Lolly Winston,,lolly winston,1,1,0,2006,2006,False,Lolly Winston,0,,,,,0,woman,wikidata_name_search
+name:margaret weis,Margaret Weis,,margaret weis,1,1,0,2002,2002,True,Margaret Weis,0,,,,,0,woman,wikidata_name_search
+Q66741972,Heather Morris,Q66741972,heather morris,1,1,0,2019,2019,False,Heather Morris,0,,,,,0,woman,wikidata_id
+Q6142591,James S.A. Corey,Q6142591,james corey,1,1,0,2019,2019,False,James S.A. Corey,0,,,,,0,man,manual
+Q105994,Patrick Suskind,Q105994,patrick suskind,1,1,0,1986,1986,False,Patrick Suskind,0,,,,,0,man,wikidata_id
+Q6120237,Jacqueline Woodson,Q6120237,jacqueline woodson,1,1,0,2019,2019,False,Jacqueline Woodson,0,,,,,0,woman,wikidata_id
+name:lily king,Lily King,,lily king,1,1,0,2020,2020,False,Lily King,0,,,,,0,woman,wikidata_name_search
+Q369632,Ed McBain,Q369632,ed mcbain,1,1,0,1992,1992,False,Ed McBain,0,,,,,0,man,wikidata_id
+name:leigh eddings,Leigh Eddings,,leigh eddings,1,1,0,1995,1995,True,Leigh Eddings,0,,,,,0,woman,wikidata_name_search
+Q1544996,Greg Weisman,Q1544996,greg weisman,1,1,0,2019,2019,False,Greg Weisman,0,,,,,0,man,wikidata_id
+Q6811252,Melanie Benjamin,Q6811252,melanie benjamin,1,1,0,2016,2016,False,Melanie Benjamin,0,,,,,0,woman,wikidata_id
+name:lara adrian,Lara Adrian,,lara adrian,1,1,0,2012,2012,False,Lara Adrian,0,,,,,0,woman,wikidata_name_search
+name:william forstchen,William R. Forstchen,,william forstchen,1,1,0,2007,2007,True,William R. Forstchen,0,,,,,0,man,wikidata_name_search
+Q472457,Tom Rachman,Q472457,tom rachman,1,1,0,2010,2010,False,Tom Rachman,0,,,,,0,man,wikidata_id
+Q15522372,Jenny Offill,Q15522372,jenny offill,1,1,0,2020,2020,False,Jenny Offill,0,,,,,0,woman,wikidata_id
+Q1334536,Tom Rob Smith,Q1334536,tom rob smith,1,1,0,2008,2008,False,Tom Rob Smith,0,,,,,0,man,wikidata_id
+Q65969383,Tamsyn Muir,Q65969383,tamsyn muir,1,1,0,2020,2020,False,Tamsyn Muir,0,,,,,0,woman,wikidata_id
+Q112507011,John Kenney,Q112507011,john kenney,1,1,0,2019,2019,False,John Kenney,0,,,,,0,man,wikidata_id
+Q1065901,Charles Johnson,Q1065901,charles johnson,1,1,0,1991,1991,False,Charles Johnson,1,National Book Award,1990.0,male,Charles Johnson,1,man,prize_dataset
+Q37150,Lana Del Rey,Q37150,lana del rey,1,1,0,2020,2020,False,Lana Del Rey,0,,,,,0,woman,wikidata_id
+name:roy johansen,Roy Johansen,,roy johansen,1,1,0,2012,2012,True,Roy Johansen,0,,,,,0,man,wikidata_name_search
+name:rosie walsh,Rosie Walsh,,rosie walsh,1,1,0,2018,2018,False,Rosie Walsh,0,,,,,0,woman,wikidata_name_search
+Q112555342,Julie Clark,Q112555342,julie clark,1,1,0,2020,2020,False,Julie Clark,0,,,,,0,woman,wikidata_id
+Q340016,Denis Johnson,Q340016,denis johnson,1,1,0,2007,2007,False,Denis Johnson,1,National Book Award,2007.0,male,Denis Johnson,1,man,prize_dataset
+Q112081755,Karen Cleveland,Q112081755,karen cleveland,1,1,0,2018,2018,False,Karen Cleveland,0,,,,,0,woman,wikidata_id
+name:richard preston,Richard Preston,,richard preston,1,1,0,2011,2011,True,Richard Preston,0,,,,,0,man,wikidata_name_search
+Q353893,Lawrence Wright,Q353893,lawrence wright,1,1,0,2020,2020,False,Lawrence Wright,0,,,,,0,man,wikidata_id
+Q11326950,Harold Coyle,Q11326950,harold coyle,1,1,0,1990,1990,False,Harold Coyle,0,,,,,0,man,wikidata_id
+name:spencer quinn,Spencer Quinn,,spencer quinn,1,1,0,2009,2009,False,Spencer Quinn,0,,,,,0,man,wikidata_name_search
+name:richard chizmar,Richard Chizmar,,richard chizmar,1,1,0,2017,2017,True,Richard Chizmar,0,,,,,0,man,manual
+Q3292072,Stephen White,Q3292072,stephen white,1,1,0,2003,2003,False,Stephen White,0,,,,,0,man,wikidata_id
+name:rebecca cantrell,Rebecca Cantrell,,rebecca cantrell,1,1,0,2013,2013,True,Rebecca Cantrell,0,,,,,0,woman,wikidata_name_search
+name:stephen chbosky,Stephen Chbosky,,stephen chbosky,1,1,0,2019,2019,False,Stephen Chbosky,0,,,,,0,man,wikidata_name_search
+Q50377334,Gabriel Tallent,Q50377334,gabriel tallent,1,1,0,2017,2017,False,Gabriel Tallent,0,,,,,0,man,wikidata_id
+Q57915865,Lindsay Ellis,Q57915865,lindsay ellis,1,1,0,2020,2020,False,Lindsay Ellis,0,,,,,0,woman,wikidata_id
+name:peter evanovich,Peter Evanovich,,peter evanovich,1,1,0,2019,2019,True,Peter Evanovich,0,,,,,0,man,manual
+Q6370122,Karen White,Q6370122,karen white,1,1,0,2017,2017,False,Karen White,0,,,,,0,woman,wikidata_id
+name:julia london,Julia London,,julia london,1,1,0,2007,2007,True,Julia London,0,,,,,0,woman,wikidata_name_search
+Q318431,Ian Rankin,Q318431,ian rankin,1,1,0,2013,2013,False,Ian Rankin,0,,,,,0,man,wikidata_id
+Q6145336,James Wesley Rawles,Q6145336,james wesley rawles,1,1,0,2011,2011,False,James Wesley Rawles,0,,,,,0,man,wikidata_id
+Q50825770,Jason Fry,Q50825770,jason fry,1,1,0,2018,2018,False,Jason Fry,0,,,,,0,man,wikidata_id
+Q1258747,Drew Karpyshyn,Q1258747,drew karpyshyn,1,1,0,2011,2011,False,Drew Karpyshyn,0,,,,,0,man,wikidata_id
+Q6391763,Kent Haruf,Q6391763,kent haruf,1,1,0,2015,2015,False,Kent Haruf,0,,,,,0,man,wikidata_id
+Q1292044,Michael Savage,Q1292044,michael savage,1,1,0,2011,2011,False,Michael Savage,0,,,,,0,man,wikidata_id
+name:newt gingrich,Newt Gingrich,,newt gingrich,1,1,0,2007,2007,True,Newt Gingrich,0,,,,,0,man,manual
+Q5090050,Chelsea Cain,Q5090050,chelsea cain,1,1,0,2007,2007,False,Chelsea Cain,0,,,,,0,woman,wikidata_id
+Q313246,David Foster Wallace,Q313246,david foster wallace,1,1,0,2011,2011,False,David Foster Wallace,0,,,,,0,man,wikidata_id
+Q13102113,Chris Pavone,Q13102113,chris pavone,1,1,0,2012,2012,False,Chris Pavone,0,,,,,0,man,wikidata_id
+Q15703238,Rainbow Rowell,Q15703238,rainbow rowell,1,1,0,2014,2014,False,Rainbow Rowell,0,,,,,0,woman,wikidata_id
+Q7087130,Olive Ann Burns,Q7087130,olive ann burns,1,1,0,1992,1992,False,Olive Ann Burns,0,,,,,0,woman,wikidata_id
+Q55389841,B. A. Paris,Q55389841,ba paris,1,1,0,2017,2017,False,B. A. Paris,0,,,,,0,woman,wikidata_id
+Q892108,Peter Matthiessen,Q892108,peter matthiessen,1,1,0,2014,2014,False,Peter Matthiessen,1,National Book Award,2008.0,male,Peter Matthiessen,1,man,prize_dataset
+Q443055,Sebastian Faulks,Q443055,sebastian faulks,1,1,0,2008,2008,False,Sebastian Faulks,0,,,,,0,man,wikidata_id
+Q366575,Robert M. Pirsig,Q366575,robert pirsig,1,1,0,1992,1992,False,Robert M. Pirsig,0,,,,,0,man,wikidata_id
+Q20630583,Blake Crouch,Q20630583,blake crouch,1,1,0,2019,2019,False,Blake Crouch,0,,,,,0,man,wikidata_id
+Q237687,Anita Brookner,Q237687,anita brookner,1,1,0,1985,1985,False,Anita Brookner,0,,,,,0,woman,wikidata_id
+Q242162,Vonda N. McIntyre,Q242162,vonda mcintyre,1,1,0,1994,1994,False,Vonda N. McIntyre,0,,,,,0,woman,wikidata_id
+Q441935,Carolyn Hennesy,Q441935,carolyn hennesy,1,1,0,2011,2011,False,Carolyn Hennesy,0,,,,,0,woman,wikidata_id
+Q242643,Naomi Novik,Q242643,naomi novik,1,1,0,2018,2018,False,Naomi Novik,0,,,,,0,woman,wikidata_id
+Q52696436,Katherine Arden,Q52696436,katherine arden,1,1,0,2019,2019,False,Katherine Arden,0,,,,,0,woman,wikidata_id
+Q2427544,N.K. Jemisin,Q2427544,nk jemisin,1,1,0,2020,2020,False,N.K. Jemisin,0,,,,,0,woman,wikidata_id
+Q7945367,W. Bruce Cameron,Q7945367,w bruce cameron,1,1,0,2017,2017,False,W. Bruce Cameron,0,,,,,0,man,wikidata_id
+Q547926,Cathleen Schine,Q547926,cathleen schine,1,1,0,2010,2010,False,Cathleen Schine,0,,,,,0,woman,wikidata_id
+Q18687886,Anthony Hyde,Q18687886,anthony hyde,1,1,0,1985,1985,False,Anthony Hyde,0,,,,,0,man,wikidata_id
+Q18534249,Halsey,Q18534249,halsey,1,1,0,2020,2020,False,Halsey,0,,,,,0,woman,wikidata_id
+Q7802897,Tilly Bagshawe,Q7802897,tilly bagshawe,1,1,0,2005,2005,False,Tilly Bagshawe,0,,,,,0,woman,wikidata_id
+Q256671,Miranda July,Q256671,miranda july,1,1,0,2015,2015,False,Miranda July,0,,,,,0,woman,wikidata_id
+Q529566,Nalini Singh,Q529566,nalini singh,1,1,0,2011,2011,False,Nalini Singh,0,,,,,0,woman,wikidata_id
+Q2125259,Joseph Finder,Q2125259,joseph finder,1,1,0,2007,2007,False,Joseph Finder,0,,,,,0,man,wikidata_id
+Q15991434,Allison Pataki,Q15991434,allison pataki,1,1,0,2015,2015,False,Allison Pataki,0,,,,,0,woman,wikidata_id
+Q446483,Laura Lippman,Q446483,laura lippman,1,1,0,2007,2007,False,Laura Lippman,0,,,,,0,woman,wikidata_id
+Q97704232,Abi Daré,Q97704232,abi dare,1,1,0,2020,2020,False,Abi Daré,0,,,,,0,woman,wikidata_id
+Q21980382,Garth Risk Hallberg,Q21980382,garth risk hallberg,1,1,0,2015,2015,False,Garth Risk Hallberg,0,,,,,0,man,wikidata_id
+Q98101102,Stephanie Danler,Q98101102,stephanie danler,1,1,0,2016,2016,False,Stephanie Danler,0,,,,,0,woman,wikidata_id
+Q219483,Judith Viorst,Q219483,judith viorst,1,1,0,1989,1989,False,Judith Viorst,0,,,,,0,woman,wikidata_id
+Q943273,Mark Winegardner,Q943273,mark winegardner,1,1,0,2004,2004,False,Mark Winegardner,0,,,,,0,man,wikidata_id
+Q229840,E. Annie Proulx,Q229840,e annie proulx,1,1,0,1996,1996,False,E. Annie Proulx,3,National Book Award; PEN/Faulkner; Pulitzer,1993.0,female,Annie Proulx,1,woman,prize_dataset
+Q93620,Christopher Paolini,Q93620,christopher paolini,1,1,0,2020,2020,False,Christopher Paolini,0,,,,,0,man,wikidata_id
+Q983568,Iain Pears,Q983568,iain pears,1,1,0,1998,1998,False,Iain Pears,0,,,,,0,man,wikidata_id
+Q984352,S. J. Watson,Q984352,sj watson,1,1,0,2011,2011,False,S. J. Watson,0,,,,,0,man,wikidata_id
+Q44727192,Beatriz Williams,Q44727192,beatriz williams,1,1,0,2018,2018,False,Beatriz Williams,0,,,,,0,woman,wikidata_id
+name:aimee molloy,Aimee Molloy,,aimee molloy,1,1,0,2018,2018,False,Aimee Molloy,0,,,,,0,woman,manual
+name:alex demille,Alex DeMille,,alex demille,1,1,0,2019,2019,True,Alex DeMille,0,,,,,0,man,manual
+name:alina adams,Alina Adams,,alina adams,1,1,0,2007,2007,True,Alina Adams,0,,,,,0,woman,manual
+Q4878309,Bebe Moore Campbell,Q4878309,bebe moore campbell,1,1,0,1998,1998,False,Bebe Moore Campbell,0,,,,,0,woman,wikidata_id
+Q456473,Kresley Cole,Q456473,kresley cole,1,1,0,2012,2012,False,Kresley Cole,0,,,,,0,woman,wikidata_id
+Q18209683,Leigh Bardugo,Q18209683,leigh bardugo,1,1,0,2019,2019,False,Leigh Bardugo,0,,,,,0,woman,wikidata_id
+Q262116,Kate Mosse,Q262116,kate mosse,1,1,0,2006,2006,False,Kate Mosse,0,,,,,0,woman,wikidata_id
+Q2646833,Alice Adams,Q2646833,alice adams,1,1,0,1984,1984,False,Alice Adams,0,,,,,0,woman,wikidata_id
+name:dorien kelly,Dorien Kelly,,dorien kelly,1,1,0,2012,2012,True,Dorien Kelly,0,,,,,0,woman,manual
+Q47241142,Taffy Brodesser-Akner,Q47241142,taffy brodesser akner,1,1,0,2019,2019,False,Taffy Brodesser-Akner,0,,,,,0,woman,wikidata_id
+Q2880806,Phillip Margolin,Q2880806,phillip margolin,1,1,0,2003,2003,False,Phillip Margolin,0,,,,,0,man,wikidata_id
+name:jamie lee curtis,Jamie Lee Curtis,,jamie lee curtis,1,1,0,1998,1998,False,Jamie Lee Curtis,0,,,,,0,woman,wikidata_name_search
+name:jan brett,Jan Brett,,jan brett,1,1,0,1990,1990,False,Jan Brett,0,,,,,0,woman,wikidata_name_search
+Q16216524,Ian Doescher,Q16216524,ian doescher,1,1,0,2013,2013,False,Ian Doescher,0,,,,,0,man,wikidata_id
+Q2892695,James McBride,Q2892695,james mcbride,1,1,0,2020,2020,False,James McBride,1,National Book Award,2013.0,male,James McBride,1,man,prize_dataset
+name:jeff lindsay,Jeff Lindsay,,jeff lindsay,1,1,0,2009,2009,False,Jeff Lindsay,0,,,,,0,man,wikidata_name_search
+Q721268,Roger Stern,Q721268,roger stern,1,1,0,1993,1993,False,Roger Stern,0,,,,,0,man,wikidata_id
+name:jesse kellerman,Jesse Kellerman,,jesse kellerman,1,1,0,2017,2017,True,Jesse Kellerman,0,,,,,0,man,wikidata_name_search
+Q295431,Julian Barnes,Q295431,julian barnes,1,1,0,2011,2011,False,Julian Barnes,0,,,,,0,man,wikidata_id
+Q966228,Colum McCann,Q966228,colum mccann,1,1,0,2020,2020,False,Colum McCann,1,National Book Award,2009.0,male,Colum McCann,1,man,prize_dataset
+name:joan hess,Joan Hess,,joan hess,1,1,0,2017,2017,True,Joan Hess,0,,,,,0,woman,wikidata_name_search
+Q16150531,Andy Andrews,Q16150531,andy andrews,1,1,0,2003,2003,False,Andy Andrews,0,,,,,0,man,wikidata_id
+Q298417,Karen Traviss,Q298417,karen traviss,1,1,0,2007,2007,False,Karen Traviss,0,,,,,0,woman,wikidata_id
+Q298761,Clive Barker,Q298761,clive barker,1,1,0,2015,2015,False,Clive Barker,0,,,,,0,man,wikidata_id
+Q7279300,Rachel Kushner,Q7279300,rachel kushner,1,1,0,2018,2018,False,Rachel Kushner,0,,,,,0,woman,wikidata_id
+name:jack henderson,Jack Henderson,,jack henderson,1,1,0,2013,2013,True,Jack Henderson,0,,,,,0,man,wikidata_name_search
+Q4685212,Adrian McKinty,Q4685212,adrian mckinty,1,1,0,2019,2019,False,Adrian McKinty,0,,,,,0,man,wikidata_id
+name:fiona barton,Fiona Barton,,fiona barton,1,1,0,2016,2016,False,Fiona Barton,0,,,,,0,woman,manual
+Q180223,Matthew Pearl,Q180223,matthew pearl,1,1,0,2003,2003,False,Matthew Pearl,0,,,,,0,man,wikidata_id
+Q27063193,Delilah S. Dawson,Q27063193,delilah dawson,1,1,0,2017,2017,False,Delilah S. Dawson,0,,,,,0,woman,wikidata_id
+Q17986282,Rae Carson,Q17986282,rae carson,1,1,0,2020,2020,False,Rae Carson,0,,,,,0,woman,wikidata_id
+Q1779816,Ernest K. Gann,Q1779816,ernest gann,1,1,0,1981,1981,False,Ernest K. Gann,0,,,,,0,man,wikidata_id
+name:etaf rum,Etaf Rum,,etaf rum,1,1,0,2019,2019,False,Etaf Rum,0,,,,,0,woman,wikidata_name_search
+Q176558,Annie Dillard,Q176558,annie dillard,1,1,0,1992,1992,False,Annie Dillard,0,,,,,0,woman,wikidata_id
+Q7608321,Stephanie Laurens,Q7608321,stephanie laurens,1,1,0,2003,2003,False,Stephanie Laurens,0,,,,,0,woman,wikidata_id
+Q28113644,Nathan Hill,Q28113644,nathan hill,1,1,0,2016,2016,False,Nathan Hill,0,,,,,0,man,wikidata_id
+Q17411248,Edan Lepucki,Q17411248,edan lepucki,1,1,0,2014,2014,False,Edan Lepucki,0,,,,,0,woman,wikidata_id
+name:gardner dozois,Gardner Dozois,,gardner dozois,1,1,0,2014,2014,True,Gardner Dozois,0,,,,,0,man,manual
+name:general sir john hackett,General Sir John Hackett,,general sir john hackett,1,1,0,1980,1980,True,General Sir John Hackett,0,,,,,0,man,manual
+Q4354877,Lisa Jewell,Q4354877,lisa jewell,1,1,0,2019,2019,False,Lisa Jewell,0,,,,,0,woman,wikidata_id
+Q272861,Deborah Crombie,Q272861,deborah crombie,1,1,0,2013,2013,False,Deborah Crombie,0,,,,,0,woman,wikidata_id
+Q279305,Anthony Horowitz,Q279305,anthony horowitz,1,1,0,2020,2020,False,Anthony Horowitz,0,,,,,0,man,wikidata_id
+Q2087069,Philipp Meyer,Q2087069,philipp meyer,1,1,0,2013,2013,False,Philipp Meyer,0,,,,,0,man,wikidata_id

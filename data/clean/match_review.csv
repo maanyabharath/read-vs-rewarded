@@ -1,0 +1,44 @@
+person_id,author_name,prizes_won,first_prize_year,weeks_top10,bestseller_titles,winning_books,verified
+Q966228,Colum McCann,National Book Award,2009.0,1,APEIROGON,Let The Great World Spin,Y
+Q310257,Michael Cunningham,PEN/Faulkner; Pulitzer,1999.0,1,THE HOURS,The Hours | The Hours,Y
+Q1065901,Charles Johnson,National Book Award,1990.0,1,MIDDLE PASSAGE,Middle Passage,Y
+Q2892695,James McBride,National Book Award,2013.0,1,DEACON KING KONG,The Good Lord Bird,Y
+Q892108,Peter Matthiessen,National Book Award,2008.0,1,IN PARADISE,Shadow Country,Y
+Q229840,E. Annie Proulx,National Book Award; PEN/Faulkner; Pulitzer,1993.0,1,ACCORDION CRIMES,The Shipping News | The Shipping News | Postcards,Y
+Q340016,Denis Johnson,National Book Award,2007.0,1,TREE OF SMOKE,Tree Of Smoke,Y
+Q18026907,Phil Klay,National Book Award,2014.0,2,REDEPLOYMENT,Redeployment,Y
+Q1242948,Alice McDermott,National Book Award,1998.0,3,CHARMING BILLY | SOMEONE,Charming Billy,Y
+Q3177574,Jesmyn Ward,National Book Award,2011.0,3,"SING, UNBURIED, SING","Sing, Unburied, Sing | Salvage The Bones",Y
+Q264283,Jennifer Egan,Pulitzer,2011.0,4,MANHATTAN BEACH,A Visit From The Goon Squad,Y
+Q357108,Jeffrey Eugenides,Pulitzer,2003.0,4,THE MARRIAGE PLOT,Middlesex,Y
+Q547794,Richard Ford,PEN/Faulkner; Pulitzer,1996.0,4,CANADA,Independence Day | Independence Day,Y
+Q4383379,Karen Joy Fowler,PEN/Faulkner,2014.0,5,THE JANE AUSTEN BOOK CLUB,We Are All Completely Beside Ourselves,Y
+Q253926,Marilynne Robinson,Pulitzer,2005.0,5,JACK | LILA,Gilead,Y
+Q402664,Junot Díaz,Pulitzer,2008.0,5,THIS IS HOW YOU LOSE HER,The Brief Wondrous Life Of Oscar Wao,Y
+Q1174627,David Guterson,PEN/Faulkner,1995.0,6,EAST OF THE MOUNTAINS,Snow Falling On Cedars,Y
+Q152824,Susan Sontag,National Book Award,2000.0,7,THE VOLCANO LOVER,In America,Y
+Q310048,Don DeLillo,National Book Award; PEN/Faulkner,1985.0,8,LIBRA | UNDERWORLD,White Noise | Mao Ii,Y
+Q313466,Michael Chabon,Pulitzer,2001.0,8,TELEGRAPH AVENUE | THE YIDDISH POLICEMEN’S UNION,The Amazing Adventures Of Kavalier & Clay,Y
+Q442679,Louise Erdrich,National Book Award,2012.0,10,LAROSE | THE BEET QUEEN | THE CROWN OF COLUMBUS | THE NIGHT WATCHMAN,The Round House,Y
+Q441067,Jane Smiley,Pulitzer,1992.0,10,A THOUSAND ACRES | EARLY WARNING | MOO | SOME LUCK,A Thousand Acres,Y
+Q260011,Geraldine Brooks,Pulitzer,2006.0,10,CALEB'S CROSSING | PEOPLE OF THE BOOK,March,Y
+Q187019,Philip Roth,National Book Award; PEN/Faulkner; Pulitzer,1994.0,13,EVERYMAN | INDIGNATION | THE PLOT AGAINST AMERICA,The Human Stain | Sabbath's Theater | Operation Shylock | Everyman | American Pastoral,Y
+Q465208,Jhumpa Lahiri,Pulitzer,2000.0,13,THE LOWLAND | THE NAMESAKE | UNACCUSTOMED EARTH,Interpreter Of Maladies,Y
+Q558430,Richard Russo,Pulitzer,2002.0,15,BRIDGE OF SIGHS | CHANCES ARE ... | EVERYBODY'S FOOL | EVERYBODy’S FOOL | THAT OLD CAPE MAGIC,Empire Falls,Y
+Q245257,William Styron,National Book Award,1980.0,16,SOPHIE'S CHOICE,Sophie's Choice,Y
+Q262712,Elizabeth Strout,Pulitzer,2009.0,19,"AMY AND ISABELLE | ANYTHING IS POSSIBLE | MY NAME IS LUCY BARTON | OLIVE, AGAIN | THE BURGESS BOYS",Olive Kitteridge,Y
+Q272610,Cormac McCarthy,National Book Award; Pulitzer,1992.0,25,ALL THE PRETTY HORSES | CITIES OF THE PLAIN | NO COUNTRY FOR OLD MEN | THE CROSSING | THE ROAD,The Road | All The Pretty Horses,Y
+Q180962,Norman Mailer,Pulitzer,1980.0,28,ANCIENT EVENINGS | THE CASTLE IN THE FOREST | THE EXECUTIONER'S SONG | THE GOSPEL ACCORDING TO THE SON | TOUGH GUYS DON'T DANCE,The Executioner's Song,Y
+Q215868,Alice Walker,National Book Award; Pulitzer,1983.0,29,BY THE LIGHT OF MY FATHER'S SMILE | POSSESSING THE SECRET OF JOY | THE COLOR PURPLE | THE TEMPLE OF MY FAMILIAR,The Color Purple | The Color Purple,Y
+Q509662,Colson Whitehead,National Book Award; Pulitzer,2016.0,32,THE NICKEL BOYS | THE UNDERGROUND RAILROAD,The Underground Railroad | The Underground Railroad | The Nickel Boys,Y
+Q433485,Ann Patchett,PEN/Faulkner,2002.0,40,COMMONWEALTH | RUN | STATE OF WONDER | THE DUTCH HOUSE,Bel Canto,Y
+Q316607,Jonathan Franzen,National Book Award,2001.0,43,FREEDOM | PURITY | THE CORRECTIONS,The Corrections,Y
+Q105756,John Updike,National Book Award; PEN/Faulkner; Pulitzer,1982.0,44,IN THE BEAUTY OF THE LILIES | RABBIT AT REST | RABBIT IS RICH | ROGER'S VERSION | S. | TERRORIST | THE WITCHES OF EASTWICK,The Early Stories 1953-1975 | Rabbit Is Rich | Rabbit Is Rich | Rabbit At Rest,Y
+Q335232,E.L. Doctorow,National Book Award; PEN/Faulkner,1986.0,45,BILLY BATHGATE | HOMER & LANGLEY | LOON LAKE | THE MARCH | THE WATERWORKS | WORLD'S FAIR,World's Fair | The March | Billy Bathgate,Y
+Q1064454,Charles Frazier,National Book Award,1997.0,54,COLD MOUNTAIN | THIRTEEN MOONS | VARINA,Cold Mountain,Y
+Q255339,Donna Tartt,Pulitzer,2014.0,56,THE GOLDFINCH | THE LITTLE FRIEND | THE SECRET HISTORY,The Goldfinch,Y
+Q72334,Toni Morrison,Pulitzer,1988.0,64,A MERCY | BELOVED | GOD HELP THE CHILD | HOME | JAZZ | PARADISE | TAR BABY | THE BLUEST EYE,Beloved,Y
+Q611672,Larry McMurtry,Pulitzer,1986.0,66,ANYTHING FOR BILLY | BUFFALO GIRLS | COMANCHE MOON | DEAD MAN'S WALK | LONESOME DOVE | SOME CAN WHISTLE | STREETS OF LAREDO | TEXASVILLE,Lonesome Dove,Y
+Q310379,John Irving,National Book Award,1980.0,101,A PRAYER FOR OWEN MEANY | A SON OF THE CIRCUS | A WIDOW FOR ONE YEAR | AVENUE OF MYSTERIES | IN ONE PERSON | LAST NIGHT IN TWISTED RIVER | THE CIDER HOUSE RULES | THE FOURTH HAND | THE HOTEL NEW HAMPSHIRE | UNTIL I FIND YOU,The World According To Garp,Y
+Q2754186,Anthony Doerr,Pulitzer,2015.0,107,ALL THE LIGHT WE CANNOT SEE,All The Light We Cannot See,Y
+Q235615,Anne Tyler,Pulitzer,1989.0,109,A PATCHWORK PLANET | A SPOOL OF BLUE THREAD | BACK WHEN WE WERE GROWNUPS | BREATHING LESSONS | CLOCK DANCE | DIGGING TO AMERICA | DINNER AT THE HOMESICK RESTAURANT | LADDER OF YEARS | NOAH’S COMPASS | REDHEAD BY THE SIDE OF THE ROAD | SAINT MAYBE | THE ACCIDENTAL TOURIST | THE AMATEUR MARRIAGE | THE BEGINNER'S GOODBYE,Breathing Lessons,Y
